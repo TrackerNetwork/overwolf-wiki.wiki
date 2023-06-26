@@ -1,1 +1,1 @@
-Welcome to the overwolf-wiki wiki!
+Welcome to the Overwolf wiki!
