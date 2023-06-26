@@ -1,0 +1,527 @@
+**Version 1.12.2 changelog (June 26th, 2023):**
+- Added prompt to view personalized Episode 6 recap. Missed the prompt? View [here](https://tracker.gg/valorant/backtrack/episode6).
+
+**Version 1.12.1 changelog (June 23rd, 2023):**
+- Minor backend fixes.
+
+**Version 1.12.0 changelog (June 21st, 2023):**
+- The new Performance page is available in match reports now.
+- The Scoreboard page has been updated slightly in match reports.
+- Unlinking your current Valorant profile in the app sidebar is possible now.
+
+**Version 1.11.5 changelog (June 13th, 2023):**
+- Fixed an issue where some opponents' career stats did not appear.
+
+**Version 1.11.4 changelog (June 13th, 2023):**
+- The assistant window will no longer cover opponents on the match loading screen.
+
+**Version 1.11.3 changelog (June 1st, 2023):**
+- 41,400 RIOT POINTS GIVEAWAY IS NOW LIVE!
+- If some highlights are unavailable on a disk, they will be removed from the app automatically.
+
+**Version 1.11.2 changelog (May 26th, 2023):**
+- It was long overdue, but we now have a new detailed match report! A lot more coming soon to it. So stay tuned.
+
+**Version 1.11.1 changelog (May 9th, 2023):**
+- The match timeline is supported in the Deathmatch game mode now.
+- Minor improvements in the new agent selection assistant.
+
+**Version 1.11.0 changelog (May 6th, 2023):**
+- NEW: We've built a new agent selection assistant to help you pick the best agent on your current map in your current game mode.
+- Stats and recent matches in the new Premier game mode are available now.
+- It is possible to filter stats by maps on the Agents page now.
+- It is possible to filter stats by agents on the Maps page now.
+- Head Hit % is available in the match timeline now.
+- Minor fixes and improvements.
+- The minimum supported Overwolf version has been changed from 0.215.0 to 0.220.0.
+
+**Version 1.10.7 changelog (April 10th, 2023):**
+- Bug fix for teammates widget.
+
+**Version 1.10.6 changelog (March 31st, 2023):**
+- 41,400 RIOT POINTS GIVEAWAY IS NOW LIVE!
+
+**Version 1.10.5 changelog (March 31st, 2023):**
+- Fixed an issue with usernames in the post-match phase.
+- Fixed an issue with stat widgets not appearing during the agent select phase.
+
+**Version 1.10.4 changelog (March 30th, 2023):**
+- Fixed temporary issue with Streamer Mode detection.
+
+**Version 1.10.3 changelog (March 21st, 2023):**
+- Added Your Tracker Score (TRS) overview to the app's homepage.
+- Added TRS on Matches, and Live Match.
+- Added DD/R (Delta Damage/Round) to widgets shown during the agent selection phase.
+- Changed sorting for top agents in Maps page. Now sorted by best win% rather than most hours played.
+
+**Version 1.10.2 changelog (March 9th, 2023):**
+- Added Top Agent per map. See the Maps page.
+
+**Version 1.10.1 changelog (March 9th, 2023):**
+- The teammates stat widgets shown upon the Agent Selection phase have been updated to a new design. Delta Damage Per Round statistics will be available soon.
+- Fixed a bug which sometimes caused the teammate stat widgets to be misaligned due to a zoom issue.
+
+**Version 1.10.0 changelog (March 8th, 2023):**
+- You can now filter your stats per Act, you are no longer limited to just lifetime stats.
+- We've updated the design of the app homepage. More overview stats are available. You can also view your previous act ranks. "Tracker Score" will be added to this view soon too.
+- We've updated the design of the Match History page. We've added rank icons to show your rank progression. We've also added ADR & ACS, "Tracker Score" will be added in the future too.
+- We've updated the design of the Agents page. We've also added ACS too.
+- We've updated the design of the Weapons page. ADR has been added too.
+- The new agent "Gekko" is fully supported now.
+- Updated the app icon so it looks better on your desktop, Windows taskbar and Overwolf dock.
+
+**Version 1.9.7 changelog (February 1st, 2023):**
+- The giveaway is over! Thank you for participating.
+
+**Version 1.9.6 changelog (January 25th, 2023):**
+- The new map Lotus is supported now.
+
+**Version 1.9.5 changelog (January 10th, 2023):**
+- 69,000 RIOT POINTS GIVEAWAY IS NOW LIVE!
+
+**Version 1.9.4 changelog (January 6th, 2023):**
+- Internal improvements.
+
+**Version 1.9.3 changelog (December 26th, 2022):**
+- The game mode Swiftplay is fully supported now.
+- Fixed an issue when it was not possible to track stats of some players in the scoreboard in particular cases.
+
+**Version 1.9.2 changelog (December 20th, 2022):**
+- More offerings are now available in our huge holiday giveaway! Not too late to participate.
+
+**Version 1.9.1 changelog (December 13th, 2022):**
+- The new game mode Swiftplay is partially supported now.
+- The accuracy widget values on the home page will match the values on the website.
+- Under-the-hood improvements and optimization.
+
+**Version 1.8.7 changelog (December 2nd, 2022):**
+- Fixing an issue with the giveaway pop-up. Sorry about that!
+
+**Version 1.8.6 changelog (December 1st, 2022):**
+- Our Premium Holiday Giveaway is live!
+- Home page: Top agents are now sorted by total time played.
+
+**Version 1.8.5 changelog (November 4th, 2022):**
+- Fixed an issue when local player stats could not be updated in the scoreboard because of privacy settings.
+
+**Version 1.8.4 changelog (November 2nd, 2022):**
+- Various improvements and fixes to track clutches in the live match scoreboard properly.
+- The "Get Mobile App" button has been added in the app navigation.
+
+**Version 1.8.3 changelog (October 28th, 2022):**
+- Backend fixes.
+
+**Version 1.8.2 changelog (October 28th, 2022):**
+- The live match details will be available for your latest match while in the game menu.
+- Fixed an issue when some players did not show up on the live match page.
+
+**Version 1.8.1 changelog (October 27th, 2022):**
+- We've rebuilt the Career Stats view (previously called Roster) on the Live Match page to help you better understand who you play with. When a match starts, you will see the playlist and agent stats of your teammates and opponents in the current Episode/Act as well as their current and lifetime peak ranks.
+- We've also added a new live Scoreboard view on the Live Match page where you can track current match performance for all players in your match.
+- If you have a second monitor, the new Scoreboard view will be shown on it automatically while the updated Career Stats view will be accessible on your main monitor.
+- In addition to it, we've updated three other pages: Agents, Maps, and Weapons. You will see much more useful stats on these pages and it is also possible to sort agents, maps, and weapons by any stat you want.
+- You might notice we renamed the Performance page to Trends and also removed the My Agent view on the Live Match page. We're currently working on improvements that you will see in one of the future updates!
+- Please note we've changed the minimum supported Overwolf version from 0.194.0 to 0.204.0. Make sure your Overwolf client is up-to-date to get the latest app updates.
+
+**Version 1.7.4 changelog (October 19th, 2022):**
+- The new agent Harbor is fully supported now.
+- Headshot % will be shown instead of Headshots on the Weapons page.
+- Minor updates to support the new Act.
+- If you cannot link your profile manually, you will be offered to read a troubleshooting guide on our forum to solve the issue.
+- If you decide to uninstall the app, you will be offered to answer a survey to help us improve the app.
+- Fixed an issue when custom avatars of Premium members were not shown.
+
+**Version 1.7.3 changelog (August 31st, 2022):**
+
+Massive update: We’ve completely changed the way we gather your VALORANT stats. Our new data source allows us to track your stats much more accurately, correct known issues, and show you some very interesting new stats!
+
+As of 31st Aug 2022, we’ve taken our first step in moving over to this new system. With this update, some stats will look slightly different, here’s what we’ve changed:
+
+- Map stats - Some matches on Icebox were missing, the issue has now been corrected.
+- Damage - A small fix in Damage calculation slightly increased values.
+- Attacker/Defender stats - Overtime rounds were not being calculated correctly.
+- Attacker/Defender stats - Certain defender values were showing as attacker values (and vice versa).
+- First bloods - Lifetime values were bugged, the issue has now been corrected.
+- Aces - Lifetime values were overstated, values are now correct.
+- Ties - Tied matches were previously counted as losses in some areas of the sites/apps.
+- Ability kills/match - Stats removed due to inaccuracies.
+
+**Version 1.7.2 changelog (August 24th, 2022):**
+- Minor updates to support the new Act.
+
+**Version 1.7.1 changelog (August 8th, 2022):**
+- It is possible to store up to 50 GB of video files in highlights now.
+- Minor fixes and improvements.
+
+**Version 1.7.0 changelog (July 15th, 2022):**
+- The app theme and sidebar have been updated.
+- Ranks are available in the teammates widget for those who signed in with Riot ID.
+- It is possible to capture game highlights now.
+- It is possible to filter guides by the objective on the live match page now.
+- It is possible to reset the app data in the app settings now.
+- The welcome image has been updated for new users slightly.
+- Fixed an issue when video guides no longer appeared after minimizing the window during a match.
+
+**Version 1.6.4 changelog (June 24th, 2022):**
+- Minor fixes.
+
+**Version 1.6.3 changelog (June 23rd, 2022):**
+- The new map Pearl is supported now.
+- The new ranks are supported now.
+
+**Version 1.6.2 changelog (May 15th, 2022):**
+- The Replication game mode is supported in Live Match now.
+- Minor fixes and improvements.
+
+**Version 1.6.1 changelog (May 11th, 2022):**
+- The minimum supported Overwolf version has been changed from 0.188.0 to 0.194.0.
+- It is possible to assign your game profile in the app manually now.
+- Fixed an issue when the app detected an incorrect user's nickname in some cases.
+- Internal improvements.
+
+**Version 1.5.6 changelog (May 7th, 2022):**
+- Some more optimizations to the teammates feature.
+
+**Version 1.5.5 changelog (May 3rd, 2022):**
+- Removed player ranks from the teammates stats feature during agent pick phase.
+
+**Version 1.5.4 changelog (May 2nd, 2022):**
+- The app will display a warning on the Live Match page if a user must change their in-game privacy settings to get lobby stats.
+- It is possible to turn off the teammates widget in the app settings now.
+- Internal improvements of the teammates widget.
+
+**Version 1.5.3 changelog (April 29th, 2022):**
+- New: Personal stats of your team during agent pick phase.
+- The new agent Fade is fully supported now.
+
+**Version 1.5.1 changelog (April 1st, 2022):**
+- Headshots % is available in the match history now.
+- Each agent's total number of played matches is available now.
+- Fixed an issue when some users could not update their stats in the app.
+
+**Version 1.5.0 changelog (March 6th, 2022):**
+- The minimum supported Overwolf version has been changed from 0.181.0 to 0.188.0.
+- It is possible to filter matches by agents and wins/losses now.
+- Key combinations can be changed directly in the app settings now.
+- The auto-launch setting can be changed directly in the app settings now.
+- It is possible to save logs in a ZIP file directly in the app.
+- When live tracking is unavailable due to a game patch, the app will show a notification.
+- Various UI improvements.
+- Various internal improvements.
+
+**Version 1.4.14 changelog (January 14th, 2022):**
+- The new agent Neon is fully supported now.
+
+**Version 1.4.13 changelog (December 9th, 2021):**
+- Internal improvements.
+
+**Version 1.4.12 changelog (November 26th, 2021):**
+- Fixed an issue when the app could not fetch some profiles.
+
+**Version 1.4.11 changelog (November 22nd, 2021):**
+- The minimum supported Overwolf version has been changed from 0.173.0 to 0.181.0.
+- Fixed an issue when the update status did not work properly in some cases.
+- Minor bug fixes and improvements.
+
+**Version 1.4.10 changelog (November 17th, 2021):**
+- The new agent Chamber is fully supported now.
+
+**Version 1.4.9 changelog (November 3rd, 2021):**
+- Internal improvements.
+
+**Version 1.4.8 changelog (October 31st, 2021):**
+- Global Insights are back on the pre-match window and on the Guides tab!
+
+**Version 1.4.7 changelog (October 27th, 2021):**
+- Internal improvements.
+
+**Version 1.4.6 changelog (September 14th, 2021):**
+- The Fracture map stats are available now.
+- The updated rank system is supported now.
+
+**Version 1.4.5 changelog (August 15th, 2021):**
+- The Replication game mode stats are available now.
+- Fixed an issue when the app clears the real user nickname and stats if a streamer mode is enabled.
+- Fixed an issue when the same user appears in the roster twice if a streamer mode is enabled.
+- Fixed an issue when the number of kills, deaths, or assists becomes extremely high on the match timeline in some rare cases.
+
+**Version 1.4.4 changelog (July 28th, 2021):**
+- Minor internal improvements.
+- Share your feedback with us! We'd love to get your help by answering a quick survey. We added the link at the top header.
+
+**Version 1.4.3 changelog (July 15th, 2021):**
+- Bug fixes.
+
+**Version 1.4.0 changelog (July 14th, 2021):**
+- The sidebar layout has been updated with information about the latest and best rating.
+- It is possible to unlink the profile and clear the app data manually using a button next to the user nickname.
+- The list of recent matches has been redesigned to improve the readability.
+- If a user has a second monitor, the app will be displayed on it automatically. This feature can be disabled in the app settings. Only Competitive, Unrated, and Spike Rush game modes are supported.
+- The weapon stats include Kills/Round and Damage/Round instead of Kills/Match and Damage/Match respectively.
+- The Performance page includes the average match placement now.
+- Minor UI improvements.
+
+**Version 1.3.5 changelog (July 8th, 2021):**
+- Some minor fixes.
+
+**Version 1.3.4 changelog (July 6th, 2021):**
+- The performance graph allows choosing more stats to compare recent matches outcomes.
+- The app will remember the latest chosen view in Live Match.
+- Fixed an issue when the image of KAY/O was not available in match reports.
+
+**Version 1.3.3 changelog (June 25th, 2021):**
+- The agent KAY/O is fully supported now.
+- The suggested video guides will be available in Live Match during a match.
+
+**Version 1.3.2 changelog (June 20th, 2021):**
+- Minor improvements.
+- Updated stats on the Home page.
+
+**Version 1.3.1 changelog (June 4th, 2021):**
+- Minor internal changes.
+
+**Version 1.3.0 changelog (May 20th, 2021) [continuous deployment, now available to 100% of the users]:**
+- NEW FEATURE: 'Roster' - The app will show the most important information on teammates and opponents during a match (only Competitive, Unrated, and Spike Rush are supported).
+- When the window is showing during the match, The mouse control will be enabled to allow switching tabs in the main app window.
+
+**Version 1.2.3 changelog (May 18th, 2021) [continuous deployment, now available to 100% of the users]:**
+- Minor bug fix.
+
+**Version 1.2.2 changelog (May 14th, 2021) [continuous deployment, now available to 100% of the users]:**
+- Player stats on all maps are available now.
+- Minor bug fixes.
+
+**Version 1.2.1 changelog (May 8th, 2021) [continuous deployment, now available to 100% of the users]:**
+- Fixed a critical issue for users whose profile is private.
+- The guides are available again.
+
+**Version 1.2.0 changelog (May 7th, 2021) [Big update, now available to 100% of the users]:**
+- The minimum supported Overwolf version has been changed from 0.147.0 to 0.168.0.
+- The application theme has been refreshed.
+- The application fully supports all game modes, maps and agents now.
+- The match history supports filtering matches by the game mode now.
+- The Performance page provides a better overview of recent matches in the chosen game mode now.
+- The number of decimal places after the decimal point has been increased to three places for average stats on the home page.
+- The Agents page is available now with stats of all agents in all game modes.
+- It is possible to force refreshing stats manually now.
+- Radiant players will be able to see their current Rank Rating under the rank image.
+- The welcome image has been updated for new users.
+- Fixed an issue when only one kill or headshot was displayed when two or more opponents were killed at the same time.
+- Numerous UI improvements and fixes.
+- Numerous under-the-hood improvements and optimization.
+
+Important notes:
+- This update is available to a small percentage of users right now. We are going to keep doing improvements based on the received feedback. When everything works as expected, we will make it available to everyone.
+- The video guides during the buy phase are currently disabled for maintenance. We will add this feature back in one of the next updates.
+
+**Version 1.1.6 changelog (March 3rd, 2021):**
+- The agent Astra is fully supported now.
+- The Escalation game mode is partly supported now.
+
+**Version 1.1.5 changelog (February 14th, 2021):**
+- Some bug fixes.
+
+**Version 1.1.4 changelog (February 10th, 2021):**
+- Fixed an issue when the rank name was not displayed.
+- Fixed an issue when the knife image was not displayed.
+
+**Version 1.1.3 changelog (January 14th, 2021):**
+- Some bug fixes.
+
+**Version 1.1.2 changelog (January 13th, 2021):**
+- The agent Yoru is now supported.
+- Tracker Network Premium in the app is now available for site users.
+- Fixed an issue when a match report was not available until a new agent is not fully supported.
+
+**Version 1.1.1 changelog (December 1st, 2020):**
+- Backend improvement.
+
+**Version 1.1.0 changelog (November 4th, 2020):**
+- The agent 'Skye' is now supported.
+- Weapon Breakdown is now provided in match details for all game modes.
+- The Weapons page is now available for Competitive, Unrated, and Spike Rush game modes.
+- If the game mode is not available due to technical issues, the switch icon will not be shown in the timeline.
+- The first-time user experience has been updated.
+
+**Version 1.0.2 changelog (November 1st, 2020):**
+- Agent insights are now available in the Guides section.
+- The Riot Sign-On option has been added to the application settings.
+- The application will offer to check whether a profile is available on the website once the verification process is done.
+
+**Version 1.0.1 changelog (October 20th, 2020):**
+- The important information about the app is now available on the newly added "App Info" page.
+- Fixed an issue when the match timeline did not work properly if a player performed a headshot kill in some cases.
+
+**Version 1.0.0 changelog (October 19th, 2020):**
+- We are officially out of Beta!
+- The Home section has been updated to support lifetime, weapon, agent, and accuracy stats.
+- The Match History section has been updated to support detailed match reports.
+- The Live Match section has been updated to support the comparison of average stats and stats in a current match.
+- The Guides section has been updated to support viewing guides directly in the application.
+- The Insights and Database pages have been removed from the application.
+- Mode filtering is now available in the Home and Performance sections.
+- The current rank is now displayed for those who play Competitive matches.
+- The timeline will support any number of rounds in a match during the overtime.
+- The default hotkey assigned to show and hide the application has been changed to Alt+T to prevent false actions in some game situations.
+- If some in-game features are not available due to issues on the Overwolf side, the service status icon color will be yellow instead of red.
+- The first-time user experience has been updated.
+- Community guides are now offered in Spike Rush matches.
+- Overall theme improvements.
+- Many other small bug fixes and improvements.
+
+**Version 0.8.14 changelog (September 16th, 2020):**
+- Share your feedback with us! We'd love to get your help by answering a quick survey. We added the link at the top header.
+
+**Version 0.8.13 changelog (September 4th, 2020):**
+- Backend improvements.
+
+**Version 0.8.12 changelog (August 23rd, 2020):**
+- Backend improvements.
+
+**Version 0.8.11 changelog (August 22nd, 2020):**
+- Backend improvements.
+
+**Version 0.8.10 changelog (August 16th, 2020):**
+- Backend improvements.
+
+**Version 0.8.9 changelog (August 11th, 2020):**
+- Added Deathmatch game mode tracking.
+
+**Version 0.8.8 changelog (August 10th, 2020):**
+- Added Killjoy.
+- Backend improvements.
+
+**Version 0.8.5 changelog (August 6th, 2020):**
+- Fixed an issue when the chosen agent was not available on the loading screen in some cases.
+- Backend improvements.
+
+**Version 0.8.2 changelog (July 21st, 2020):**
+- The app will show video guides during the buy phase (in Standard and Competitive modes only) if this option is manually enabled.
+- Settings have been divided into sections to improve readability.
+- Fixed an issue when the match timeline covered the game interface on some screen resolutions.
+- If a player's profile cannot be loaded due to network or other issues, the application will utilize data based on local storage.
+
+**Version 0.8.1 changelog (July 7th, 2020):**
+- Error fix.
+
+**Version 0.8.0 changelog (July 4th, 2020):**
+- Added the "Live Match" tab that shows details on teammates and opponents (only if their stats are available).
+- Added a new window that reveals lifetime and global stats of a chosen agent during a loading phase.
+- Added the "Contact Us" button - Join our forums to talk about the app!
+- The competitive mode is now supported.
+- Updated the first-time user experience.
+- Fixed an issue when a new match was not available in the match history.
+
+**Version 0.7.6 changelog (July 2nd, 2020):**
+- Fixed some typos (Thanks @CPG_Stream on Twitter for helping out!).
+- Fixed an issue when the wrong main window size was set after changing the screen resolution.
+
+**Version 0.7.5 changelog (June 30th, 2020):**
+- Updated the home page to reveal more information about a player.
+- The old home page has been re-implemented as a "Performance" tab.
+- Added average damage in match details.
+- Updated the first-time user experience.
+- Updated the design of the in-game timeline.
+- Fixed an issue when the midnight was displayed as 24:00 instead of 00:00.
+
+**Version 0.7.4 changelog (June 27th, 2020):**
+- Refreshed the design of the match history and added the game mode.
+- Added a new in-game window that will show the current match timeline while the Tab key is being pressed.
+- Added a new setting to change the hotkey which allows to show the match timeline.
+- Dates have been converted into a more readable format.
+- Fixed an issue when it was not possible to display an objective switch icon in the round timeline.
+- Minor fixes and improvements.
+
+**Version 0.7.3 changelog (June 26th, 2020):**
+- Minor tracking fix.
+
+**Version 0.7.2 changelog (June 25th, 2020):**
+- Minor tracking optimization.
+
+**Version 0.7.1 changelog (June 23rd, 2020):**
+- Minor tracking optimization.
+
+**Version 0.7.0 changelog (June 17th, 2020):**
+- Some optimizations before a big update!
+
+**Version 0.6.14 changelog (June 15th, 2020):**
+- Some optimizations.
+
+**Version 0.6.13 changelog (June 14th, 2020):**
+- Overall performance improvements and some bug fixes.
+
+**Version 0.6.9 changelog (June 13th, 2020):**
+- Overall performance improvement.
+
+**Version 0.6.8 changelog (June 12th, 2020):**
+- Added headshot kills to the rounds timeline.
+- Added total damage and total hits once the round ends.
+- Fixed a couple of bugs.
+
+**Version 0.6.5 changelog (June 11th, 2020):**
+- Small tracking improvement.
+
+**Version 0.6.4 changelog (June 10th, 2020):**
+- Various small bug fixes and improvements.
+
+**Version 0.6.1 changelog (June 7th, 2020):**
+- Added a new setting: "Auto-Launch".
+- Added a new tab: "Guides".
+- Added a new tab: "Insights"
+- Removed "News".
+- Updated first-time user experience.
+- Changed the order of matches under the "Home" tab: newer matches will be on the right side of the chart.
+- Fixed a bug when the application could not update information about rounds in some cases.
+
+**Version 0.6.0 changelog (June 6th, 2020):**
+- The minimum Overwolf version has been changed from 0.143.0 to 0.147.0.
+- Information about rounds of an active match will always be visible.
+- The changelog is available in the application now.
+- If an update is successfully installed, the application will suggest viewing the changelog.
+- The settings icon in the window header will open application settings now instead of Overwolf settings.
+- The icon that represents switching sides was temporarily removed from match results.
+- Fixed an issue when the name of the chosen agent was not available in some cases.
+- Fixed an issue when the 1st round included one extra kill and one extra death in some cases.
+- Fixed an issue when the 1st round was marked as lost while the round is still in progress.
+- Fixed an issue when the wrong match result was set in Spike Rush and was not available in Custom Matches.
+- Fixed a bug when the application used null instead of the 1st round object in some cases.
+- Numerous minor bug fixes.
+
+**Version 0.5.5 changelog (June 4th, 2020):**
+- Added a link that opens your profile on the Valorant Tracker website.
+- Updated first-time user experience.
+- When a match starts, we will show the "Match History" page automatically the next time you open the overlay.
+
+**Version 0.5.4 changelog (June 3rd, 2020):**
+- Keep playing with the app! You can now see your profile on the site: tracker.gg/valorant
+- Hovering with the mouse over the "Service Status" label will show a short description.
+- If the app was updated and then relaunched, we will let you know about it with a small notification. We will also let you know if an update is available, or if we have an issue to update.
+- Bug fixes!
+
+**Version 0.5.2 changelog (May 27th, 2020):**
+- The default key combination has been changed to Ctrl + F.
+-  The Overwolf overlay exclusive mode has been disabled.
+-  A live match will be shown when the application is launched during a match (Was disabled in v0.5.0, now it's available again).
+
+**Version 0.5.1 changelog (May 22nd, 2020):**
+- Fixes for a few minor issues.
+
+**Version 0.5.0 changelog (May 21st, 2020):**
+- Added "Service Status" to the window header which indicates the health of the app.
+- The maximum number of stored matches in the match history has been increased up to 100.
+- The chart on a home page will show the last 20 matches only.
+- Practice maps ("Range") will not appear in Live Match anymore.
+- Added the number of won matches in Match History.
+- Implemented a history of rounds for matches. This includes extended details on each match: outcome, agent, and actions per round.
+
+**Version 0.4.2 changelog (May 17th, 2020):**
+- "Home" page. You'll see some summary here based on the tracked matches. It includes some pure numbers and a chart showing your progress.
+- "News" page. You'll find here the latest news devoted to Riot, Valorant & TRN.
+
+**Version 0.4.1 changelog (May 14th, 2020):**
+- When a match is active, the app will now show it with current player stats.
+- If the app was open before a match started, it will also show this match duration.
+- Practice ("Range") will appear in Live Match but won't be saved in Match History anymore.
+
+**Version 0.4.0 changelog (May 13th, 2020):**
+- Launched!
