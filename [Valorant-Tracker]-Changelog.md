@@ -1,3 +1,6 @@
+**Version 1.12.3 changelog (June 27th, 2023):**
+- The Deathmatch game mode is supported on the Live Match page now.
+
 **Version 1.12.2 changelog (June 26th, 2023):**
 - Added prompt to view personalized Episode 6 recap. Missed the prompt? View [here](https://tracker.gg/valorant/backtrack/episode6).
 
