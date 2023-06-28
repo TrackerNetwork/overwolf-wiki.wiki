@@ -1,3 +1,7 @@
+**Version 1.12.4 changelog (June 28th, 2023):**
+- The new game mode Team Deathmatch is fully supported now.
+- The new agent Deadlock is fully supported now.
+
 **Version 1.12.3 changelog (June 27th, 2023):**
 - The Deathmatch game mode is supported on the Live Match page now.
 
