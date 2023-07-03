@@ -1,3 +1,9 @@
+**Version 1.12.5 changelog (July 3rd, 2023):**
+- Minor improvements for the Team Deathmatch mode, added images of new maps (Piazza, District, Kasbah).
+- Minor fixes and improvements in match reports for all game modes.
+- Fixed an issue when the privacy setting could not be detected in some cases.
+- The Snowball Launcher is supported in match reports now.
+
 **Version 1.12.4 changelog (June 28th, 2023):**
 - The new game mode Team Deathmatch is fully supported now.
 - The new agent Deadlock is fully supported now.
