@@ -1,3 +1,7 @@
+**Version 1.12.6 changelog (July 5th, 2023): (Available to 10% of users)**
+- Fixed content overflowing on the Guides tab.
+- Improvements to match history loading speeds.
+
 **Version 1.12.5 changelog (July 3rd, 2023):**
 - Minor improvements for the Team Deathmatch mode, added images of new maps (Piazza, District, Kasbah).
 - Minor fixes and improvements in match reports for all game modes.
