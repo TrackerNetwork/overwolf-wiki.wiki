@@ -1,3 +1,6 @@
+**Version 1.12.7 changelog (July 6th, 2023): (Available to 20% of users)**
+- Minor fixes.
+
 **Version 1.12.6 changelog (July 5th, 2023): (Available to 10% of users)**
 - Fixed content overflowing on the Guides tab.
 - Improvements to match history loading speeds.
