@@ -1,3 +1,6 @@
+**Version 3.2.2 changelog (July 7th, 2023):**
+- Minor fixes and stability improvements.
+
 **Version 3.2.1 changelog (June 22nd, 2023):**
 - Fixed an issue when the loading notification did not appear anymore.
 - Fixed the image of the Impact EMP Grenade.
