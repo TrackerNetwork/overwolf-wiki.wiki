@@ -1,7 +1,7 @@
-**Version 1.12.7 changelog (July 6th, 2023) [continuous deployment, now available to 50% of the users]:**
+**Version 1.12.7 changelog (July 6th, 2023) [continuous deployment, now available to 100% of the users]:**
 - Minor fixes.
 
-**Version 1.12.6 changelog (July 5th, 2023) [continuous deployment, now available to 50% of the users]:**
+**Version 1.12.6 changelog (July 5th, 2023) [continuous deployment, now available to 100% of the users]:**
 - Fixed content overflowing on the Guides tab.
 - Improvements to match history loading speeds.
 
