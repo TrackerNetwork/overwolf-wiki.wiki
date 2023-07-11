@@ -1,3 +1,8 @@
+**Version 1.2.0 changelog (July 11th, 2023):**
+- NEW: Trends tab. See detailed graphs of your performance per champion over the course of the season.
+- New: Performance tab. Get a detailed report of your progress over time.
+- Various other improvements and fixes.
+
 **Version 1.1.1 changelog (June 24th, 2023):**
 - Fixed an issue related to the champ select backend.
 - Various other fixes and improvements.
