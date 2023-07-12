@@ -1,3 +1,6 @@
+**Version 1.12.9 changelog (July 12th, 2023):**
+-  Various under-the-hood improvements.
+
 **Version 1.12.8 changelog (July 11th, 2023):**
 -  Various under-the-hood improvements.
 
