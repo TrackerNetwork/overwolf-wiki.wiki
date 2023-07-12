@@ -1,5 +1,5 @@
 **Version 1.12.11 changelog (July 12th, 2023):**
-- Improvement to the previous version.
+- Improvement to the previous version. Sorry for the multiple updates today.
 
 **Version 1.12.10 changelog (July 12th, 2023):**
 - Fix for errors caused by players in the Chinese region. The official API doesn't support China at the moment.
