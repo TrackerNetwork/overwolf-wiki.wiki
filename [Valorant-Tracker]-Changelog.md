@@ -1,3 +1,6 @@
+**Version 1.12.13 changelog (July 13th, 2023):**
+- Improvement to region detection.
+
 **Version 1.12.11 changelog (July 12th, 2023):**
 - Improvement to the previous version. Sorry for the multiple updates today.
 
