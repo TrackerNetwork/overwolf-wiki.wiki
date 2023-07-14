@@ -1,11 +1,5 @@
-**Version 1.12.12 changelog (July 13th, 2023):**
-- Improvement to region detection.
-
-**Version 1.12.11 changelog (July 12th, 2023):**
-- Improvement to the previous version. Sorry for the multiple updates today.
-
-**Version 1.12.10 changelog (July 12th, 2023):**
-- Fix for errors caused by players in the Chinese region. The official API doesn't support China at the moment.
+**Versions 1.12.10 - 1.12.13 changelog (July 12th - 14th, 2023):**
+- Fixed several issues caused the new Chinese region. Please note that the official API doesn't support China at the moment, it is not currently possible to link your account in the app if you play in the Chinese region.
 
 **Version 1.12.9 changelog (July 12th, 2023):**
 -  Various under-the-hood improvements.
