@@ -1,3 +1,6 @@
+**Version 1.2.2 changelog (July 19th, 2023):**
+- Minor fix to Trends tab filters.
+
 **Version 1.2.1 changelog (July 13th, 2023):**
 - Minor fixes.
 
