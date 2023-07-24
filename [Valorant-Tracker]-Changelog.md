@@ -1,4 +1,4 @@
-**Version 1.13.0 changelog (July 23rd, 2023) [continuous deployment, now available to 10% of the users]:**
+**Version 1.13.0 changelog (July 23rd, 2023) [continuous deployment, now available to 20% of the users]:**
 - Changed the minimum supported Overwolf version from 0.220.0 to 0.228.0. Please make sure your Overwolf client is up-to-date to get this app update!
 - The Escalation game mode is fully supported now: you will see stats of your teammates and opponents on the Live Match page and the match timeline when you hold Tab.
 - Added agent images on the Live Match page in the Deathmatch game mode.
