@@ -1,5 +1,5 @@
-**Versions 1.13.5 - 1.13.6 changelog (August 3rd, 2023):**
--  New during Live Match: Premier Team Stats! Get more information on the roster of your opponent's Premier team. 
+**Versions 1.13.5 - 1.13.7 changelog (August 3rd, 2023):**
+- NEW: Premier Team stats in Live Match! View information on the roster of your opponent's Premier team before you pick your agents to increase your chances to win.
 
 **Version 1.13.4 changelog (July 28th, 2023) [continuous deployment, now available to 100% of users]:**
 - Minor fixes and improvements for custom matches.
