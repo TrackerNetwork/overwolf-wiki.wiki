@@ -1,5 +1,3 @@
-test2
-
 **Version 1.2.3 changelog (July 20th, 2023):**
 - General fixes and optimizations for Ranked Split 2 and Arena mode.
 - Support for the new game mode coming soon!
