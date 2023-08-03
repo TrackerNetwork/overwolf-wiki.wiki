@@ -1,3 +1,7 @@
+**Version 1.3.0 changelog (August 3rd, 2023):**
+- Added filtering for Arena mode across the entire app, including match history and a detailed match report.
+- Various other improvements and fixes.
+
 **Version 1.2.3 changelog (July 20th, 2023):**
 - General fixes and optimizations for Ranked Split 2 and Arena mode.
 - Support for the new game mode coming soon!
