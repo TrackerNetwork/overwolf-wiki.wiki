@@ -1,16 +1,20 @@
+**Versions 1.13.8 changelog (August 7th, 2023):**
+- Added Economy, Rounds, Duels pages on match reports.
+- Added player party indicators on match report scoreboard.
+
 **Versions 1.13.5 - 1.13.7 changelog (August 3rd, 2023):**
 - NEW: Premier Team stats in Live Match! View information on the roster of your opponent's Premier team before you pick your agents to increase your chances to win.
 
-**Version 1.13.4 changelog (July 28th, 2023) [continuous deployment, now available to 100% of users]:**
+**Version 1.13.4 changelog (July 28th, 2023):**
 - Minor fixes and improvements for custom matches.
 
-**Versions 1.13.2 - 1.13.3 changelog (July 26th, 2023) [continuous deployment, now available to 100% of users]:**
+**Versions 1.13.2 - 1.13.3 changelog (July 26th, 2023):**
 - Minor fixes and improvements.
 
-**Version 1.13.1 changelog (July 24th, 2023) [continuous deployment, now available to 100% of users]:**
+**Version 1.13.1 changelog (July 24th, 2023):**
 - Fixed an issue when the app failed to detect the Premier game mode.
 
-**Version 1.13.0 changelog (July 23rd, 2023) [continuous deployment, now available to 100% of users]:**
+**Version 1.13.0 changelog (July 23rd, 2023):**
 - Changed the minimum supported Overwolf version from 0.220.0 to 0.228.0. Please make sure your Overwolf client is up-to-date to get this app update!
 - The Escalation game mode is fully supported now: you will see stats of your teammates and opponents on the Live Match page and the match timeline when you hold Tab.
 - Added agent images on the Live Match page in the Deathmatch game mode.
