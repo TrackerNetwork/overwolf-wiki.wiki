@@ -1,3 +1,6 @@
+**Versions 1.14.0 changelog (August 14th, 2023):**
+- Minor fixes and improvements.
+
 **Versions 1.13.8 changelog (August 7th, 2023):**
 - Added Economy, Rounds, Duels pages on match reports.
 - Added player party indicators on match report scoreboard.
