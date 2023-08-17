@@ -1,3 +1,6 @@
+**Versions 1.14.2 changelog (August 17th, 2023):**
+- Internal improvements.
+
 **Versions 1.14.1 changelog (August 15th, 2023):**
 - Fixed an issue where the headshot percentage did not work in the scoreboard view if a user enabled the streamer mode in the game settings.
 
