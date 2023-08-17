@@ -1,4 +1,4 @@
-**Versions 1.14.2 changelog (August 17th, 2023):**
+**Versions 1.14.3 changelog (August 17th, 2023):**
 - Internal improvements.
 
 **Versions 1.14.1 changelog (August 15th, 2023):**
