@@ -1,3 +1,6 @@
+**Version 1.3.1 changelog (August 21st, 2023):**
+- General fixes, improvements, and optimizations to make the app feel and work better.
+
 **Version 1.3.0 changelog (August 3rd, 2023):**
 - Added filtering for Arena mode across the entire app, including match history and a detailed match report.
 - Various other improvements and fixes.
