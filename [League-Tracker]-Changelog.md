@@ -1,3 +1,7 @@
+**Version 1.3.2 changelog (August 24th, 2023):**
+- Fixed build not matching on the second screen/shop
+- Overall fixes to some error reports.
+
 **Version 1.3.1 changelog (August 21st, 2023):**
 - General fixes, improvements, and optimizations to make the app feel and work better.
 
