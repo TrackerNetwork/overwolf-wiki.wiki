@@ -1,5 +1,9 @@
-**Version 3.2.2 changelog (July 7th, 2023):**
-- Minor fixes and stability improvements.
+**Version 3.2.2 changelog (Aug 29th, 2023):**
+- NOTE: Ubisoft's APIs are currently experiencing issues. Live match stats may not appear until Ubisoft have resolved their issues. 
+- NOTE: Due to a Ubisoft error, seasonal K/D stats are currently incorrect. We hope this will be fixed soon.
+- The new operator Ram is fully supported now.
+- The BU-GI Auto Breacher gadget is fully supported now.
+- Unranked renamed to "Standard".
 
 **Version 3.2.1 changelog (June 22nd, 2023):**
 - Fixed an issue when the loading notification did not appear anymore.
