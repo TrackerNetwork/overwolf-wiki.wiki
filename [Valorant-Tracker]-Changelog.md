@@ -1,3 +1,6 @@
+**Versions 1.15.0 changelog (August 30th, 2023):**
+- The new map Sunset is fully supported now.
+
 **Versions 1.14.5 changelog (August 17th, 2023):**
 - Internal improvements.
 
