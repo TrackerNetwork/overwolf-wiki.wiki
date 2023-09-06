@@ -1,3 +1,7 @@
+**Version 3.8.2 changelog (September 6th, 2023):**
+- The minimum supported Overwolf version has been changed from 0.220.0 to 0.228.0.
+- The database has been updated to support new weapons and consumable items.
+
 **Version 3.8.1 changelog (June 15th, 2023):**
 - The database has been updated to support new weapons and consumable items.
 - If some highlights are not available on a disk anymore, they will be removed from the app automatically.
