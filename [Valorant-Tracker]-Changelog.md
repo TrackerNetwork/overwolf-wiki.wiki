@@ -1,3 +1,6 @@
+**Versions 1.15.1 changelog (September 9th, 2023):**
+- Fixed an issue where the headshot percentage was incorrect on the live match page.
+
 **Versions 1.15.0 changelog (August 30th, 2023):**
 - The new map Sunset is fully supported now.
 
