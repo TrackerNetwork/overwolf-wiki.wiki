@@ -1,3 +1,6 @@
+**Version 3.2.6 changelog (September 13th, 2023):**
+- Most of the issues related to the latest game update should be resolved now.
+
 **Version 3.2.5 changelog (September 7th, 2023):**
 - NOTE: Ubisoft's APIs are currently experiencing issues. Live match stats may not appear until Ubisoft have resolved their issues. 
 - NOTE: Due to a Ubisoft error, seasonal K/D stats are currently incorrect. We hope this will be fixed soon.
