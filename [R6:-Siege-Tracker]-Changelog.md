@@ -1,3 +1,6 @@
+**Version 3.2.7 changelog (September 20th, 2023):**
+- Fixed an issue where the casual seasons did not appear on the home page.
+
 **Version 3.2.6 changelog (September 13th, 2023):**
 - Most of the issues related to the latest game update should be resolved now.
 
