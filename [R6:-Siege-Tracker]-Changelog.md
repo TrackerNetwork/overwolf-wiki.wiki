@@ -1,3 +1,6 @@
+**Version 3.2.8 changelog (September 21th, 2023):**
+- Fixed an issue where the player report feature did not work in match reports.
+
 **Version 3.2.7 changelog (September 20th, 2023):**
 - Fixed an issue where the casual seasons did not appear on the home page.
 
