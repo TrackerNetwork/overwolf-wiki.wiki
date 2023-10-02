@@ -1,3 +1,10 @@
+**Versions 1.16.0 changelog (October 2nd, 2023)(Currently available to 20% of users):**
+- Reworked and simplified the existing second screen window. Information on the second screen can be adjusted with the new hotkey (ALT+L by default).
+- New second screen window with Live Duels stats. You can toggle this feature in the app's settings.
+- Fixed the size of timeline window for certain resolutions and display scaling options.
+- Fixed a minor bug which caused some data inaccuracies for players using streamer mode.
+- New drop-down menu on guide pages.
+
 **Versions 1.15.1 changelog (September 9th, 2023):**
 - Fixed an issue where the headshot percentage was incorrect on the live match page.
 
