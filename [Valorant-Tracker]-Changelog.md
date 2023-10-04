@@ -1,26 +1,33 @@
-**Versions 1.16.0 changelog (October 2nd, 2023)(Currently available to 20% of users):**
+**Version 1.16.1 changelog (October 4th, 2023)(Currently available to 50% of users):**
+- The DDΔ/Round (Delta Damage Per Round) stat is now available on the match timeline.
+- The match stats on the match timeline are available in the Team Deathmatch and Escalation game modes now.
+- Fixed an issue when more than 5 opponents were shown in live duels in Deathmatch.
+- Fixed an issue when the app counted kills and deaths in live duels during the warmup stage.
+- Fixed an issue where some Agent abilities caused the live Headshot Hit% stat to be inaccurate.
+
+**Version 1.16.0 changelog (October 2nd, 2023)(Currently available to 50% of users):**
 - Reworked and simplified the existing second screen window. Information on the second screen can be adjusted with the new hotkey (ALT+L by default).
 - New second screen window with Live Duels stats. You can toggle this feature in the app's settings.
 - Fixed the size of timeline window for certain resolutions and display scaling options.
 - Fixed a minor bug which caused some data inaccuracies for players using streamer mode.
 - New drop-down menu on guide pages.
 
-**Versions 1.15.1 changelog (September 9th, 2023):**
+**Version 1.15.1 changelog (September 9th, 2023):**
 - Fixed an issue where the headshot percentage was incorrect on the live match page.
 
-**Versions 1.15.0 changelog (August 30th, 2023):**
+**Version 1.15.0 changelog (August 30th, 2023):**
 - The new map Sunset is fully supported now.
 
-**Versions 1.14.5 changelog (August 17th, 2023):**
+**Version 1.14.5 changelog (August 17th, 2023):**
 - Internal improvements.
 
-**Versions 1.14.1 changelog (August 15th, 2023):**
+**Version 1.14.1 changelog (August 15th, 2023):**
 - Fixed an issue where the headshot percentage did not work in the scoreboard view if a user enabled the streamer mode in the game settings.
 
-**Versions 1.14.0 changelog (August 14th, 2023):**
+**Version 1.14.0 changelog (August 14th, 2023):**
 - Minor fixes and improvements.
 
-**Versions 1.13.8 changelog (August 7th, 2023):**
+**Version 1.13.8 changelog (August 7th, 2023):**
 - Added Economy, Rounds, Duels pages on match reports.
 - Added player party indicators on match report scoreboard.
 
