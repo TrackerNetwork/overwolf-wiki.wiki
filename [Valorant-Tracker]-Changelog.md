@@ -1,14 +1,17 @@
-**Version 1.16.2 changelog (October 5th, 2023) [continuous deployment, now available to 100% of the users]:**
+**Version 1.16.3 changelog (October 13th, 2023):**
+- Added a prompt to give feedback about the app.
+
+**Version 1.16.2 changelog (October 5th, 2023):**
 - TRN promotion images are now reduced in size.
 
-**Version 1.16.1 changelog (October 4th, 2023) [continuous deployment, now available to 100% of the users]:**
+**Version 1.16.1 changelog (October 4th, 2023):**
 - The DDΔ/Round (Delta Damage Per Round) stat is now available on the match timeline.
 - The match stats on the match timeline are available in the Team Deathmatch and Escalation game modes now.
 - Fixed an issue when more than 5 opponents were shown in live duels in Deathmatch.
 - Fixed an issue when the app counted kills and deaths in live duels during the warmup stage.
 - Fixed an issue where some Agent abilities caused the live Headshot Hit% stat to be inaccurate.
 
-**Version 1.16.0 changelog (October 2nd, 2023) [continuous deployment, now available to 100% of the users]:**
+**Version 1.16.0 changelog (October 2nd, 2023):**
 - Reworked and simplified the existing second screen window. Information on the second screen can be adjusted with the new hotkey (ALT+L by default).
 - New second screen window with Live Duels stats. You can toggle this feature in the app's settings.
 - Fixed the size of timeline window for certain resolutions and display scaling options.
