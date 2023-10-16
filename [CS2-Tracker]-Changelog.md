@@ -1,3 +1,7 @@
+**Version 0.0.9 changelog (October 16th, 2023):**
+- For fullscreen users, the app will now launch on the secondary display if one is available. (We're waiting for Valve to fix overlays for fullscreen users).
+- NEW: Live match scoreboard page.
+
 **Version 0.0.8 changelog (October 5th, 2023):**
 - Welcome and thank you for downloading the app! We're hard at work bringing the following features live ASAP!
 - Live match stats
