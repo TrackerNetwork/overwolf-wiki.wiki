@@ -1,6 +1,7 @@
 **Version 3.3.0 changelog (October 20th, 2023):**
 - Reworked and simplified the existing second screen window. Information on the second screen can be adjusted with the new hotkey (CTRL+L by default).
 - New second screen window with Live Duels stats. You can toggle this feature in the app's settings.
+- The app no longer supports matches tracked by the legacy app versions (v2.3.154 or earlier). These old matches will not appear in your match history anymore.
 
 **Version 3.2.8 changelog (September 21th, 2023):**
 - Fixed an issue where the player report feature did not work in match reports.
