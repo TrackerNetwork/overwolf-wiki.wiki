@@ -1,3 +1,6 @@
+**Version 0.0.11 changelog (October 20th, 2023):**
+- Fixed an issue causing KAST to be inaccurate.
+
 **Version 0.0.10 changelog (October 19th, 2023):**
 - Added Live Rivals on the Live Match Page.
 
