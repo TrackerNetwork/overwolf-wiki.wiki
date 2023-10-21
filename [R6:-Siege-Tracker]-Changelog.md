@@ -1,3 +1,6 @@
+**Version 3.3.1 changelog (October 21st, 2023):**
+- Fixed an issue where highlights could not be viewed from the in-game window.
+
 **Version 3.3.0 changelog (October 20th, 2023):**
 - Reworked and simplified the existing second screen window. Information on the second screen can be adjusted with the new hotkey (CTRL+L by default).
 - New second screen window with Live Duels stats. You can toggle this feature in the app's settings.
