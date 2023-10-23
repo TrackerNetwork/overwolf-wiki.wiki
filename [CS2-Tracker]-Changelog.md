@@ -1,3 +1,6 @@
+**Version 0.0.13 changelog (October 23rd, 2023):**
+- Fixed an issue related to team kills.
+
 **Version 0.0.12 changelog (October 23rd, 2023):**
 - Fixed an issue with the Live Match Rivals.
 
