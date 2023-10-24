@@ -1,3 +1,6 @@
+**Version 0.0.14 changelog (October 24th, 2023):**
+- Added "coming soon" page for Match History.
+
 **Version 0.0.13 changelog (October 23rd, 2023):**
 - Fixed an issue related to team kills.
 
