@@ -1,3 +1,8 @@
+**Version 1.17.0 changelog (October 31st, 2023):**
+- The app will show players who are in the same party on the Live Match page now. Please note that the party detection is based on the last 25 matches (in any game mode) played by each player participating in your current match. Actual parties in your current match may differ.
+- The new agent Iso is fully supported now.
+- Fixed an issue where the app failed to find stats of some players on the Live Match page if there are preceding spaces in their nicknames.
+
 **Version 1.16.3 changelog (October 13th, 2023):**
 - Added a prompt to give feedback about the app.
 
