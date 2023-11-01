@@ -1,3 +1,6 @@
+**Version 1.17.1 changelog (November 1st, 2023):**
+- Fixed an issue where the app failed to get current ranks after the game update.
+
 **Version 1.17.0 changelog (October 31st, 2023):**
 - The app will show players who are in the same party on the Live Match page now. Please note that the party detection is based on the last 25 matches (in any game mode) played by each player participating in your current match. Actual parties in your current match may differ.
 - The new agent Iso is fully supported now.
