@@ -1,3 +1,8 @@
+**Version 1.10.0 changelog (November 2nd, 2023):**
+- The minimum supported Overwolf version has been changed from 0.220.0 to 0.228.0.
+- The new legend Conduit is supported now.
+- The Revenant image has been updated.
+
 **Version 1.9.2 changelog (June 15th, 2023):**
 - If some highlights are not available on a disk anymore, they will be removed from the app automatically.
 - Minor layout improvements on the match history page.
