@@ -1,3 +1,6 @@
+**Version 1.17.2 changelog (November 6th, 2023):**
+- Quick adjustment.
+
 **Version 1.17.1 changelog (November 1st, 2023):**
 - Fixed an issue where the app failed to get current ranks after the game update.
 
