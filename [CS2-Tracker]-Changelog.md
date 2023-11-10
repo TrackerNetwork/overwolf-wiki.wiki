@@ -1,3 +1,7 @@
+**Version 0.0.15 changelog (November 10th, 2023):**
+- You can now grant us permission to generate your stats and match history. The ability to view these stats is coming soon.
+- Fixed an issue with Overwolf ad-free subscriptions.
+
 **Version 0.0.14 changelog (October 24th, 2023):**
 - Added "coming soon" page for Match History.
 
