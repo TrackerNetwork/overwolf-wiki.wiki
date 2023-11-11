@@ -1,3 +1,6 @@
+**Version 0.0.16 changelog (November 11th, 2023):**
+- Fixed an issue with the app's hotkey.
+
 **Version 0.0.15 changelog (November 10th, 2023):**
 - You can now grant us permission to generate your stats and match history. The ability to view these stats is coming soon.
 - Fixed an issue with Overwolf ad-free subscriptions.
