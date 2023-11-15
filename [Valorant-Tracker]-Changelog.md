@@ -1,3 +1,9 @@
+**Version 1.17.4 changelog (November 15th, 2023):**
+- Quick adjustment. [Version at 50%]
+
+**Version 1.17.3 changelog (November 15th, 2023):**
+- New welcome screen flow for new users.
+
 **Version 1.17.2 changelog (November 6th, 2023):**
 - Quick adjustment.
 
