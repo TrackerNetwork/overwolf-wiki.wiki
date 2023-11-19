@@ -1,6 +1,9 @@
+**Version 0.0.18 changelog (November 19th, 2023):**
+- Improved game mode detection
+
 **Version 0.0.17 changelog (November 17th, 2023):**
 - Fixed Premier rating icons appearing on the Live Match page during non-Premier matches.
-- Fixed an issue which prevented the app from appearing above other windows on your second screen.
+- Fixed an issue that prevented the app from appearing above other windows on your second screen.
 
 **Version 0.0.16 changelog (November 11th, 2023):**
 - Fixed an issue with the app's hotkey.
