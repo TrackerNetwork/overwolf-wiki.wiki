@@ -1,3 +1,6 @@
+**Version 1.5.0 changelog (November 27th, 2023):**
+- Optimizations and fixes for the latest Summoner ID / Riot ID changes.
+
 **Version 1.4.0 changelog (August 31st, 2023):**
 - New Second Screen Window: Live Team Scoreboard!
 - Overall fixes to some error reports.
