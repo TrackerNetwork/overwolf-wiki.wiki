@@ -1,3 +1,9 @@
+**Version 0.1.0 changelog (December 1st, 2023):**
+- You can now link your Steam account to the app.
+- You can now view your Match History and Match Reports.
+- You can now view your overview stats on our website, click on your username top left of the app. Overview stats will be added to the app's homepage soon.
+- Updated the app's theme colours.
+
 **Version 0.0.18 changelog (November 19th, 2023):**
 - Improved game mode detection.
 
