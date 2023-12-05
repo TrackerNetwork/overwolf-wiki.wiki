@@ -1,3 +1,7 @@
+**Version 1.18.0 changelog (December 5th, 2023):**
+- Added the new map "Drift".
+- Added giveaway promotion.
+
 **Version 1.17.4 changelog (November 15th, 2023):**
 - Quick adjustment. [Version at 50%]
 
