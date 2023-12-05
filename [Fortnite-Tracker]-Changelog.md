@@ -1,5 +1,5 @@
 **Version 3.9.0 changelog (December 5th, 2023):**
-- Fixed weapon and items not appearing on the match history page.
+- The database has been updated to support new weapons and consumable items.
 - Updated the welcome screen for first time users.
 - Added giveaway promotion.
 
