@@ -1,3 +1,8 @@
+**Version 3.9.0 changelog (December 5th, 2023):**
+- Fixed weapon and items not appearing on the match history page.
+- Updated the welcome screen for first time users.
+- Added giveaway promotion.
+
 **Version 3.8.2 changelog (September 6th, 2023):**
 - The minimum supported Overwolf version has been changed from 0.220.0 to 0.228.0.
 - The database has been updated to support new weapons and consumable items.
