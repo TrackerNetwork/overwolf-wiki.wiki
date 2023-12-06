@@ -1,3 +1,8 @@
+**Version 0.2.0 changelog (December 6th, 2023):**
+- Your overview stats are now available on the Home page.
+- Your current and peak rank/rating can be viewed in the sidebar (Premier and Wingman only).
+- Misc bug fixes.
+
 **Version 0.1.0 changelog (December 1st, 2023):**
 - You can now link your Steam account to the app.
 - You can now view your Match History and Match Reports.
