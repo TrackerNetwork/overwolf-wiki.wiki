@@ -1,3 +1,9 @@
+**Version 3.4.0 changelog (December 8th, 2023):**
+- The new operator "Tubarão" is fully supported now.
+- Tubarão's "Zoto Canister" gadget is fully supported now.
+- The new map "Lair" is fully supported now.
+- Updated the app's welcome screen for new users.
+
 **Version 3.3.1 changelog (October 21st, 2023):**
 - Fixed an issue where highlights could not be viewed from the in-game window.
 
