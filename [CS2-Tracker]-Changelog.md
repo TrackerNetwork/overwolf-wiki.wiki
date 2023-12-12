@@ -1,3 +1,9 @@
+**Version 0.2.1 changelog (December 12th, 2023):**
+- NEW: Highlights - Clip your best moments and watch them back.
+- Fixed a visual issue with premier rating emblem.
+- Added a "matches processing" message on the match history page and sidebar area.
+- Misc bug fixes.
+
 **Version 0.2.0 changelog (December 6th, 2023):**
 - Your overview stats are now available on the Home page.
 - Your current and peak rank/rating can be viewed in the sidebar (Premier and Wingman only).
