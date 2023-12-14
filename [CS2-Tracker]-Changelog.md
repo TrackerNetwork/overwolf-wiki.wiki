@@ -1,3 +1,6 @@
+**Version 0.2.2 changelog (December 14th, 2023):**
+- Fixed: Users that had not provided us access to their match history were not being prompted to do so.
+
 **Version 0.2.1 changelog (December 12th, 2023):**
 - NEW: Highlights - Clip your best moments and watch them back.
 - Fixed a visual issue with premier rating emblem.
