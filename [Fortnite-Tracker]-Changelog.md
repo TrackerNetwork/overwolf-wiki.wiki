@@ -1,3 +1,8 @@
+**Version 3.9.1 changelog (December 20th, 2023):**
+- Added current Battle Royale & Zero Build rank in the player context area.
+- Added peak rank to player kill notification popup.
+- Added teammate ranks to pre-match window.
+
 **Version 3.9.0 changelog (December 5th, 2023):**
 - The database has been updated to support new weapons and consumable items.
 - Updated the welcome screen for first time users.
