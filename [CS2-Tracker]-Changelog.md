@@ -1,3 +1,7 @@
+**Version 0.3.0 changelog (December 20th, 2023):**
+- Added "Maps" tab.
+- Fix for win prediction.
+
 **Version 0.2.2 changelog (December 14th, 2023):**
 - Fixed: Users that had not provided us access to their match history were not being prompted to do so.
 
