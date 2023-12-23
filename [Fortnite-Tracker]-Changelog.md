@@ -1,3 +1,6 @@
+**Version 3.9.2 changelog (December 23rd, 2023):**
+- Fixed an issue where the app failed to refresh stats for a small number of users due to server issues.
+
 **Version 3.9.1 changelog (December 20th, 2023):**
 - Added current Battle Royale & Zero Build rank in the player context area.
 - Added peak rank to player kill notification popup.
