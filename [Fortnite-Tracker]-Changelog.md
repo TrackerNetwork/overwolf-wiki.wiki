@@ -1,3 +1,6 @@
+**Version 3.9.3 changelog (December 26th, 2023):**
+- Minor improvements.
+
 **Version 3.9.2 changelog (December 23rd, 2023):**
 - Fixed an issue where the app failed to refresh stats for a small number of users due to server issues.
 
