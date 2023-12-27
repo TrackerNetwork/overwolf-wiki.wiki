@@ -1,3 +1,6 @@
+**Version 0.3.1 changelog (December 27th, 2023):**
+- Fixed issue for non-logged-in users on the new "Maps" tab
+
 **Version 0.3.0 changelog (December 20th, 2023):**
 - Added "Maps" tab.
 - Fix for win prediction.
