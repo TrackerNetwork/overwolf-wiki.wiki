@@ -1,3 +1,8 @@
+**Version 1.6.0 changelog (December 27th, 2023):**
+- NEW FEATURE: Summoners Spell Timers! You can now easily mark a used spell by the enemy team, including the ultimate spell.
+- Improvements for the latest Summoner ID / Riot ID changes made by Riot last month.
+- Various other improvements and fixes to make the app faster and better.
+
 **Version 1.5.0 changelog (November 27th, 2023):**
 - Optimizations and fixes for the latest Summoner ID / Riot ID changes.
 
