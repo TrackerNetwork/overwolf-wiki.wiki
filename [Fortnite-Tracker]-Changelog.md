@@ -1,3 +1,9 @@
+**Version 3.10.0 changelog (December 31st, 2023):**
+- The kill feed notification will show both BR Peak and ZB Peak ranks now.
+- The tiles of items on the Item Shop page are slightly bigger now.
+- Minor improvements.
+- This is the last app update this year. Stay tuned, more updates and new features are ahead. Happy New Year!
+
 **Version 3.9.3 changelog (December 26th, 2023):**
 - Minor improvements.
 
