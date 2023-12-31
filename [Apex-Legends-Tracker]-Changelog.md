@@ -1,3 +1,8 @@
+**Version 1.10.1 changelog (December 31st, 2023):**
+- The welcome image has been updated for new users.
+
+This is the last app update this year. Stay tuned, more updates and new features are ahead. Happy New Year!
+
 **Version 1.10.0 changelog (November 2nd, 2023):**
 - The minimum supported Overwolf version has been changed from 0.220.0 to 0.228.0.
 - The new legend Conduit is supported now.
@@ -151,7 +156,7 @@ Important notes:
 - All players and squads are sorted in Live Match based on their kills and knockdowns in the current match.
 - Players and squads will not be marked as eliminated in Live Match to avoid unfair play.
 
-**Version 1.5.2 changelog (June 18st, 2021):**
+**Version 1.5.2 changelog (June 18th, 2021):**
 - Added Arenas stats tracking.
 
 **Version 1.5.1 changelog (May 21st, 2021):**
