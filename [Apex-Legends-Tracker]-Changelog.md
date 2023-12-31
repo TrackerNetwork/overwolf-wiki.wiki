@@ -3,6 +3,8 @@
 
 This is the last app update this year. Stay tuned, more updates and new features are ahead. Happy New Year!
 
+
+
 **Version 1.10.0 changelog (November 2nd, 2023):**
 - The minimum supported Overwolf version has been changed from 0.220.0 to 0.228.0.
 - The new legend Conduit is supported now.
