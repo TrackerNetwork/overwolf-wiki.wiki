@@ -1,3 +1,12 @@
+**Version 0.4.0 changelog (January 4th, 2024):**
+- Happy New Year! Let's start off 2024 with a bang!
+- NEW: Live Match Career Stats: See career stats on players in your current match. The stats you see are from matches we've analysed.
+- NEW: Added FACEIT ranks to live match pages.
+- Fixed: In some cases Highlights were not saving correctly.
+- Fixed: In some cases, the app would not auto launch upon match start.
+- Fixed: Your Wingman teammate would appear in the Live Rivals section after switching sides.
+- Fixed: Players with a hashtag(#) in their username could not link their account to the app manually.
+
 **Version 0.3.1 changelog (December 27th, 2023):**
 - Fixed issue for non-logged-in users on the new "Maps" tab
 
