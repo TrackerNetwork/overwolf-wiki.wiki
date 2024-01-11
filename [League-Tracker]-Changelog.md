@@ -1,3 +1,10 @@
+**Version 1.6.1 changelog (January 11th, 2024):**
+- Added a new option to turn off the spell timer in the app's settings.
+- Added match summary notification to 2v2 Arena mode.
+- Fixed broken Champions tab.
+- Improved LCU API fallback when Live match API isn't available.
+- Other small fixes.
+
 **Version 1.6.0 changelog (December 27th, 2023):**
 - NEW FEATURE: Summoners Spell Timers! You can now easily mark a used spell by the enemy team, including the ultimate spell.
 - Improvements for the latest Summoner ID / Riot ID changes made by Riot last month.
