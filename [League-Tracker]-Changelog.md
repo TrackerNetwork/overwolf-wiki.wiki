@@ -1,3 +1,6 @@
+**Version 1.6.2 changelog (January 15th, 2024):**
+- Fixed an issue that could break the brand new spells timer feature.
+
 **Version 1.6.1 changelog (January 11th, 2024):**
 - Added a new option to turn off the spell timer in the app's settings.
 - Added match summary notification to 2v2 Arena mode.
