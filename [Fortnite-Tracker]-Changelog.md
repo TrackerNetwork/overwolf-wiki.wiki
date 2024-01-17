@@ -1,3 +1,6 @@
+**Version 3.10.1 changelog (January 17th, 2023):**
+- Improved Overwolf browser experience.
+
 **Version 3.10.0 changelog (December 31st, 2023):**
 - The kill feed notification will show both BR Peak and ZB Peak ranks now.
 - The tiles of items on the Item Shop page are slightly bigger now.
