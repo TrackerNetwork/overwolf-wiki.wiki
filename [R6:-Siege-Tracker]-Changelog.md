@@ -1,3 +1,6 @@
+**Version 3.4.1 changelog (January 17th, 2024):**
+- Improved Overwolf browser experience.
+
 **Version 3.4.0 changelog (December 8th, 2023):**
 - The new operator "Tubarão" is fully supported now.
 - Tubarão's "Zoto Canister" gadget is fully supported now.
