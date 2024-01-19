@@ -1,5 +1,5 @@
 **Version 1.18.2 changelog (January 19th, 2023):**
--The new weapon Outlaw is fully supported now.
+- The new weapon Outlaw is fully supported now.
 
 **Version 1.18.1 changelog (December 31st, 2023):**
 - The current level is shown for all players on the live match page now. If you do not want other players to see your level, make sure to change your in-game settings to hide it.
