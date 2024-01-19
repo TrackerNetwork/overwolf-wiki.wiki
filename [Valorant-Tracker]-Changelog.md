@@ -1,6 +1,9 @@
+**Version 1.18.2 changelog (January 19th, 2023):**
+-The new weapon Outlaw is fully supported now.
+
 **Version 1.18.1 changelog (December 31st, 2023):**
 - The current level is shown for all players on the live match page now. If you do not want other players to see your level, make sure to change your in-game settings to hide it.
-- This is the last app update this year. Stay tuned, more updates and new features are ahead. Happy New Year!
+- This is the last app update this year. Stay tuned. More updates and new features are ahead. Happy New Year!
 
 **Version 1.18.0 changelog (December 5th, 2023):**
 - Added the new map "Drift".
