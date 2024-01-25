@@ -1,4 +1,4 @@
-**Version 1.18.2 changelog (January 19th, 2023):**
+**Version 1.18.2 changelog (January 19th, 2024):**
 - The new weapon Outlaw is fully supported now.
 
 **Version 1.18.1 changelog (December 31st, 2023):**
