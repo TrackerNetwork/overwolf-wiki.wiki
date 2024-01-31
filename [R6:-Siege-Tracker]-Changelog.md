@@ -1,3 +1,11 @@
+**Version 3.4.2 changelog (January 31st, 2024):**
+- First of all, apologies for the long outage to live match tracking. The latest game patch caused a lot of issues. More fixes are still required, some have no ETA's. Get updates via [Twitter](https://twitter.com/R6Tracker) and [Discord](https://discord.gg/trackernetwork).
+- Live match career stats tracking re-enabled. Quick Match, Event and Arcade players currently can't get stats on players that join the match late.
+- Live match scoreboard temp disabled due to tracking issues.
+- Live match rivals re-enabled, but inaccuracies may be present on "Killed By" due to tracking issues.
+- Live match timeline re-enabled, but previous rounds are currently discarded due to phase/round tracking issues.
+- Match history and reports are not enabled. Operator, map, weapon, rivals/allies stats have all been temp disabled due to tracking issues.
+
 **Version 3.4.1 changelog (January 17th, 2024):**
 - Improved Overwolf browser experience.
 
