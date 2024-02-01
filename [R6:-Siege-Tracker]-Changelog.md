@@ -1,3 +1,7 @@
+**Version 3.4.4 changelog (February 1st, 2024):**
+- Fixed: Playing in a party could cause the app to incorrectly identify who you are, and link the incorrect account to the app. If you were affected by this issue, you can unlink the incorrect account, instructions [here](https://i.imgur.com/tfr6bLy.png).
+- Changed service status messaging and outage warnings.
+
 **Version 3.4.2 changelog (January 31st, 2024):**
 - First of all, apologies for the long outage to live match tracking. The latest game patch caused a lot of issues. More fixes are still required, some have no ETA's. Get updates via [Twitter](https://twitter.com/R6Tracker) and [Discord](https://discord.gg/trackernetwork).
 - Live match career stats tracking re-enabled. Quick Match, Event and Arcade players currently can't get stats on players that join the match late.
