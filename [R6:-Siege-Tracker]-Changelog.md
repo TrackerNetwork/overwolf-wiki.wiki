@@ -1,3 +1,6 @@
+**Version 3.4.5 changelog (February 2nd, 2024):**
+- Improved local user detection and auto account linking.
+
 **Version 3.4.4 changelog (February 1st, 2024):**
 - Fixed: Playing in a party could cause the app to incorrectly identify who you are, and link the incorrect account to the app. If you were affected by this issue, you can unlink the incorrect account, instructions [here](https://i.imgur.com/tfr6bLy.png).
 - Changed service status messaging and outage warnings.
