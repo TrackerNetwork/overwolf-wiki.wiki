@@ -1,3 +1,6 @@
+**Version 2.0.0 changelog (February 5th, 2024):**
+- Major update: Many under-the-hood changes to the app's core to improve the overall experience, speed, and scalability.
+
 **Version 1.6.2 changelog (January 15th, 2024):**
 - Fixed an issue that could break the brand new spells timer feature.
 
