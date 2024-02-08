@@ -1,3 +1,6 @@
+**Version 0.5.0 changelog (February 8th, 2024):**
+- Added live match support for Arms Race.
+
 **Version 0.4.0 changelog (January 4th, 2024):**
 - Happy New Year! Let's start off 2024 with a bang!
 - NEW: Live Match Career Stats: See career stats on players in your current match. The stats you see are from matches we've analysed.
