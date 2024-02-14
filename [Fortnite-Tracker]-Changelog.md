@@ -1,4 +1,7 @@
-**Version 3.10.1 changelog (January 17th, 2023):**
+**Version 3.10.2 changelog (February 14th, 2024):**
+- Internal updates.
+
+**Version 3.10.1 changelog (January 17th, 2024):**
 - Improved Overwolf browser experience.
 
 **Version 3.10.0 changelog (December 31st, 2023):**
