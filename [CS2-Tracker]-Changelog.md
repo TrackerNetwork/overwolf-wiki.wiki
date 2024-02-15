@@ -1,3 +1,6 @@
+**Version 0.5.1 changelog (February 15th, 2024):**
+- Improved Live Match behaviour if the app was launched mid-match.
+
 **Version 0.5.0 changelog (February 8th, 2024):**
 - Added live match support for Arms Race.
 
