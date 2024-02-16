@@ -1,3 +1,6 @@
+**Version 3.4.6 changelog (February 16th, 2024):**
+- The scoreboard is back, but we're still working on fixes for other app features.
+
 **Version 3.4.5 changelog (February 2nd, 2024):**
 - Improved local user detection and auto account linking.
 
