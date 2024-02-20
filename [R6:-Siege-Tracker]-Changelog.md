@@ -1,3 +1,7 @@
+**Version 3.4.7 changelog (February 20th, 2024):**
+- Various fixes.
+- Please note that some features are still disabled, we will enable them in the next update.
+
 **Version 3.4.6 changelog (February 16th, 2024):**
 - The scoreboard is back, but we're still working on fixes for other app features.
 
