@@ -1,3 +1,9 @@
+**Version 3.4.8 changelog (February 23rd, 2024):**
+- Match history and reports are fixed.
+- Post match operator, map, weapon, ally/rival stats are fixed.
+- Various reliability improvements.
+- Please note, Quick Match and Arcade Mode players won't be able to view stats on players that join the match late. We currently have no ETA for a fix.
+
 **Version 3.4.7 changelog (February 20th, 2024):**
 - Various fixes.
 - Please note that some features are still disabled, we will enable them in the next update.
