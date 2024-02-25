@@ -1,3 +1,7 @@
+**Version 3.5.0 changelog (February 25th, 2024):**
+- "Played With/ Against" counter returns to the live match page.
+- Additional reliability improvements.
+
 **Version 3.4.8 changelog (February 23rd, 2024):**
 - Match history and reports are fixed.
 - Post-match operator, map, weapon, ally/rival stats are fixed.
