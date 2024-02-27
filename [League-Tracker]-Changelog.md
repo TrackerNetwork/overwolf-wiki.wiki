@@ -1,3 +1,7 @@
+**Version 2.1.0 changelog (February 27th, 2024):**
+- NEW FEATURE: Jungle Timers! Took some time, we know. But it's finally here.
+- More optimization to make sure the app runs faster and more smoothly.
+
 **Version 2.0.0 changelog (February 5th, 2024):**
 - Major update: Many under-the-hood changes to the app's core to improve the overall experience, speed, and scalability.
 
