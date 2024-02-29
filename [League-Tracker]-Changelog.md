@@ -1,3 +1,7 @@
+**Version 2.1.1 changelog (February 29th, 2024):**
+- Fixed an issue with the live scoreboard for premium users.
+- Other small fixes.
+
 **Version 2.1.0 changelog (February 27th, 2024):**
 - NEW FEATURE: Jungle Timers! Took some time, we know. But it's finally here.
 - More optimization to make sure the app runs faster and more smoothly.
