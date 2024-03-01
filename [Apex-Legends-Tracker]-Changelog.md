@@ -1,3 +1,12 @@
+**Version 1.10.2 changelog (March 1st, 2023):**
+- The game mode selector allows to choose the "Mixtape" game mode now.
+- "Team Deathmatch", "Gun Run" and "Control" playlists are now accessible in the playlist selector when the "Mixtape" game mode is chosen.
+- "Final Fantasy VII Takeover" and "Straight Shot" playlists are supported now.
+- Fixed an issue where the app failed to detect that a new match started.
+- Fixed an issue where the app tracked the same kill feed event twice which affected stats. This issue mostly happened in Mixtape playlists when a local player died.
+- Fixed an issue where the app failed to identify a local player's legend in some cases.
+- Fixed an issue where some Mixtape matches did not show up in match history if the app failed to identify a local player's legend.
+
 **Version 1.10.1 changelog (December 31st, 2023):**
 - The welcome image has been updated for new users.
 - This is the last app update this year. Stay tuned, more updates and new features are ahead. Happy New Year!
