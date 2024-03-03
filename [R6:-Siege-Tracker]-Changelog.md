@@ -1,3 +1,9 @@
+**Version 3.5.1 changelog (March 3rd, 2024):**
+- Current operators are shown in the live match scoreboard now.
+- Fixed an issue that caused names of players not to appear in match reports on the website.
+- Fixed an issue where the app displayed career stats of the same player when several players use the same privacy name.
+- Fixed an issue which caused frozen UI in certain circumstances.
+
 **Version 3.5.0 changelog (February 25th, 2024):**
 - "Played With/ Against" counter returns to the live match page.
 - Additional reliability improvements.
