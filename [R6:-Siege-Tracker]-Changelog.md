@@ -1,3 +1,7 @@
+**Version 3.5.2 changelog (March 13th, 2024):**
+- The new operator "Deimos" is fully supported now.
+- The new ".44 Vendetta" handgun is being tracked now.
+
 **Version 3.5.1 changelog (March 3rd, 2024):**
 - Current operators are shown in the live match scoreboard now.
 - Fixed an issue that caused names of players not to appear in match reports on the website.
