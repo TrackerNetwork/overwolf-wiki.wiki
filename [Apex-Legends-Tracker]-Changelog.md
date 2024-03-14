@@ -1,3 +1,8 @@
+**Version 1.10.3 changelog (March 14th, 2023):**
+- "The Hunt Trios" playlist is supported now.
+- Fixed an issue where the app failed to track some stats after the game update.
+- Minor improvements for better support of Mixtape playlists.
+
 **Version 1.10.2 changelog (March 1st, 2023):**
 - The game mode selector allows to choose the "Mixtape" game mode now.
 - "Team Deathmatch", "Gun Run" and "Control" playlists are now accessible in the playlist selector when the "Mixtape" game mode is chosen.
