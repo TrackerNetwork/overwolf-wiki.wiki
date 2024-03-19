@@ -1,3 +1,6 @@
+**Version 3.5.3 changelog (March 19th, 2024):**
+- Further fixes for roster events.
+
 **Version 3.5.2 changelog (March 13th, 2024):**
 - The new operator "Deimos" is fully supported now.
 - The new ".44 Vendetta" handgun is being tracked now.
