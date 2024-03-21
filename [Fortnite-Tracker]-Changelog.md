@@ -1,3 +1,7 @@
+**Version 3.10.3 changelog (March 21st, 2024):**
+- The database has been updated to support new weapons and items.
+- Fixed: Expanding a console player's profile sometimes led to a "404 Not Found" page.
+
 **Version 3.10.2 changelog (February 14th, 2024):**
 - Internal updates.
 
