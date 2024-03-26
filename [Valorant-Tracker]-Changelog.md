@@ -1,3 +1,9 @@
+**Version 1.19.0 changelog (March 26th, 2024):**
+- The minimum supported Overwolf version is 0.241.0 now. Please make sure your Overwolf client is up-to-date to get this app update!
+- With this update, we are deprecating the Overwolf browser that was used to open links in the app. Now, we use the in-app web view to open links which allows smoother experience. If you prefer to use your system browser, you can easily switch to it from the web view. Please note that the web view functionality is slightly limited due to imposed security policies.
+- The new agent Clove is fully supported now.
+- Fixed an issue where some live match features stopped working after the latest game update.
+
 **Version 1.18.2 changelog (January 19th, 2024):**
 - The new weapon Outlaw is fully supported now.
 
