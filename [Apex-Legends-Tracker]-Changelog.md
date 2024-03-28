@@ -1,9 +1,14 @@
-**Version 1.10.3 changelog (March 14th, 2023):**
+**Version 1.11.0 changelog (March 28th, 2024):**
+- The minimum supported Overwolf version is 0.241.0 now. Please make sure your Overwolf client is up-to-date to get this app update!
+- With this update, we are deprecating the Overwolf browser that was used to open links in the app. Now, we use the in-app web view to open links which allows smoother experience. If you prefer to use your system browser, you can easily switch to it from the web view. Please note that the web view functionality is slightly limited due to imposed security policies.
+- The "Lockdown" playlist is supported now. Select the Mixtape game mode in the app to see your stats and matches in this playlist.
+
+**Version 1.10.3 changelog (March 14th, 2024):**
 - "The Hunt Trios" playlist is supported now.
 - Fixed an issue where the app failed to track some stats after the game update.
 - Minor improvements for better support of Mixtape playlists.
 
-**Version 1.10.2 changelog (March 1st, 2023):**
+**Version 1.10.2 changelog (March 1st, 2024):**
 - The game mode selector allows to choose the "Mixtape" game mode now.
 - "Team Deathmatch", "Gun Run" and "Control" playlists are now accessible in the playlist selector when the "Mixtape" game mode is chosen.
 - "Final Fantasy VII Takeover" and "Straight Shot" playlists are supported now.
