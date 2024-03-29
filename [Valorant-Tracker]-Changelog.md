@@ -1,3 +1,7 @@
+**Version 1.19.1 changelog (March 29th, 2024):**
+- Partially fixed an issue where the app failed to detect levels and parties on the Live Match page for some users. If you are still experiencing this issue, please contact us to help us verify some other possible ways to fix it.
+- Fixed an issue where the app failed to make a profile public upon request.
+
 **Version 1.19.0 changelog (March 26th, 2024):**
 - The minimum supported Overwolf version is 0.241.0 now. Please make sure your Overwolf client is up-to-date to get this app update!
 - With this update, we are deprecating the Overwolf browser that was used to open links in the app. Now, we use the in-app web view to open links which allows smoother experience. If you prefer to use your system browser, you can easily switch to it from the web view. Please note that the web view functionality is slightly limited due to imposed security policies.
