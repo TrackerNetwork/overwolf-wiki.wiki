@@ -1,3 +1,7 @@
+**Version 0.5.2 changelog (April 1st, 2024):**
+- Updated the app's welcome screen for new users.
+- With this update, we are deprecating the Overwolf browser that was used to open links in the app. Now, we use the in-app web view to open links which allows smoother experience. If you prefer to use your system browser, you can easily switch to it from the web view. Please note that the web view functionality is slightly limited due to imposed security policies.
+
 **Version 0.5.1 changelog (February 15th, 2024):**
 - Improved Live Match behaviour if the app was launched mid-match.
 
