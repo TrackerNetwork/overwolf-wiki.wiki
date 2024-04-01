@@ -1,3 +1,7 @@
+**Version 2.1.2 changelog (April 1st, 2024):**
+- Updated the app's welcome screen for new users.
+- With this update, we are deprecating the Overwolf browser that was used to open links in the app. Now, we use the in-app web view to open links which allows smoother experience. If you prefer to use your system browser, you can easily switch to it from the web view. Please note that the web view functionality is slightly limited due to imposed security policies.
+
 **Version 2.1.1 changelog (February 29th, 2024):**
 - Fixed an issue with the live scoreboard for premium users.
 - Other small fixes.
