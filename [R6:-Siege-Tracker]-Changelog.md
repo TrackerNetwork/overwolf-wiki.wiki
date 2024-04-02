@@ -1,3 +1,6 @@
+**Version 3.5.4 changelog (April 2nd, 2024):**
+- Further fixes for roster events.
+
 **Version 3.5.3 changelog (March 19th, 2024):**
 - Further fixes for roster events.
 
