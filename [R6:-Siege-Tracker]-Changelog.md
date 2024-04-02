@@ -1,3 +1,12 @@
+**Version 3.6.0 changelog (April 2nd, 2024):**
+- The minimum supported Overwolf version is 0.241.0 now. Please make sure your Overwolf client is up-to-date to get this app update!
+- With this update, we are deprecating the Overwolf browser that was used to open links in the app. Now, we use the in-app web view to open links which allows smoother experience. If you prefer to use your system browser, you can easily switch to it from the web view. Please note that the web view functionality is slightly limited due to imposed security policies.
+- Additional roster fixes. You should now be able to see stats on players that join the match late.
+- The data on the live match page will stay available until a new match overrides the data. 
+- Fixed incorrect party indicators on the site match report.
+- The match outcome notification will now appear in the main lobby.
+- Fixed an issue which caused the match history page to show a blank page in certain edge cases.
+
 **Version 3.5.4 changelog (April 2nd, 2024):**
 - Further fixes for roster events.
 
