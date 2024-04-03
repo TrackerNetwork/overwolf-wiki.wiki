@@ -1,3 +1,9 @@
+**Version 3.6.1 changelog (April 3rd, 2024):**
+- Fixed an issue where the app window became completely irresponsive in some cases.
+- Fixed an issue where the same player appeared on the Live Match page twice while playing Arcade.
+- Fixed an issue where the live match data disappeared between matches on the second screen window.
+
+
 **Version 3.6.0 changelog (April 2nd, 2024):**
 - The minimum supported Overwolf version is 0.241.0 now. Please make sure your Overwolf client is up-to-date to get this app update!
 - With this update, we are deprecating the Overwolf browser that was used to open links in the app. Now, we use the in-app web view to open links which allows smoother experience. If you prefer to use your system browser, you can easily switch to it from the web view. Please note that the web view functionality is slightly limited due to imposed security policies.
