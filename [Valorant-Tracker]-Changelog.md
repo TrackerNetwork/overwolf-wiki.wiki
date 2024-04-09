@@ -1,4 +1,4 @@
-**Version 1.20.0 changelog (April 9th, 2024) (These changes are currently available to 5% of our users):**
+**Version 1.20.0 changelog (April 9th, 2024) (These changes are currently available to 25% of our users):**
 - Redesigned the settings page.
 - You can now sign in with your Tracker Network account. Use your Tracker Network account to activate your Premium membership benefits across all your Valorant accounts and more.
 
