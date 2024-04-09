@@ -1,3 +1,7 @@
+**Version 1.20.0 changelog (April 9th, 2024) (These changes are currently available to 5% of our users):**
+- Redesigned the settings page.
+- You can now sign in with your Tracker Network account. Use your Tracker Network account to activate your Premium membership benefits across all your Valorant accounts and more.
+
 **Version 1.19.1 changelog (March 29th, 2024):**
 - Partially fixed an issue where the app failed to detect levels and parties on the Live Match page for some users. If you are still experiencing this issue, please contact us to help us verify some other possible ways to fix it.
 - Fixed an issue where the app failed to make a profile public upon request.
