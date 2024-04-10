@@ -1,3 +1,6 @@
+**Version 3.11.1 changelog (April 10th, 2024):**
+- Fixed an issue where the app identified incorrect rarity of Uncommon and Exotic items.
+
 **Version 3.11.0 changelog (March 29th, 2024):**
 - The minimum supported Overwolf version is 0.241.0 now. Please make sure your Overwolf client is up-to-date to get this app update!
 - With this update, we are deprecating the Overwolf browser that was used to open links in the app. Now, we use the in-app web view to open links which allows smoother experience. If you prefer to use your system browser, you can easily switch to it from the web view. Please note that the web view functionality is slightly limited due to imposed security policies.
