@@ -1,3 +1,7 @@
+**Version 1.20.2 changelog (April 18th, 2024):**
+- The app now allows to change the monitor used to display second screen features. Check the new "Second Screen" section in the app settings to modify your preferences.
+- Minor improvements and additions in "General" and "Troubleshooting" sections in the app settings.
+
 **Version 1.20.1 changelog (April 17th, 2024):**
 - Various fixes for game patch 8.07.
 
