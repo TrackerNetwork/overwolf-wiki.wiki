@@ -1,3 +1,6 @@
+**Version 3.6.3 changelog (April 22nd, 2024):**
+- Fixed an issue which prevented video highlights from the final round saving.
+
 **Version 3.6.2 changelog (April 11th, 2024):**
 - The app now properly detects kills and deaths caused by the "Cluster Charge" gadget.
 - Fixed an issue where the app failed to detect the local player's team and track clutches.
