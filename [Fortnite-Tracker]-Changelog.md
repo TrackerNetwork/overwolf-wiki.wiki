@@ -1,3 +1,6 @@
+**Version 3.11.2 changelog (April 23rd, 2024):**
+- The database has been updated to support new weapons and consumable items.
+
 **Version 3.11.1 changelog (April 10th, 2024):**
 - Fixed an issue where the app identified incorrect rarity of Uncommon and Exotic items.
 
