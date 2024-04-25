@@ -1,3 +1,6 @@
+**Version 1.11.2 changelog (April 25th, 2024):**
+- The "Three Strikes" playlist is fully supported now.
+
 **Version 1.11.1 changelog (April 2nd, 2024):**
 - "April Fools" playlists are fully supported now (includes Trios, Team Deathmatch, Gun Run, and Control).
 
