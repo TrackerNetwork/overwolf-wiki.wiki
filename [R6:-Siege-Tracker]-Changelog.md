@@ -1,3 +1,7 @@
+**Version 3.6.4 changelog (April 25th, 2024):**
+- Fixed an issue where the playlist selector became blank in some cases.
+- Fixed an issue where the app displayed "Loading Stats..." indefinitely on the live match page in some cases.
+
 **Version 3.6.3 changelog (April 22nd, 2024):**
 - Fixed an issue which prevented video highlights from the final round saving.
 
