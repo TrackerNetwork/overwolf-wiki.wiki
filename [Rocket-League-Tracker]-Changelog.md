@@ -1,3 +1,20 @@
+**Version 3.0.0 changelog (May 6th, 2024)(Currently available to 40% of users):**
+- We've introduced a tonne of changes to improve the app and provide a better experience for you all. All the changes can be found below, we'd love to hear your feedback!
+- We've bumped the minimum supported Overwolf version from 0.220.0 to 0.241.0. If you are reading this message in the old app, please make sure your Overwolf client is up-to-date.
+- When you join a match, you won't see the roster window with an advert anymore. You'll now see a tidy roster overlay at the top of your screen with each player's current and peak MMR.
+- The Live Match page has been updated. There is now a "Career Stats" and "Scoreboard" tab. Career stats will now show performance metrics on each player in your match, rather than record stats. The stats will be applicable to your current playlist, you can manually change what stats you see with the three dots located next to the playlist name. The scoreboard tab will keep track of your current match stats.
+- New second screen controls (if you have a second monitor): Switch between the "Career Stats" and "Scoreboard" view with the (default) hotkey "Ctrl+T".
+- Check out the new "Detailed Reports" tab on the Match History page. You can find the roster and scoreboard for each match, and review your performance trends.
+- Added a "Match Outcome" notification at the end of each match, you can quickly open the detailed match report when this notification appears.
+- You can now click on any player on the live match or detailed report pages to open their full stats profile in a webview.
+- We also improved your match history to help you better understand your recent performance in different playlists.
+- If you are a completely new app user or you want to switch your game account in the app, you can link and unlink your current game account manually now. It's also still possible to link your game account automatically by playing a match while the app is running.
+- Various design updates.
+- Don't forget to check the new settings page! It's possible to configure various aspects of the app now.
+- There are many other changes we didn't include in this changelog.
+- If you like this update, please let us know! We will continue improving the app based on your feedback.
+
+
 **Version 2.7.0 changelog (June 13th, 2023):**
 - The minimum supported Overwolf version has been changed from 0.194.0 to 0.220.0.
 - The app icon has been updated.
