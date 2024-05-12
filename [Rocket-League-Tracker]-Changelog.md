@@ -1,5 +1,7 @@
 We heard your feedback about the new version. We are working on improvements and fixes. Please stay tuned. Thank you!
 
+** **
+
 **Version 3.0.1 changelog (May 12th, 2024):**
 - Fixed an issue where the app failed to load profile stats.
 - Fixed an issue where the app failed to open the second screen window on the monitor selected in the app settings.
