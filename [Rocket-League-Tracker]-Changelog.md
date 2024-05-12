@@ -1,5 +1,6 @@
 We heard your feedback about the new version. We are working on improvements and fixes. Please stay tuned. Thank you!
 
+
 **Version 3.0.0 changelog (May 6th, 2024) [Currently available to 40% of users]:**
 - We've introduced a tonne of changes to improve the app and provide a better experience for you all. All the changes can be found below, we'd love to hear your feedback!
 - We've bumped the minimum supported Overwolf version from 0.220.0 to 0.241.0. If you are reading this message in the old app, please make sure your Overwolf client is up-to-date.
