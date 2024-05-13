@@ -11,14 +11,12 @@ We heard your feedback about the new version. We are working on improvements and
 - Fixed the alignment of "Peak Rank" on the Live Match page
 - Fixed the "Hide/Show Second Screen" window button on the Live Match page.
 
-
-
 **Version 3.0.1 changelog (May 12th, 2024):**
 - Fixed an issue where the app failed to load profile stats.
 - Fixed an issue where the app failed to open the second screen window on the monitor selected in the app settings.
 - Fixed an issue where the app failed to close match reports.
 
-**Version 3.0.0 changelog (May 6th, 2024) [Currently available to 100% of users]:**
+**Version 3.0.0 changelog (May 6th, 2024):**
 - We've introduced a tonne of changes to improve the app and provide a better experience for you all. All the changes can be found below, we'd love to hear your feedback!
 - We've bumped the minimum supported Overwolf version from 0.220.0 to 0.241.0. If you are reading this message in the old app, please make sure your Overwolf client is up-to-date.
 - When you join a match, you won't see the roster window with an advert anymore. You'll now see a tidy roster overlay at the top of your screen with each player's current and peak MMR.
@@ -33,7 +31,6 @@ We heard your feedback about the new version. We are working on improvements and
 - Don't forget to check the new settings page! It's possible to configure various aspects of the app now.
 - There are many other changes we didn't include in this changelog.
 - If you like this update, please let us know! We will continue improving the app based on your feedback.
-
 
 **Version 2.7.0 changelog (June 13th, 2023):**
 - The minimum supported Overwolf version has been changed from 0.194.0 to 0.220.0.
