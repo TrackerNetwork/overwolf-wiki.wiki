@@ -1,6 +1,17 @@
 We heard your feedback about the new version. We are working on improvements and fixes. Please stay tuned. Thank you!
 
 ** **
+**Version 3.0.2 changelog (May 13th, 2024):**
+- Thank you for your feedback around the new update, this is the first wave of changes, more coming soon. 
+- You can now switch the playlist stats mid-match with the hotkey CTRL+G. This functionality will also be applied to the new Roster Overlay soon.
+- Increased the size of the new Roster Overlay
+- The new Roster Overlay will now persist on your screen. You can hide/show this overlay with the hotkey CTRL+X
+- The second screen window will now show Career Stats by default, rather than the Scoreboard stats.
+- The new "Matchup" stats on the Live Match page did not appear in some circumstances.
+- Fixed the alignment of "Peak Rank" on the Live Match page
+- Fixed the "Hide/Show Second Screen" window button on the Live Match page.
+
+
 
 **Version 3.0.1 changelog (May 12th, 2024):**
 - Fixed an issue where the app failed to load profile stats.
