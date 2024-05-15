@@ -1,3 +1,7 @@
+**Version 3.6.5 changelog (May 15th, 2024):**
+- TEMPORARILY removed top attack/defence operator next to each player on the Live Match career stats page. This was removed due to an issue on Ubisoft's end.
+- Added "KPM" (Average Kills Per Match), and stats from last 4 seasons to the Live Match career stats page. Last 4 seasons includes stats from Ranked, Standard and Quick Match.
+
 **Version 3.6.4 changelog (April 25th, 2024):**
 - Fixed an issue where the playlist selector became blank in some cases.
 - Fixed an issue where the app displayed "Loading Stats..." indefinitely on the live match page in some cases.
