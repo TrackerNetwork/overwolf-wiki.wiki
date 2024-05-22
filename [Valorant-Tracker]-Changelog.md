@@ -1,3 +1,12 @@
+**Version 1.21.0 changelog (May 22nd, 2024):**
+- The app now supports customization of stats shown in the "Career" view on the live match page.
+- The app now supports customization of stats shown in the teammates widget on the agent select screen.
+- The app now shows the Act in which a player reached their peak rank in Competitive. Please note that a player must make their profile public on Tracker Network for their peak rank to appear in the app.
+- The app now provides a summary of three previous Acts in the "Previous Acts" view on the live match page: Competitive ranks as well as win % and the number of played matches in the currently played playlist. Please note that a player must make their profile public on Tracker Network for their stats to appear in the app.
+- Minor UI improvements on the live match page.
+- Minor UI improvements in the "Performance" view in match reports.
+- Minor fixes and improvements.
+
 **Version 1.20.3 changelog (April 23rd, 2024):**
 - Fixed an issue when the app failed to get some live match data for some users.
 
