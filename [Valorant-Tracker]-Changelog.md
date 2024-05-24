@@ -1,3 +1,7 @@
+**Version 1.21.1 changelog (May 24th, 2024):**
+- Fixed an issue where the app displayed incorrect peak ranks on the live match page in some cases.
+- Fixed an issue where the app displayed coaches on the live match page when in a custom match.
+
 **Version 1.21.0 changelog (May 22nd, 2024):**
 - The app now supports customization of stats shown in the "Career" view on the live match page.
 - The app now supports customization of stats shown in the teammates widget on the agent select screen.
