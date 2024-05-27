@@ -1,3 +1,6 @@
+**Version 1.21.2 changelog (May 27th, 2024):**
+- Minor fixes.
+
 **Version 1.21.1 changelog (May 24th, 2024):**
 - Fixed an issue where the app displayed incorrect peak ranks on the live match page in some cases.
 - Fixed an issue where the app displayed coaches on the live match page when in a custom match.
