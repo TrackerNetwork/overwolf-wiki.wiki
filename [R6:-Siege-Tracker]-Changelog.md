@@ -1,3 +1,11 @@
+**Version 3.7.0 changelog (June 4th, 2024)(Available to 25% of users):**
+- Updated the app's theme.
+- Redesigned the settings page.
+- You can now sign in with your Tracker Network account. Use your Tracker Network account to activate your Premium membership benefits across all your R6 Siege accounts and more.
+- Fixed a bug which sometimes prevented the app from determining a round outcome.
+- The app's inbuilt browser now opens our new website.
+- Removed stats from the homepage which Ubisoft deprecated.
+
 **Version 3.6.5 changelog (May 15th, 2024):**
 - TEMPORARILY removed top attack/defence operator next to each player on the Live Match career stats page. This was removed due to an issue on Ubisoft's end.
 - Added "KPM" (Average Kills Per Match), and stats from last 4 seasons to the Live Match career stats page. Last 4 seasons includes stats from Ranked, Standard and Quick Match.
