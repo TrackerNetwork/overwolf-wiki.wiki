@@ -1,4 +1,7 @@
-**Version 3.7.0 changelog (June 4th, 2024)(Available to 25% of users):**
+**Version 3.7.1 changelog (June 5th, 2024)(Available to 50% of users):**
+- Fixed an issue where the app failed to save the played vs/with data in some cases.
+
+**Version 3.7.0 changelog (June 4th, 2024)(Available to 50% of users):**
 - Updated the app's theme.
 - Redesigned the settings page.
 - You can now sign in with your Tracker Network account. Use your Tracker Network account to activate your Premium membership benefits across all your R6 Siege accounts and more.
