@@ -1,3 +1,8 @@
+**Version 3.7.3 changelog (June 11th, 2024):**
+- The new operators "Striker" and "Sentry" are fully supported now.
+- Added tracking for the "Stadium Alpha" map.
+- Added an additional workaround to ensure the match/round outcome is correctly determined.
+
 **Version 3.7.2 changelog (June 6th, 2024):**
 - Fixed a bug which sometimes prevented the app from determining the correct match outcome.
 
