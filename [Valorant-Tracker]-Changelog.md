@@ -1,3 +1,6 @@
+**Version 1.21.3 changelog (June 12th, 2024):**
+- The new map "Abyss" is fully supported now.
+
 **Version 1.21.2 changelog (May 27th, 2024):**
 - Minor fixes.
 
