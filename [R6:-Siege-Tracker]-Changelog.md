@@ -1,3 +1,6 @@
+**Version 3.7.4 changelog (June 26th, 2024):**
+- Fixed future match tracking for the "Stadium Bravo" map.
+
 **Version 3.7.3 changelog (June 11th, 2024):**
 - The new operators "Striker" and "Sentry" are fully supported now.
 - Added tracking for the "Stadium Alpha" map.
