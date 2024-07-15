@@ -1,8 +1,11 @@
+**Version 1.13.0 changelog (July 15th, 2024):**
+- The "Quads" playlist is fully supported now.
+
 **Version 1.12.0 changelog (May 12th, 2024):**
 - The "Solos" playlist is fully supported now.
 - The new legend Alter is fully supported now.
 - The settings page has been redesigned.
-- You can now sign in with your Tracker Network account. Use your Tracker Network account to activate your Premium membership benefits across all your Valorant accounts and more.
+- You can now sign in with your Tracker Network account. Use your Tracker Network account to activate your Premium membership benefits across all your Apex accounts and more.
 
 **Version 1.11.2 changelog (April 25th, 2024):**
 - The "Three Strikes" playlist is fully supported now.
