@@ -1,3 +1,7 @@
+**Version 1.21.4 changelog (July 24th, 2024):**
+- Current levels are now displayed for all players in match reports on the Match History page.
+- Minor bug fixes.
+
 **Version 1.21.3 changelog (June 12th, 2024):**
 - The new map "Abyss" is fully supported now.
 
