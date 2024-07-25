@@ -1,3 +1,7 @@
+**Version 1.13.1 changelog (July 25th, 2024):**
+- The "Big Team Deathmatch" playlist is fully supported now.
+- Fixed an issue in match reports where the app failed to identify that a player is using Steam.
+
 **Version 1.13.0 changelog (July 15th, 2024):**
 - The "Quads" playlist is fully supported now.
 
