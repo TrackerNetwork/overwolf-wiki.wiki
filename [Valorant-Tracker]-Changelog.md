@@ -1,3 +1,6 @@
+**Version 1.21.5 changelog (July 30th, 2024):**
+- "Teammates Widgets" on the agent selection page temporarily disabled as in-game UI layouts have been refreshed. 
+
 **Version 1.21.4 changelog (July 24th, 2024):**
 - Current levels are now displayed for all players in match reports on the Match History page.
 - Minor bug fixes.
