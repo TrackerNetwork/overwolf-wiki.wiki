@@ -1,3 +1,6 @@
+**Version 1.21.6 changelog (July 31st, 2024):**
+- You can now view stats on your teammates again during the agent select phase. For now, you will be required to open the main app window and navigate to the "Career" tab on the live match page. Due to a technical issue, we are currently unable to display the usual stats widget next to each player's name. The new in-game UI layout for the agent select screen has caused this issue. We are looking into workarounds.
+
 **Version 1.21.5 changelog (July 30th, 2024):**
 - "Teammates Widgets" on the agent selection page temporarily disabled as in-game UI layouts have been refreshed. We'll bring the widgets back as soon as we can.
 
