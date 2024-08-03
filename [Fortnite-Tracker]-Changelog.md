@@ -1,3 +1,6 @@
+**Version 3.11.3 changelog (August 3rd, 2024):**
+- The database has been updated to support new weapons and consumable items.
+
 **Version 3.11.2 changelog (April 23rd, 2024):**
 - The database has been updated to support new weapons and consumable items.
 
