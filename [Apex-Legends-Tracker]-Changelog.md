@@ -1,3 +1,9 @@
+**Version 1.14.0 changelog (August 8th, 2024):**
+- The new "Bot Royale" playlist is fully supported now.
+- The new "Akimbo P2020" and "Akimbo Mozambique" weapons are fully supported now.
+- Fixed an issue where the app failed to identify the platform (Steam/Xbox/PlayStation/etc.) of players in a match.
+- The app will not save stats and matches in the new "Trios (Revival)" playlist as we are currently unable to track matches in this playlist properly. Matches played before this app update will be excluded from the match history.
+
 **Version 1.13.1 changelog (July 25th, 2024):**
 - The "Big Team Deathmatch" playlist is fully supported now.
 - Fixed an issue in match reports where the app failed to identify that a player is using Steam.
