@@ -1,3 +1,7 @@
+**Version 1.22.1 changelog (August 14th, 2024):**
+- Fixed an issue where the teammates widget and the match timeline were incorrectly positioned on the screen under certain display settings.
+- Fixed an issue where the app displayed incorrect win/loss streak in the teammates widget.
+
 **Version 1.22.0 changelog (August 6th, 2024):**
 - Added the new "Teammates Widget" stats overlay that appears during the agent select phase.
 - Removed temporary agent select stats in the main app window.
