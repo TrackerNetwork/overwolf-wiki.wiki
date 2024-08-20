@@ -1,3 +1,6 @@
+**Version 1.22.2 changelog (August 20th, 2024):**
+- Fixed an issue which caused the 5th teammate's stats to be hidden on the new teammates widget in some cases.
+
 **Version 1.22.1 changelog (August 14th, 2024):**
 - Fixed an issue where the teammates widget and the match timeline were incorrectly positioned on the screen under certain display settings.
 - Fixed an issue where the app displayed incorrect win/loss streak in the teammates widget.
