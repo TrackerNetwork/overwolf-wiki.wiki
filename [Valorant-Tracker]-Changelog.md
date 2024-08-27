@@ -1,3 +1,6 @@
+**Version 1.22.3 changelog (August 27th, 2024):**
+- The new agent "Vyse" is fully supported now.
+
 **Version 1.22.2 changelog (August 20th, 2024):**
 - Fixed an issue which caused the 5th teammate's stats to be hidden on the new teammates widget in some cases.
 
