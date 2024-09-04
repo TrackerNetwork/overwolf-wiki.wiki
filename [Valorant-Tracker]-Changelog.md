@@ -1,7 +1,4 @@
-**Version 1.23.1 changelog (September 4th, 2024):**
-- Temporarily removed the XP Hub whilst a small issue is fixed, will be back shortly.
-
-**Version 1.23.0 changelog (September 4th, 2024):**
+**Version 1.23.3 changelog (September 4th, 2024):**
 - Added the "XP Hub" (below the settings button top right). If you've used our mobile app, you may be familiar with this feature already. 
 Earn XP by playing VALORANT each day (with the app open) to maintain your streak. Complete in-app challenges to earn more XP, climb the leaderboards and progress onto higher XP divisions. Higher XP divisions earn you higher tier loot packs. In the highest division, Mythic, you have the chance of winning TRN Premium and Riot Point gift cards (currently restricted to NA users only, restrictions to be updated). Get grinding!
 
