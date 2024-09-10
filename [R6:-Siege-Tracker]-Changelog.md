@@ -1,3 +1,7 @@
+**Version 3.7.6 changelog (September 10th, 2024):**
+- The new operator "Skopós" is fully supported now.
+- The new weapon "PCX-33" is fully supported now.
+
 **Version 3.7.4 changelog (June 26th, 2024):**
 - Fixed future match tracking for the "Stadium Bravo" map.
 
