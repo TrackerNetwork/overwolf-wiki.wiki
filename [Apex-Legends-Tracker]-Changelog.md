@@ -1,3 +1,7 @@
+**Version 1.14.1 changelog (September 12th, 2024):**
+- Fixed an issue where some settings were reset after every app restart.
+- Fixed an issue where some users were unable to sign in with their Tracker Network account.
+
 **Version 1.14.0 changelog (August 8th, 2024):**
 - The new "Bot Royale" playlist is fully supported now.
 - The new "Akimbo P2020" and "Akimbo Mozambique" weapons are fully supported now.
