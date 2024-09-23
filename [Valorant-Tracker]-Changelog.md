@@ -1,4 +1,7 @@
-**Version 1.23.3 changelog (September 4th, 2024):**
+**Version 1.24.0 changelog (September 23rd, 2024):**
+- Fixed an issue where some users were unable to sign in with their Tracker Network account.
+
+**Version 1.23.3 changelog (September 23rd, 2024):**
 - Small fix to the XP Hub.
 
 **Version 1.23.2 changelog (September 4th, 2024):**
