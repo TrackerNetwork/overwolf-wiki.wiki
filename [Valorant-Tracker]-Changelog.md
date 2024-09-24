@@ -1,3 +1,6 @@
+**Version 1.24.1 changelog (September 24th, 2024):**
+- Fixed an issue where the app failed to update the nickname of the currently linked game profile in the app settings.
+
 **Version 1.24.0 changelog (September 23rd, 2024):**
 - Fixed an issue where some users were unable to sign in with their Tracker Network account.
 
