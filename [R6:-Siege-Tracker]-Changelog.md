@@ -1,3 +1,13 @@
+**Version 3.8.0 changelog (September 26th, 2024):**
+- Refreshed the UI on the Live Match and Match Report pages.
+- Added operator stats to the Live Match (Career) page.
+- NEW: Live Match (Previous Seasons) page. 
+- You can now filter stats on the Live Match pages by Ranked, Standard, Quick Match and All. You can use the default hotkey `CTRL + G` to switch between them. Feel free to change the hotkey in the app's settings.
+- The match win prediction feature now uses career stats from the current game mode to better predict your chances of winning.
+- Fixed some operator tracking issues.
+- Fixed minor UI issues on the Weapons and Rivals pages.
+- Fixed an issue which prevented some users signing into their Tracker Network account.
+
 **Version 3.7.6 changelog (September 10th, 2024):**
 - The new operator "Skopós" is fully supported now.
 - The new weapon "PCX-33" is fully supported now.
