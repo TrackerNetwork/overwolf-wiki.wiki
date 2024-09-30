@@ -1,3 +1,6 @@
+**Version 0.8.2 changelog (September 30st, 2024):**
+- Fixed the app's changelog.
+
 **Version 0.8.1 changelog (April 1st, 2024):**
 - Updated the app's welcome screen for new users.
 
