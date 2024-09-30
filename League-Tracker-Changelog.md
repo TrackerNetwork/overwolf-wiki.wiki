@@ -1,3 +1,6 @@
+**Version 2.1.6 changelog (September 30th, 2024):**
+- Fixed the app's changelog.
+
 **Version 2.1.5 changelog (September 30th, 2024):**
 - Various improvements and fixes to handle Riot IDs better, making account switching in the app flawless.
 
