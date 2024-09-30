@@ -1,3 +1,6 @@
+**Version 1.24.2 changelog (September 30th, 2024):**
+- Fixed the app's changelog.
+
 **Version 1.24.1 changelog (September 24th, 2024):**
 - Fixed an issue where the app failed to update the nickname of the currently linked game profile in the app settings.
 
