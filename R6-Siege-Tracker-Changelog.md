@@ -1,3 +1,6 @@
+**Version 3.8.1 changelog (September 30th, 2024):**
+- Fixed the app's changelog.
+
 **Version 3.8.0 changelog (September 26th, 2024):**
 - Refreshed the UI on the Live Match and Match Report pages.
 - Added operator stats to the Live Match (Career) page.
