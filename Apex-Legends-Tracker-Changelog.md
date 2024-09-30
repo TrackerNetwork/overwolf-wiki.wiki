@@ -1,3 +1,6 @@
+**Version 1.14.2 changelog (September 30th, 2024):**
+- Fixed the app's changelog.
+
 **Version 1.14.1 changelog (September 12th, 2024):**
 - Fixed an issue where some settings were reset after every app restart.
 - Fixed an issue where some users were unable to sign in with their Tracker Network account.
