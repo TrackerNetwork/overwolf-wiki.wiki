@@ -1,3 +1,7 @@
+**Version 3.8.4 changelog (October 4th, 2024):**
+- TRN Premium is 50% off for a limited time, get a FREE avatar frame for signing up.
+- Fixed an issue with local-sided privacy mode (appear as "you"); your stats will now appear on the live match page.
+
 **Version 3.8.1 changelog (September 30th, 2024):**
 - Fixed the app's changelog.
 
