@@ -1,3 +1,6 @@
+**Version 1.24.4 changelog (October 4th, 2024):**
+- TRN Premium is 50% off for a limited time, get a FREE avatar frame for signing up!
+
 **Version 1.24.2 changelog (September 30th, 2024):**
 - Fixed the app's changelog.
 
