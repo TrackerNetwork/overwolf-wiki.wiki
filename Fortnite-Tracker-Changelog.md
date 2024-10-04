@@ -1,3 +1,6 @@
+**Version 3.11.6 changelog (October 4th, 2024):**
+- TRN Premium is 50% off for a limited time, get a FREE avatar frame for signing up!
+
 **Version 3.11.5 changelog (September 24th, 2024):**
 - The database has been updated to support new weapons and consumable items.
 
