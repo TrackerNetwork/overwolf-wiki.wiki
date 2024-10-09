@@ -1,3 +1,9 @@
+**Version 1.0.0 changelog (October 9th, 2024):**
+- Version 1.0 is now released! We've made some quality of life adjustments to the app's window flow to improve consistency for both Fullscreen Exclusive and Windowed players. The in-game overlay is unlikely to become available for Fullscreen Exclusive users unfortunately, any in-game overlay from any app can cause game crashes.
+- Fullscreen Exclusive: You can now Show/Hide the app on your second monitor with the app's default hotkey ALT+T (you can change this in the settings).
+- Windowed/Windowed Fullscreen: You can now browse your stat trends whilst queuing for a match.
+- Fixed an issue where the app could appear behind other app windows on your second monitor.
+
 **Version 0.5.2 changelog (April 1st, 2024):**
 - Updated the app's welcome screen for new users.
 - With this update, we are deprecating the Overwolf browser that was used to open links in the app. Now, we use the in-app web view to open links which allows smoother experience. If you prefer to use your system browser, you can easily switch to it from the web view. Please note that the web view functionality is slightly limited due to imposed security policies.
