@@ -1,3 +1,6 @@
+**Version 1.0.1 changelog (October 9th, 2024):**
+- Fixed an issue with the new matchmaking window which affected users that hadn't linked their Steam account. 
+
 **Version 1.0.0 changelog (October 9th, 2024):**
 - Version 1.0 is now released! We've made some quality of life adjustments to the app's window flow to improve consistency for both Fullscreen Exclusive and Windowed players. The in-game overlay is unlikely to become available for Fullscreen Exclusive users unfortunately, any in-game overlay from any app can cause game crashes.
 - Fullscreen Exclusive: You can now Show/Hide the app on your second monitor with the app's default hotkey ALT+T (you can change this in the settings).
