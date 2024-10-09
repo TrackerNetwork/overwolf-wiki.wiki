@@ -3,6 +3,7 @@
 - Fullscreen Exclusive: You can now Show/Hide the app on your second monitor with the app's default hotkey ALT+T (you can change this in the settings).
 - Windowed/Windowed Fullscreen: You can now browse your stat trends whilst queuing for a match.
 - Fixed an issue where the app could appear behind other app windows on your second monitor.
+- Fixed the app's changelog.
 
 **Version 0.5.2 changelog (April 1st, 2024):**
 - Updated the app's welcome screen for new users.
