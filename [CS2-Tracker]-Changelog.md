@@ -1,3 +1,6 @@
+**Version 1.0.2 changelog (October 10th, 2024):**
+- Another Fix for the issue with the new matchmaking window, which affected users who hadn't linked their Steam account. 
+
 **Version 1.0.1 changelog (October 9th, 2024):**
 - Fixed an issue with the new matchmaking window which affected users that hadn't linked their Steam account. 
 
