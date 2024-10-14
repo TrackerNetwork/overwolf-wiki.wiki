@@ -1,3 +1,6 @@
+**Version 3.8.5 changelog (October 14th, 2024):**
+- The new playlist "Siege Cup" is now supported! Keep the app running whilst playing in future matches, your matches will appear in the app's match history and other stats like operator stats will be recorded.
+
 **Version 3.8.4 changelog (October 4th, 2024):**
 - TRN Premium is 50% off for a limited time, get a FREE avatar frame for signing up.
 - Fixed an issue with local-sided privacy mode (appear as "you"); your stats will now appear on the live match page.
