@@ -1,3 +1,6 @@
+**Version 1.0.3 changelog (October 15th, 2024):**
+- Dust 2 stats are now available on the Maps page. 
+
 **Version 1.0.2 changelog (October 10th, 2024):**
 - Another Fix for the issue with the new matchmaking window, which affected users who hadn't linked their Steam account. 
 
