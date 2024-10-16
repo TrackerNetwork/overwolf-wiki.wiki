@@ -1,3 +1,6 @@
+**Version 1.24.5 changelog (October 16th, 2024):**
+- XP Credits are now available in the app's "XP Store".
+
 **Version 1.24.4 changelog (October 4th, 2024):**
 - TRN Premium is 50% off for a limited time, get a FREE avatar frame for signing up!
 
