@@ -1,3 +1,6 @@
+**Version 1.0.4 changelog (October 17th, 2024):**
+- Fixed an issue which prevented some users from linking their Steam account to the app.
+
 **Version 1.0.3 changelog (October 15th, 2024):**
 - Dust 2 (Premier), Memento & Assembly stats are now available on the Maps page. 
 
