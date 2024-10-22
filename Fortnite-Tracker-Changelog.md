@@ -1,3 +1,6 @@
+**Version 3.12.1 changelog (October 22nd, 2024):**
+- Added Trios stats to the homepage.
+
 **Version 3.11.6 changelog (October 4th, 2024):**
 - TRN Premium is 50% off for a limited time, get a FREE avatar frame for signing up!
 - Fixed the app's changelog.
