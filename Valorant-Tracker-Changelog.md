@@ -1,3 +1,6 @@
+**Version 1.25.0 changelog (October 24th, 2024):**
+- The new map "Glitch" is fully supported now.
+
 **Version 1.24.5 changelog (October 16th, 2024):**
 - XP Credits are now available in the app's "XP Store".
 
