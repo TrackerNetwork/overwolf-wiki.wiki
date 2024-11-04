@@ -1,3 +1,6 @@
+**Version 1.25.2 changelog (November 4th, 2024):**
+- Caching improvements.
+
 **Version 1.25.1 changelog (November 4th, 2024):**
 - Improved internal analytics.
 
