@@ -1,3 +1,6 @@
+**Version 1.25.1 changelog (November 4th, 2024):**
+- Improved internal analytics.
+
 **Version 1.25.0 changelog (October 24th, 2024):**
 - The new map "Glitch" is fully supported now.
 
