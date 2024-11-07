@@ -1,3 +1,7 @@
+**Version 3.8.6 changelog (November 7th, 2024):**
+- Our Frame Shop is now live! Unlock a new frame to show-off on your Tracker profile! [View the shop](https://go.tracker.gg/frame-shop-ow-r6).
+- Added custom avatar frames.
+
 **Version 3.8.5 changelog (October 14th, 2024):**
 - The new playlist "Siege Cup" is now supported! Keep the app running whilst playing in future matches, your matches will appear in the app's match history and other stats like operator stats will be recorded.
 
