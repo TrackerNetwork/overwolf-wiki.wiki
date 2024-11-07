@@ -1,4 +1,4 @@
-**Version 3.12.1 changelog (November 7th, 2024):**
+**Version 3.12.2 changelog (November 7th, 2024):**
 - Our Frame Shop is now live! Unlock a new frame to show-off on your Tracker profile! [View the shop](https://go.tracker.gg/frame-shop-ow-fn).
 - Added custom avatar frames.
 
