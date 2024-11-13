@@ -1,3 +1,6 @@
+**Version 3.8.7 changelog (November 13th, 2024):**
+- Fixed an issue which caused an ad to block video content on the Highlights page in some cases.
+
 **Version 3.8.6 changelog (November 7th, 2024):**
 - Our Frame Shop is now live! Unlock a new frame to show-off on your Tracker profile! [View the shop](https://go.tracker.gg/frame-shop-ow-r6).
 - Added custom avatar frames.
