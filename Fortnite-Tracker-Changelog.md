@@ -1,3 +1,6 @@
+**Version 3.12.3 changelog (November 27th, 2024):**
+- The database has been updated to support new weapons and consumable items.
+
 **Version 3.12.2 changelog (November 7th, 2024):**
 - Our Frame Shop is now live! Unlock a new frame to show-off on your Tracker profile! [View the shop](https://go.tracker.gg/frame-shop-ow-fn).
 - Added custom avatar frames.
