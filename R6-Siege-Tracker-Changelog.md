@@ -1,3 +1,6 @@
+**Version 3.8.8 changelog (December 2nd, 2024):**
+- Our holiday giveaway is now live! All new and existing TRN Premium members will be automatically entered and receive the "Holly Jolly" profile avatar frame. Enter the giveaway [here](https://go.tracker.gg/winter-2024-ow-val).
+
 **Version 3.8.7 changelog (November 13th, 2024):**
 - Fixed an issue which caused an ad to block video content on the Highlights page in some cases.
 
