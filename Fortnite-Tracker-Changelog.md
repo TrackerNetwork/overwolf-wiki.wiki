@@ -1,3 +1,6 @@
+**Version 3.12.5 changelog (December 2nd, 2024):**
+- Our holiday giveaway is now live! All new and existing TRN Premium members will be automatically entered and receive the "Holly Jolly" profile avatar frame. Enter the giveaway [here](https://go.tracker.gg/winter-2024-ow-fn).
+
 **Version 3.12.3 changelog (November 27th, 2024):**
 - The database has been updated to support new weapons and consumable items.
 
