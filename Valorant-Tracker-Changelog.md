@@ -1,3 +1,6 @@
+**Version 1.25.4 changelog (December 2nd, 2024):**
+- Our holiday giveaway is now live! All new and existing TRN Premium members will be automatically entered and receive the "Holly Jolly" profile avatar frame. Enter the giveaway [here](https://go.tracker.gg/winter-2024-ow-val).
+
 **Version 1.25.3 changelog (November 7th, 2024):**
 - Our Frame Shop is now live! Unlock a new frame to show-off on your Tracker profile! [View the shop](https://go.tracker.gg/frame-shop-ow-val).
 - Added custom avatar frames.
