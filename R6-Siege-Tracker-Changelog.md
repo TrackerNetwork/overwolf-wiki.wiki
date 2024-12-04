@@ -1,3 +1,7 @@
+**Version 3.8.9 changelog (December 4th, 2024):**
+- The reworked operator "Blackbeard" is fully supported now.
+- The new weapon/primary gadget, "H.U.L.L. Adaptable Shield" is fully supported now.
+
 **Version 3.8.8 changelog (December 2nd, 2024):**
 - Our holiday giveaway is now live! All new and existing TRN Premium members will be automatically entered and receive the "Holly Jolly" profile avatar frame. Enter the giveaway [here](https://go.tracker.gg/winter-2024-ow-r6).
 
