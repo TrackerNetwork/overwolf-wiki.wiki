@@ -1,3 +1,6 @@
+**Version 3.8.10 changelog (December 9th, 2024):**
+- Fixed a tracking issue for the operator "Blackbeard" - future matches only.
+
 **Version 3.8.9 changelog (December 4th, 2024):**
 - The reworked operator "Blackbeard" is fully supported now.
 - The new weapon/primary gadget, "H.U.L.L. Adaptable Shield" is fully supported now.
