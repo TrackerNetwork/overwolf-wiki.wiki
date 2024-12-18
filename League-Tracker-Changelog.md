@@ -1,3 +1,7 @@
+**Version 2.1.9 changelog (December 18th, 2024):**
+- Fixed a backend issue.
+- Various improvements and fixes to make the app faster and better.
+
 **Version 2.1.7 changelog (November 11th, 2024):**
 - Fixed a backend issue.
 
