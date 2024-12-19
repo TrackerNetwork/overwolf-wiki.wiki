@@ -1,3 +1,6 @@
+**Version 1.25.5 changelog (December 19th, 2024):**
+- Last chance to enter our giveaway! All new and existing TRN Premium members will be automatically entered and receive the "Holly Jolly" profile avatar frame. Enter the giveaway [here](https://go.tracker.gg/winter-2024-ow-val).
+
 **Version 1.25.4 changelog (December 2nd, 2024):**
 - Our holiday giveaway is now live! All new and existing TRN Premium members will be automatically entered and receive the "Holly Jolly" profile avatar frame. Enter the giveaway [here](https://go.tracker.gg/winter-2024-ow-val).
 
