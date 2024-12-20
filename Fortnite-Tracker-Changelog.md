@@ -1,3 +1,11 @@
+**Version 3.12.6 changelog (December 20th, 2024):**
+- The database has been updated to support new weapons and consumable items.
+- Fixed an issue where the app failed to save new matches in match history in some cases.
+- Fixed an issue where the app failed to detect players in the lobby which caused incomplete match reports.
+- Fixed an issue where the values of stats in match rows were inaccurate in some cases.
+- Fixed an issue where the content of match rows was misaligned in some cases.
+- Fixed an issue where the pre-game window did not disappear as soon as a match starts.
+
 **Version 3.12.5 changelog (December 2nd, 2024):**
 - Our holiday giveaway is now live! All new and existing TRN Premium members will be automatically entered and receive the "Holly Jolly" profile avatar frame. Enter the giveaway [here](https://go.tracker.gg/winter-2024-ow-fn).
 
