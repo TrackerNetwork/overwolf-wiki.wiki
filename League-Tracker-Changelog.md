@@ -1,5 +1,5 @@
 **Version 2.1.11 changelog (December 31st, 2024):**
-- A quick backend fix. Happy new year everyone!
+- A quick backend fix. Happy new year, everyone!
 
 **Version 2.1.10 changelog (December 30th, 2024):**
 - Improved roster loading time.
