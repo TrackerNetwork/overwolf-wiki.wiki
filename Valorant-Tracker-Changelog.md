@@ -1,3 +1,6 @@
+**Version 1.26.0 changelog (January 2nd, 2025):**
+- Nothing new, just internal updates, have a great 2025! 
+
 **Version 1.25.5 changelog (December 19th, 2024):**
 - Last chance to enter our giveaway! All new and existing TRN Premium members will be automatically entered and receive the "Holly Jolly" profile avatar frame. Enter the giveaway [here](https://go.tracker.gg/winter-2024-ow-val).
 
