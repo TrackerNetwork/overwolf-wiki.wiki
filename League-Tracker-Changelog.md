@@ -1,3 +1,6 @@
+**Version 2.1.12 changelog (January 2nd, 2025):**
+- Various improvements and fixes to make the app faster and better.
+
 **Version 2.1.11 changelog (December 31st, 2024):**
 - A quick backend fix. Happy new year, everyone!
 
