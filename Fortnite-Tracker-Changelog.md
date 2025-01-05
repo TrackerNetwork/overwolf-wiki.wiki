@@ -1,3 +1,7 @@
+**Version 3.13.0 changelog (January 5th, 2024):**
+- The match history is now available for new matches played in Ranked Ballistic.
+- Fixed an issue where the app failed to load leaderboards in the Events tab.
+
 **Version 3.12.6 changelog (December 20th, 2024):**
 - The database has been updated to support new weapons and consumable items.
 - Fixed an issue where the app failed to save new matches in match history in some cases.
