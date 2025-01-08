@@ -1,3 +1,6 @@
+**Version 1.26.1 changelog (January 8th, 2025):**
+- The new agent "Tejo" is fully supported now.
+
 **Version 1.26.0 changelog (January 2nd, 2025):**
 - Nothing new, just internal updates, have a great 2025! 
 
