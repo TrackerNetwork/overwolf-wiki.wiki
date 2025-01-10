@@ -1,3 +1,11 @@
+**Version 2.1.13 changelog (January 10th, 2025):**
+- Added Atakhan jungle timer and updated Rift Herald's and Baron Nashor's timers.
+- Updated new assets for items and abilities.
+- Improved the time it takes to show updated stats and match results.
+- Fixed an issue with rank icon display.
+- Removed Ban % matric.
+- Various other improvements and fixes to make the app faster and better. It should feel more stable after the new season launch.
+
 **Version 2.1.12 changelog (January 2nd, 2025):**
 - Various improvements and fixes to make the app faster and better.
 
