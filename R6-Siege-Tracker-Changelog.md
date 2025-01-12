@@ -1,3 +1,6 @@
+**Version 3.8.11 changelog (January 12th, 2025):**
+- Browser update fixes.
+
 **Version 3.8.10 changelog (December 9th, 2024):**
 - Fixed a tracking issue for the operator "Blackbeard" - future matches only.
 
