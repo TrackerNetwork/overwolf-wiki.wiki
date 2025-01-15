@@ -1,3 +1,6 @@
+**Version 2.1.14 changelog (January 15th, 2025):**
+- Various improvements and fixes to make the app faster and better.
+
 **Version 2.1.13 changelog (January 10th, 2025):**
 - Added Atakhan jungle timer and updated Rift Herald's and Baron Nashor's timers.
 - Updated new assets for items and abilities.
