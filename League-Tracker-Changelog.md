@@ -1,4 +1,4 @@
-**Version 2.1.15.1 changelog (February 4th, 2025):**
+**Version 2.1.16 changelog (February 4th, 2025):**
 - Fixed an issue with Baron Nashor's mini-map timer.
 - Fixed an issue with live teammates level not tracking.
 - Fixed an issue with live Vision metric not tracking.
