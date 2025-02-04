@@ -1,3 +1,9 @@
+**Version 2.1.15.1 changelog (February 4th, 2025):**
+- Fixed an issue with Baron Nashor's mini-map timer.
+- Fixed an issue with live teammates level not tracking.
+- Fixed an issue with live Vision metric not tracking.
+- Fixed an issue with live KDA metric not tracking.
+
 **Version 2.1.14 changelog (January 15th, 2025):**
 - Various improvements and fixes to make the app faster and better.
 
