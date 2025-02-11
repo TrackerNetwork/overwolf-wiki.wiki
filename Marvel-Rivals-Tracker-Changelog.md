@@ -1,2 +1,6 @@
-**Version 0.0.2 changelog (February 10th, 2025):**
-- Hello world!
+**Version 1.0.0 changelog (February 11th, 2025):**
+- Thank you for downloading our app! Please read the info below:
+- The app is in BETA. If you see any bugs or have any suggestions for improvements, please join our Discord [here](https://discord.gg/trackernetwork). We really want your input so the app can continue to improve! :D
+- KNOWN ISSUE: For the first few days, you may see some out-of-date profile stats on the Live Match page. We are resolving this.
+- KNOWN ISSUE: Signing in with your TRN account is not available yet. If you are a Premium member trying to remove ads, please "Claim" your profile on our website [here](https://tracker.gg/marvel-rivals), then close the game and restart our app after 20 minutes. 
+
