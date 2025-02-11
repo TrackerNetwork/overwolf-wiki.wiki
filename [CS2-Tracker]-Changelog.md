@@ -1,3 +1,6 @@
+**Version 1.0.5 changelog (February 11th, 2025):**
+- Added support for Premier Season 2.
+
 **Version 1.0.4 changelog (October 17th, 2024):**
 - Fixed an issue which prevented some users from linking their Steam account to the app.
 
