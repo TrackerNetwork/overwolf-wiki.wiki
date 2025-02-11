@@ -1,3 +1,6 @@
+**Version 1.0.1 changelog (February 11th, 2025):**
+- Fixed an issue which caused the roster to populate slowly.
+
 **Version 1.0.0 changelog (February 11th, 2025):**
 - Thank you for downloading our app! Please read the info below:
 - The app is in BETA. If you see any bugs or have any suggestions for improvements, please join our Discord [here](https://discord.gg/trackernetwork). We really want your input so the app can continue to improve! :D
