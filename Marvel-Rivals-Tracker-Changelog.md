@@ -1,3 +1,8 @@
+**Version 1.0.2 changelog (February 12th, 2025):**
+- Improved roster stats loading time for the Competitive playlist.
+- Hero Switch notifications are no longer "squished" if 3 players swap at the same time. To conserve screen space, "squishing" will still occur with 4+ swaps at the same time.
+- Adjusted the match win prediction formula for non-competitive playlists.
+
 **Version 1.0.1 changelog (February 11th, 2025):**
 - Fixed an issue which caused the roster to populate slowly.
 
