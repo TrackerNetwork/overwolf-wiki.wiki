@@ -1,3 +1,8 @@
+**Version 1.0.3 changelog (February 13th, 2025):**
+- Settings page improvements.
+- You can now sign in with your TRN account to take full advantage of [TRN Premium](https://tracker.gg/premium/membership) perks.
+- Added troubleshooting guide for live match issues.
+
 **Version 1.0.2 changelog (February 12th, 2025):**
 - Improved roster stats loading time for the Competitive playlist.
 - Hero Switch notifications are no longer "squished" if 3 players swap at the same time. To conserve screen space, "squishing" will still occur with 4+ swaps at the same time.
