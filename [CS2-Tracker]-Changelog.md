@@ -1,3 +1,6 @@
+**Version 1.0.6 changelog (February 15th, 2025):**
+- Fixed an issue which prevented lineup videos from playing.
+
 **Version 1.0.5 changelog (February 11th, 2025):**
 - Added support for Premier Season 2.
 
