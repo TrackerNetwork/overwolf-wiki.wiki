@@ -1,5 +1,5 @@
 **Version 1.1.0 changelog (February 19th, 2025):**
-- Added "Home Page" tab.
+- Added "Home" tab.
 - Added "Match History" tab.
 - Added detailed match reports.
 - Various improvements and fixes to make the app faster and better.
