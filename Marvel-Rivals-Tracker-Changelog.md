@@ -1,3 +1,8 @@
+**Version 1.1.0 changelog (February 19th, 2025):**
+- Added "Home Page" tab.
+- Added "Match History" tab.
+- Added detailed match reports.
+
 **Version 1.0.3 changelog (February 13th, 2025):**
 - Settings page improvements.
 - You can now sign in with your TRN account to take full advantage of [TRN Premium](https://tracker.gg/premium/membership) perks.
