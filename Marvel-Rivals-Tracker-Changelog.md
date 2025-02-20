@@ -1,3 +1,11 @@
+**Version 1.1.1 changelog (February 20th, 2025):**
+- Fixed an issue where the previous rank wasn’t displayed in the Home tab graph.
+- Improved messaging for private match history visibility.
+- Enhanced automatic profile assignment.
+- Improved the in-window browser experience when clicking on a username in the second-screen window.
+- The second-screen window now moves to the front when clicking the in-game toggle button.
+- Various performance improvements and bug fixes for a faster and smoother experience.
+
 **Version 1.1.0 changelog (February 19th, 2025):**
 - Added "Home" tab.
 - Added "Match History" tab.
