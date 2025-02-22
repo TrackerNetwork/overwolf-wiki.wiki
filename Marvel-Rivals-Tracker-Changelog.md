@@ -1,5 +1,5 @@
 **Version 1.1.2 changelog (February 21st, 2025):**
-- Premium app users can now disable the Pregame Window fro showing in the app's settings.
+- App's settings now allow Premium app users to disable the Pregame Window from showing.
 
 **Version 1.1.1 changelog (February 20th, 2025):**
 - Fixed an issue where the previous rank wasn’t displayed in the Home tab graph.
