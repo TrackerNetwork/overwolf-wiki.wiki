@@ -1,3 +1,6 @@
+**Version 1.1.3 changelog (February 25th, 2025):**
+- Added "Heroes" page.
+
 **Version 1.1.2 changelog (February 21st, 2025):**
 - App's settings now allow Premium app users to disable the Pregame Window from showing.
 
@@ -10,8 +13,8 @@
 - Various performance improvements and bug fixes for a faster and smoother experience.
 
 **Version 1.1.0 changelog (February 19th, 2025):**
-- Added "Home" tab.
-- Added "Match History" tab.
+- Added "Home" page.
+- Added "Match History" page.
 - Added detailed match reports.
 - Various improvements and fixes to make the app faster and better.
 
