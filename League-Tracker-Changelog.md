@@ -1,3 +1,6 @@
+**Version 2.1.17 changelog (February 27th, 2025):**
+- Removed the ultimate skill tracker function from the app.
+
 **Version 2.1.16 changelog (February 4th, 2025):**
 - Fixed an issue with Baron Nashor's mini-map timer.
 - Fixed an issue with live teammates level not tracking.
