@@ -1,3 +1,6 @@
+**Version 2.1.18 changelog (March 2nd, 2025):**
+- Various improvements and fixes to make the app faster and better.
+
 **Version 2.1.17 changelog (February 27th, 2025):**
 - Removed the ultimate skill tracker function from the app.
 
