@@ -1,3 +1,7 @@
+**Version 1.1.5 changelog (March 3rd, 2025):**
+- Fixed an issue which prevented masked usernames from appearing after 5 minutes.
+- Improved reliability of the "Live Duels" feature when player's usernames are masked.
+
 **Version 1.1.4 changelog (February 27th, 2025):**
 - To ensure we comply with new streamer mode features, we have implemented a temporary safe measure. All Diamond+ players in the competitive playlist will have masked usernames for 5 minutes. 
 In a future update, we will correctly detect each player's current privacy status and unmask usernames that are not using the "hide my name" setting. It's important that our app complies with NetEase's rules, thank you for your patience.
