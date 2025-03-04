@@ -1,3 +1,7 @@
+**Version 3.9.0 changelog (March 4th, 2025):**
+- The new operator "Rauora" is fully supported now.
+- The new weapon "Reaper MK2" is fully supported now.
+
 **Version 3.8.13 changelog (March 4th, 2025):**
 - Improved the reliability of showing Live Match: Career Stats. As a result, in some scenarios, you may not have access to the live match scoreboard or some post match stats (in app). Additionally, suffixes after streamer nicknames will be substituted with asterixis, as the correct values will be unavailable. The reliability of post match data is being worked on, along with new post match data for additional playlists.
 
