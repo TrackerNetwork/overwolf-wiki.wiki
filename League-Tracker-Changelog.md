@@ -1,3 +1,6 @@
+**Version 2.1.19 changelog (March 5th, 2025):**
+- Fixed roster stats not working in Swiftplay mode.
+
 **Version 2.1.18 changelog (March 2nd, 2025):**
 - Various improvements and fixes to make the app faster and better.
 
