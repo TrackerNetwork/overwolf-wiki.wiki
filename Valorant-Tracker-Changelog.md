@@ -1,3 +1,6 @@
+**Version 1.26.4 changelog (March 5th, 2025):**
+- The new agent "Waylay" is fully supported now.
+
 **Version 1.26.1 changelog (January 8th, 2025):**
 - The new agent "Tejo" is fully supported now.
 
