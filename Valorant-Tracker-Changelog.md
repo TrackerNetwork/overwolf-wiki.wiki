@@ -1,3 +1,6 @@
+**Version 1.27.0 changelog (March 12th, 2025):**
+- The app now enhances your Discord activity status. Your current game phase, playlist, score, map, rank and party size is displayed on your Discord profile if you're sharing your activity status publicly. You can edit what information is shown from the app's settings > Features > Discord Activity Status. Uncheck all options to disable the feature completely. You can learn more [here](https://feedback.tracker.gg/t/valorant-discord-activity-status-faqs/55120).
+
 **Version 1.26.4 changelog (March 5th, 2025):**
 - The new agent "Waylay" is fully supported now.
 
