@@ -1,10 +1,8 @@
 **Remote update (March 13th, 2025) (Currently available to 40% of users):**
 - Update on hidden/masked usernames for players with 3100+ Rank Score (Platinum 1+).
-
-As previously communicated, as a temporary safe measure, we automatically hid all player usernames for 2 minutes as we couldn't reliably detect if players were using the new streamer mode feature, "hide my name".
+- As previously communicated, as a temporary safe measure, we automatically hid all player usernames for 2 minutes as we couldn't reliably detect if players were using the new streamer mode feature, "hide my name".
 With the latest update, we can reliably detect if players are using the "hide my name" feature once the hero select phase has ended. For players that are using the "hide my name" feature, we'll reveal the real username after 2 mins, just as the game itself does.
-
-We are still researching a reliable method of detecting privacy status at the very start of the match.
+- We are still researching a reliable method of detecting privacy status at the very start of the match.
 
 **Version 1.1.5 changelog (March 3rd, 2025):**
 - Fixed an issue which prevented masked usernames from appearing after 5 minutes.
