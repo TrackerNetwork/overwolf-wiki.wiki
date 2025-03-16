@@ -1,3 +1,6 @@
+**Version 3.13.3 changelog (March 16th, 2025):**
+- Fixed an issue where images of items could not be loaded.
+
 **Version 3.13.2 changelog (March 13th, 2025):**
 - The database has been updated to support new weapons and consumable items.
 - The new playlist "The Getaway" is now supported.
