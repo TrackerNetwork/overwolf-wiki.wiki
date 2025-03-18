@@ -1,3 +1,7 @@
+**Version 1.27.1 changelog (March 18th, 2025):**
+- Valorant Tracker's Discord activity status feature will now show an image of your current rank and current agent whilst in a match. 
+- The customization options for the Discord activity feature has moved from "Settings > Features", to "Settings > Discord Integration". Your previous options will have reset, this should not happen again.
+
 **Version 1.27.0 changelog (March 12th, 2025):**
 - The app now enhances your Discord activity status. Your current game phase, playlist, score, map, rank and party size is displayed on your Discord profile if you're sharing your activity status publicly. You can edit what information is shown from the app's settings > Features > Discord Activity Status. Uncheck all options to disable the feature completely. You can learn more [here](https://feedback.tracker.gg/t/valorant-discord-activity-status-faqs/55120).
 
