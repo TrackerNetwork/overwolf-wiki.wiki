@@ -1,3 +1,6 @@
+
+- The app now enhances your Discord activity status. Your current game phase, playlist, score, map, operator, rank and party size is displayed on your Discord profile if you're sharing your activity status publicly. You can edit/ hide what information is shown from the app's settings > Discord Integration. You can learn more [here](https://feedback.tracker.gg/t/r6-discord-activity-presence-faqs/55807).
+
 **Version 3.9.0 changelog (March 4th, 2025):**
 - The new operator "Rauora" is fully supported now.
 - The new weapon "Reaper MK2" is fully supported now.
