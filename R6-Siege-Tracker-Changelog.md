@@ -1,3 +1,8 @@
+**Version 3.9.2 changelog (March 26th, 2025):**
+- Corrected the app's name on the Discord Integration settings page.
+- Cleaned up spacing and character errors.
+- Fixed: Incorrect current operator on Discord activity in some scenarios.
+
 **Version 3.9.1 changelog (March 25th, 2025):**
 - The app now enhances your Discord activity status. Your current game phase, playlist, score, map, operator, rank and party size is displayed on your Discord profile if you're sharing your activity status publicly. You can edit/ hide what information is shown from the app's settings > Discord Integration. You can learn more [here](https://feedback.tracker.gg/t/r6-discord-activity-presence-faqs/55807).
 
