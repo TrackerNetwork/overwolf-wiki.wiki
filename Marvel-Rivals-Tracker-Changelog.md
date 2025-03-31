@@ -1,3 +1,6 @@
+**Version 1.2.1 changelog (March 31st, 2025):**
+- Fixed an issue which prevented the Discord Integration customization settings from appearing.
+
 **Version 1.2.0 changelog (March 31st, 2025):**
 - The app now enhances your Discord activity status. Your current game phase, playlist, map, hero, rank and K/D/A is displayed on your Discord profile if you're sharing your activity status publicly. You can edit/ hide what information is shown from the app's settings > Discord Integration. You can learn more [here](https://feedback.tracker.gg/t/marvel-rivals-discord-activity-presence-faqs/56131).
 - Live Match: Each player's current hero choice is now shown.
