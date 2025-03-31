@@ -1,3 +1,8 @@
+**Version 1.2.0 changelog (March 31st, 2025):**
+- The app now enhances your Discord activity status. Your current game phase, playlist, map, hero, rank and K/D/A is displayed on your Discord profile if you're sharing your activity status publicly. You can edit/ hide what information is shown from the app's settings > Discord Integration. You can learn more [here](https://feedback.tracker.gg/t/marvel-rivals-discord-activity-presence-faqs/56131).
+- Live Match: Each player's current hero choice is now shown.
+- Live Match: Each player's current and peak rank division is now available.
+
 **Remote update (March 13th, 2025) (Currently available to 40% of users):**
 - Update on hidden/masked usernames for players with 3100+ Rank Score (Platinum 1+):
 - As previously communicated, as a temporary safe measure, we automatically hid all player usernames for 2 minutes as we couldn't reliably detect if players were using the new streamer mode feature, "hide my name".
