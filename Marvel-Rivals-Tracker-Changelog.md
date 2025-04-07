@@ -1,3 +1,8 @@
+**Version 1.2.2 changelog (April 7th, 2025):**
+- Fixed: Current/Peak ranks wouldn't appear on the Home page when "All Seasons" was selected
+- Fixed: Filter options appeared blank before linking your game account.
+- Fixed: In some cases, app logs would fail to generate.
+
 **Version 1.2.1 changelog (March 31st, 2025):**
 - Fixed an issue which prevented the Discord Integration customization settings from appearing.
 
