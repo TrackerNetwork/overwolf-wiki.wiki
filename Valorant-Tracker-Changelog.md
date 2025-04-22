@@ -1,3 +1,6 @@
+**Version 1.27.2 changelog (April 22nd, 2025):**
+- Added warning message if the 3rd party program "RivaTuner" is running on your system. This program is likely to conflict with Valorant Tracker and prevent it from functioning correctly. 
+
 **Version 1.27.1 changelog (March 18th, 2025):**
 - Valorant Tracker's Discord activity status feature will now show an image of your current rank and current agent whilst in a match. 
 - The customization options for the Discord activity feature has moved from "Settings > Features", to "Settings > Discord Integration". Your previous options will have reset, this should not happen again.
