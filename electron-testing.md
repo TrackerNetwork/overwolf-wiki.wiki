@@ -35,7 +35,7 @@ function greet(name) {
 
 You can find more info [here](https://example.com).
 
-![Alt Text](https://via.placeholder.com/150)
+![Alt Text](https://placehold.co/600x400)
 
 ## Horizontal Rule
 
