@@ -1,3 +1,6 @@
+**Version 1.0.7 changelog (May 1st, 2025):**
+- Fixed an issue which prevented lineup videos from playing.
+
 **Version 1.0.6 changelog (February 15th, 2025):**
 - Fixed an issue which prevented lineup videos from playing.
 
