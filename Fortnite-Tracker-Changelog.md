@@ -1,3 +1,7 @@
+**Version 3.13.4 changelog (May 3rd, 2025):**
+- The database has been updated to support new weapons and consumable items.
+- Fixed an issue where matches in some playlists were not saved properly in match history.
+
 **Version 3.13.3 changelog (March 16th, 2025):**
 - Fixed an issue where images of items could not be loaded.
 
