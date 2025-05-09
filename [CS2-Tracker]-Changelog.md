@@ -1,3 +1,6 @@
+**Version 1.0.8 changelog (May 9th, 2025):**
+- Added support for new maps; Jura, Grail, Agency, Dogtown & Brewery.
+
 **Version 1.0.7 changelog (May 1st, 2025):**
 - Fixed an issue which prevented lineup videos from playing.
 
