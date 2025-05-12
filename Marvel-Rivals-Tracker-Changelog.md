@@ -1,3 +1,6 @@
+**Version 1.2.3 changelog (May 12th, 2025):**
+- Minor bug fixes.
+
 **Version 1.2.2 changelog (April 7th, 2025):**
 - Fixed: Current/Peak ranks wouldn't appear on the Home page when "All Seasons" was selected
 - Fixed: Filter options appeared blank before linking your game account.
