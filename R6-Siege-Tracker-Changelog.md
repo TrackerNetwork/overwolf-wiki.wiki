@@ -1,5 +1,6 @@
 **Version 3.9.3 changelog (June 3rd, 2025):**
 - Added new metadata in preparation for Siege X.
+- The new playlist "Dual Front" is now supported. Stats from this mode will not be counted inside the app yet. Will be available on the website/ mobile app on June 10th. 
 - Improved error logging.
 
 **Version 3.9.2 changelog (March 26th, 2025):**
