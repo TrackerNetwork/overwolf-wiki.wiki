@@ -1,3 +1,7 @@
+**Version 3.9.3 changelog (June 3rd, 2025):**
+- Added new metadata in preparation for Siege X.
+- Improved error logging.
+
 **Version 3.9.2 changelog (March 26th, 2025):**
 - Corrected the app's name on the Discord Integration settings page.
 - Cleaned up spacing and character errors.
