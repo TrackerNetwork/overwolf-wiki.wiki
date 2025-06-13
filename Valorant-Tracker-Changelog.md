@@ -1,3 +1,6 @@
+**Version 1.27.3 changelog (June 13th, 2025):**
+- Disabled conflicting programs warning. Conflicts should be resolved.
+
 **Version 1.27.2 changelog (April 22nd, 2025):**
 - Added warning message if the 3rd party program "RivaTuner" is running on your system. This program is likely to conflict with Valorant Tracker and prevent it from functioning correctly. 
 
