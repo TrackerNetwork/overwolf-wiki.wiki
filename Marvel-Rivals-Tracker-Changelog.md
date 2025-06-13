@@ -1,3 +1,6 @@
+**Version 1.2.4 changelog (June 13th, 2025):**
+- Added feedback form link. If you have any issues, suggestions or want to tell us what you like, please fill out the form!
+
 **Version 1.2.3 changelog (May 12th, 2025):**
 - Minor bug fixes.
 
