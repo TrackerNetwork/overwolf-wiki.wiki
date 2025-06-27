@@ -1,3 +1,6 @@
+**Version 1.27.4 changelog (June 27th, 2025):**
+- The new map "Corrode" is fully supported now.
+
 **Version 1.27.3 changelog (June 13th, 2025):**
 - Disabled conflicting programs warning. Conflicts should be resolved.
 
