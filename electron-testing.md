@@ -1,6 +1,6 @@
 # Jul 4th, 2025 **v1.1.0**
 
-## Fortnite
+## __Fortnite__
 Normal regular text
 - Added Profiles
 - Added Feature 2, see example:
