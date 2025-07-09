@@ -1,19 +1,18 @@
 # Jul 4th, 2025 **v1.1.0**
 
-## __Fortnite__
-Normal regular text
-- Added Profiles
-- Added Feature 2, see example:
-
+>## __Fortnite__
+>Normal regular text
+>- Added Profiles
+>- Added Feature 2, see example:
 ![showdown_arena](https://github.com/user-attachments/assets/468a4f4e-65bc-471c-aec4-914f50e47dc8)
 
 
-## Marvel Rivals
-- New Title! 
-- Feature 2
+>## Marvel Rivals
+>- New Title! 
+>- Feature 2
 
-## Highlights
-- Added support for X,Y,Z games.
+>## Highlights
+>- Added support for X,Y,Z games.
 
 
 # DEc 31, 2024 **v1.00.0**
