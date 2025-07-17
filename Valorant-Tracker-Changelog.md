@@ -1,3 +1,7 @@
+**Version 1.28.0 changelog (July 17th, 2025):**
+- Ads have been removed from all in-game overlay windows.
+- Removed the "My Maps"/"My Agents" window appearing after agent select.
+
 **Version 1.27.4 changelog (June 27th, 2025):**
 - The new map "Corrode" is fully supported now.
 
