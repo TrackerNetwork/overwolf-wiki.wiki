@@ -1,3 +1,6 @@
+**Version 2.1.21 changelog (July 17th, 2025):**
+- Ads have been removed from all in-game overlay windows.
+
 **Version 2.1.19 changelog (March 5th, 2025):**
 - Fixed roster stats not working in Swiftplay mode.
 
