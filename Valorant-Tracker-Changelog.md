@@ -1,3 +1,6 @@
+**Version 1.29.0 changelog (July 24th, 2025):**
+- The app's icon/logo has been updated.
+
 **Version 1.28.1 changelog (July 21st, 2025):**
 - Ads on the main in-game overlay window have been re-enabled for non-Premium members.
 
