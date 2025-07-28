@@ -1,3 +1,7 @@
+**Version 2.1.22 changelog (July 28th, 2025):**
+- Fixed timing of Void Grubs and Rift Herald jungle timers.
+- Removed the Summoner Spells widget due to a new Riot Policy.
+
 **Version 2.1.21 changelog (July 17th, 2025):**
 - Ads have been removed from all in-game overlay windows.
 
