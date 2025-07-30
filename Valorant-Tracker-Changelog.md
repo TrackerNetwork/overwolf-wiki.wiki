@@ -1,3 +1,6 @@
+**Version 1.29.1 changelog (July 30th, 2025):**
+- Updated the app's log generation plugin.
+
 **Version 1.29.0 changelog (July 24th, 2025):**
 - The app's icon/logo has been updated.
 
