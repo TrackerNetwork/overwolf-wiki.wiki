@@ -1,3 +1,6 @@
+**Version 3.9.4 changelog (July 30th, 2025):**
+- Updated the app's log generation plugin.
+
 **Version 3.9.3 changelog (June 3rd, 2025):**
 - Added new metadata in preparation for Siege X.
 - The new playlist "Dual Front" is now supported. Stats from this mode will not be counted inside the app yet. Will be available on the website/ mobile app on June 10th. 
