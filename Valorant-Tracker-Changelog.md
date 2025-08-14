@@ -1,3 +1,6 @@
+**Version 1.29.2 changelog (August 14th, 2025):**
+- Fixed an issue where the app failed to detect the game mode in some cases.
+
 **Version 1.29.1 changelog (July 30th, 2025):**
 - Updated the app's log generation plugin.
 
