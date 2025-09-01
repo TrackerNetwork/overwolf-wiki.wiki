@@ -1,3 +1,8 @@
+**Version 3.9.5 changelog (September 1st, 2025):**
+- Added support for the new operator "Denari".
+- Added support for the new weapon "Glaive-12".
+- Expect issues with privacy name handling with the new season (2nd Sept). We are working to resolve this asap. 
+
 **Version 3.9.4 changelog (July 30th, 2025):**
 - Updated the app's log generation plugin.
 
