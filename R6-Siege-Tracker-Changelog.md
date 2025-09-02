@@ -1,3 +1,6 @@
+**Version 3.9.6 changelog (September 2nd, 2025):**
+- Added support for modernized maps "Consulate" & "Lair".
+
 **Version 3.9.5 changelog (September 1st, 2025):**
 - Added support for the new operator "Denari".
 - Added support for the new weapon "Glaive-12".
