@@ -1,6 +1,7 @@
 **Version 3.9.7 changelog (September 11th, 2025):**
 - Live Match: Fixed missing stats for players using privacy mode.
 - Live Match: Fixed missing stats for players that join the match late (joined in progress). 
+- WARNING: You may not see the effects of these changes until you receive "Game Events Provider version 287.1.1 - you can check this version from the settings page.
 
 **Version 3.9.6 changelog (September 2nd, 2025):**
 - Added support for modernized maps "Consulate" & "Lair".
