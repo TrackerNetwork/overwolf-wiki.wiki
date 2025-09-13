@@ -1,3 +1,6 @@
+**Version 3.9.8 changelog (September 13th, 2025):**
+- Minor fixes.
+
 **Version 3.9.7 changelog (September 11th, 2025):**
 - Live Match: Fixed missing stats for players using privacy mode.
 - Live Match: Fixed missing stats for players that join the match late (joined in progress). 
