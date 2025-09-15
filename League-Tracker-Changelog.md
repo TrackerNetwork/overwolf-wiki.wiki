@@ -1,3 +1,12 @@
+**Version 2.1.24 changelog (September 15th, 2025):**
+- Backend cleanup.
+- Manual profile assigning improvements.
+- Fixed an unexpected champion pick phase issue.
+- Various improvements and fixes to make the app faster and better.
+
+**Version 2.1.23 changelog (July 29th, 2025):**
+- Hotfix.
+
 **Version 2.1.22 changelog (July 28th, 2025):**
 - Fixed timing of Void Grubs and Rift Herald jungle timers.
 - Removed the Summoner Spells widget due to a new Riot Policy.
