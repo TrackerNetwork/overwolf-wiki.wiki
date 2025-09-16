@@ -12,7 +12,7 @@
 
 
 
-# Dec 31, 2024 **v0.0.3**
+# Sept 7th, 2025 **v0.0.3**
 
 > # Fortnite
 >- Added the "Performance" tab on player profiles.
