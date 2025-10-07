@@ -1,3 +1,6 @@
+**Version 1.29.3 changelog (Oct 7th, 2025):**
+- The new agent "Veto" is fully supported now.
+
 **Version 1.29.2 changelog (August 14th, 2025):**
 - Fixed an issue where the app failed to detect the game mode in some cases.
 
