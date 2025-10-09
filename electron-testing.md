@@ -1,17 +1,7 @@
-# Sept 10th, 2025 **v0.0.4**
+# Oct 9th, 2025 **v0.0.18**
 
->## __Fortnite__
->- Added Tournament "Events" section.
+>## Alpha Launch
+>- Welcome to the Tracker.gg ALPHA launch! This is a very early beginning for this app, please bear with us whilst we add more content and squash any bugs! We have a [roadmap and known issues](https://www.notion.so/25cb98c9d33480e68c5bfad827732d77?v=25cb98c9d334809a9d2a000cbdcb5a5b) list, if you have any suggestions or new bugs, please chat to us on [Discord](https://discord.gg/trackernetwork). Thanks for downloading!
 
->## Battlefield 6
->- New Title! 
->- View your profile, sessions, session reports, classes, weapons, map stats.
-
-
-
-# Sept 7th, 2025 **v0.0.3**
-
-> # Fortnite
->- Added the "Performance" tab on player profiles.
 
 
