@@ -3,8 +3,12 @@
 >## Battlefield 6 
 >- Improved search results for Steam players.
 >- Profile Overview: Added rank, weapon, class icons.
->- Profile Overview: Added recent performance graph
->- Session Details: Various fixes
+>- Profile Overview: Added recent performance graph.
+>- Session Details: Various fixes.
+
+>## General App 
+>- Changed wrapper theme colour.
+>- Added service notification warning.
 
 # Oct 10th, 2025 **v0.1.0**
 
