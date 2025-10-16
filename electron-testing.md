@@ -1,3 +1,11 @@
+# Oct 16th, 2025 **v0.1.1**
+
+>## Battlefield 6 🎉 
+>- Improved search results for Steam players.
+>- Profile Overview: Added rank, weapon, class icons.
+>- Profile Overview: Added recent performance graph
+>- Session Details: Various fixes
+
 # Oct 10th, 2025 **v0.1.0**
 
 >## Alpha Launch 🎉 
