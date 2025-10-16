@@ -11,6 +11,7 @@
 >- Changed wrapper theme colour.
 >- Added service notification warning.
 >- Overlay: Now spawns in the correct position for new users.
+>- Fixed various hotkey issues.
 
 # Oct 10th, 2025 **v0.1.0**
 
