@@ -11,7 +11,9 @@
 >- Changed wrapper theme colour.
 >- Added service notification warning.
 >- Overlay: Now spawns in the correct position for new users.
+>- Overlay: Close button top right no longer prevents the overlay from re-opening on hotkey press.
 >- Fixed various hotkey issues.
+>- Fixed profile auto-update timer.
 
 # Oct 10th, 2025 **v0.1.0**
 
