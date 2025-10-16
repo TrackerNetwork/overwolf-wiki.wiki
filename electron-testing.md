@@ -2,6 +2,7 @@
 
 >## Battlefield 6 
 >- Improved search results for Steam players.
+>- The app will now auto-update your stats every 5 minutes, reducing grouped sessions.
 >- Profile Overview: Added rank, weapon, class icons.
 >- Profile Overview: Added recent performance graph.
 >- Session Details: Various fixes.
