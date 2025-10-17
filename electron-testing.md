@@ -1,3 +1,8 @@
+# Oct 17th, 2025 **v0.1.2**
+
+>## Battlefield 6 
+>- Added "percentile" stats (top %, bottom %). These allow you to see if you're in the top 5% of players for win rate, for example. More percentiles will be added seamlessly soon.
+
 # Oct 16th, 2025 **v0.1.1**
 
 >## Battlefield 6 
