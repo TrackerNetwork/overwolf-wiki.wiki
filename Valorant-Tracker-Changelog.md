@@ -1,3 +1,6 @@
+**Version 1.29.4 changelog (Oct 17th, 2025):**
+- Minor fixes.
+
 **Version 1.29.3 changelog (Oct 7th, 2025):**
 - The new agent "Veto" is fully supported now.
 
