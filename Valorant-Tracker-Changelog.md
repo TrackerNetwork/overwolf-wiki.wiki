@@ -1,3 +1,6 @@
+**Version 1.29.5 changelog (Oct 20th, 2025):**
+- Added one-time survey.
+
 **Version 1.29.4 changelog (Oct 17th, 2025):**
 - Minor fixes.
 
