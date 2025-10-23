@@ -1,3 +1,24 @@
+# Oct 23rd, 2025 **v0.1.3**
+
+>## Battlefield 6 
+>- Overview: Added Player K/D (without bot kills).
+>- Overview: Best Class KDA was incorrectly showing KD.
+>- Sessions: You can now load older sessions.
+>- Sessions: View your vehicle and gadget kills without opening the session details drawer.
+>- Session Details: Various stat fixes.
+>- Session Details: Tables are now sortable.
+>- Session Details: For "grouped" sessions, you can now view your stats for each map and mode.
+
+>## General App
+>- Premium users now have access to a smaller desktop/overlay window, the ad section is completely removed.
+>- Overlay: Reduced peak memory usage by 90-100 MB.
+>- Overlay: Improved render behaviour.
+>- Overlay: Fixed cursor pointer type.
+>- Profiles: Fixed an issue where profiles failed to load in some cases whilst switching game titles quickly.
+>- App updates are fetched without a hard restart. Updates will not be fetched if a supported game is running.
+>- App settings will be saved if re-installing.
+>- Fixed known case that signs you out from your TRN account when restarting or installing updates.
+
 # Oct 17th, 2025 **v0.1.2**
 
 >## Battlefield 6 
