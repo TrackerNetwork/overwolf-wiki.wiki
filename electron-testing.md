@@ -18,6 +18,7 @@
 >- App updates are fetched without a hard restart. Updates will not be fetched if a supported game is running.
 >- App settings will be saved if re-installing.
 >- Fixed known case that signs you out from your TRN account when restarting or installing updates.
+>- Sorry, the above changes will reset your settings this time around. It shouldn't happen again.
 
 # Oct 17th, 2025 **v0.1.2**
 
