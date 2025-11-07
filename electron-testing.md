@@ -9,6 +9,8 @@
 >- When viewing a profile, you can now assign that profile as your own.
 >- Search: Fixed an issue which displayed recent search results from other game titles.
 >- Profiles: Fixed further issues when switching between game titles.
+>- You can now prevent the app from appearing as an overlay in selected game titles.
+>- You can now generate log files for support purposes.
 
 # Oct 23rd, 2025 **v0.1.3**
 
