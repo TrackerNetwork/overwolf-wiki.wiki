@@ -1,4 +1,4 @@
-# Nov 5th, 2025 **v0.1.4**
+# Nov 7th, 2025 **v0.1.4**
 
 >## Battlefield 6 
 >- Overview: Added separated stats for Multiplayer and Battle Royale. Unfortunately we cannot separate a lot of stats as DICE does not support this.
