@@ -1,3 +1,15 @@
+# Nov 5th, 2025 **v0.1.4**
+
+>## Battlefield 6 
+>- Overview: Added separated stats for Multiplayer and Battle Royale. Unfortunately we cannot separate a lot of stats as DICE does not support this.
+>- Modes: Added REDSEC modes.
+
+>## General App
+>- When launching a supported game, a "Service Status" overlay will briefly appear. This overlay will allow you to view the service status, toggle future features, provide a hotkey reminder.
+>- When viewing a profile, you can now assign that profile as your own.
+>- Search: Fixed an issue which displayed recent search results from other game titles.
+>- Profiles: Fixed further issues when switching between game titles.
+
 # Oct 23rd, 2025 **v0.1.3**
 
 >## Battlefield 6 
