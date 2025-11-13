@@ -1,3 +1,6 @@
+**Version 3.14.2 changelog (October 13th, 2025):**
+- The database has been updated to support new weapons and consumable items.
+
 **Version 3.14.0 changelog (July 23rd, 2025):**
 - The kill notification can now be moved to any position on the screen.
 
