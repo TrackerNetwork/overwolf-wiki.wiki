@@ -1,3 +1,6 @@
+**Version 3.14.3 changelog (October 13th, 2025):**
+- Fixed an issue where the app failed to load event posters.
+
 **Version 3.14.2 changelog (October 13th, 2025):**
 - The database has been updated to support new weapons and consumable items.
 
