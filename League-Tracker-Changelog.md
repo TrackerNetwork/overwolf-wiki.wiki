@@ -1,3 +1,7 @@
+**Version 2.1.25 changelog (November 21st, 2025):**
+- Backend cleanup.
+- Fixed broken post-match report's matchup graph.
+
 **Version 2.1.24 changelog (September 15th, 2025):**
 - Backend cleanup.
 - Manual profile assigning improvements.
