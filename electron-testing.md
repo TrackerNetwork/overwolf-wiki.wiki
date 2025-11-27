@@ -1,3 +1,13 @@
+# Nov 27th, 2025 **v0.1.5**
+
+>## Battlefield 6 
+>- Sessions: You can now filter your sessions by game mode and map. If you are a TRN Premium member, you can also filter by a specific weapon, vehicle or gadget. For example, you can now find the sessions where you got M3A3 Bradley (tank) kills on X map, on X game mode.
+>- Sessions: When a new session is available a small in-game notification will appear, along with a sound chime. You can press the main app hotkey to view the session details. This setting can be customized or disabled in the app's settings (Features -> Battlefield 6 -> Session Details Notification)
+
+>## General App
+>- Fixed various routing issues.
+>- Fixed minor UX issues on the settings page.
+
 # Nov 7th, 2025 **v0.1.4**
 
 >## Battlefield 6 
