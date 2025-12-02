@@ -1,3 +1,6 @@
+**Version 3.14.6 changelog (December 2nd, 2025):**
+- The database has been updated to support new weapons and consumable items.
+
 **Version 3.14.5 changelog (November 27th, 2025):**
 - Added app survey link. If you dismissed the prompt and still want to give your feedback, please submit it [here](https://forms.gle/EFJp3xbXWuu1t3Yj8).
 
