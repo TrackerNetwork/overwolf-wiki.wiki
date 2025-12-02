@@ -1,3 +1,7 @@
+**Version 3.9.10 changelog (December 2nd, 2025):**
+- Added support for the new DMR "PMR90A2".
+- Added support for reworked/ modernized maps; Fortress, Skyscraper, Theme Park, Nighthaven Labs
+
 **Version 3.9.8 changelog (September 13th, 2025):**
 - Minor fixes.
 
