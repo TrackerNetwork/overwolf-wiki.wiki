@@ -1,3 +1,13 @@
+# Dec 8th, 2025 **v0.1.6**
+
+>## Fortnite 
+>- Added "Events" section. View live, upcoming, completed tournament events. Details for each event are also available. More data and features coming soon.
+
+>## General App
+>- You can now favourite profiles. You can access your favourites list from the search bar.
+>- Improved error message descriptions.
+
+
 # Nov 27th, 2025 **v0.1.5**
 
 >## Battlefield 6 
