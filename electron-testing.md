@@ -1,3 +1,9 @@
+# Dec 8th, 2025 **v0.1.7**
+
+>## General App
+>- Fixed an issue with ads affecting EU countries.
+
+
 # Dec 8th, 2025 **v0.1.6**
 
 >## Fortnite 
