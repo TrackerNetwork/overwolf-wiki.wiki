@@ -1,3 +1,6 @@
+**Version 3.10.2 changelog (December 10th, 2025):**
+- Minor improvements.
+
 **Version 3.10.0 changelog (December 4th, 2025):**
 - Live Match: Party indicators show who's stacked/partied up. This feature is in BETA, you can read more [here](https://r6.tracker.network/r6siege/articles/party-detection-returns-on-r6-tracker-app/).
 - Home/Search: Redesigned, check stats for any season, overview stats for each playlist this season, recent matches.
