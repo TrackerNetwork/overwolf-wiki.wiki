@@ -1,3 +1,6 @@
+**Version 1.3.2 changelog (December 15th, 2025):**
+- Minor improvements.
+
 **Version 1.3.0 changelog (November 27th, 2025):**
 - Added new "Team Status" overlay. See your team's current hero lineup, ultimate charge status, dead or alive status. This can be enabled or disabled in the app's settings (Features -> Team Status). This feature is not available in the Arcade playlist.
 
