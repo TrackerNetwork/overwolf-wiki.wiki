@@ -1,3 +1,14 @@
+# Dec 16th, 2025 **v0.1.8**
+
+>## Fortnite
+>- Event Details: Added event end time.
+>- Events: Your last region selection will be saved for future visits.
+
+>## Battlefield 6 
+>- Overview: Separate K/D added for Multiplayer & Battle Royale.
+>- Modes: New stats are available for all game modes; score/min, k/d, damage/min, vehicles destroyed.
+>- Gadgets: Added stats; damage/min, spots.
+
 # Dec 8th, 2025 **v0.1.7**
 
 >## General App
