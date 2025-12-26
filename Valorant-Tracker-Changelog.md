@@ -1,10 +1,13 @@
-**Version 1.29.5 changelog (Oct 20th, 2025):**
+**Version 1.29.8 changelog (December 26th, 2025):**
+- The app will now show parties (players that are in a group) on the agent select screen.
+
+**Version 1.29.5 changelog (October 20th, 2025):**
 - Added one-time survey.
 
-**Version 1.29.4 changelog (Oct 17th, 2025):**
+**Version 1.29.4 changelog (October 17th, 2025):**
 - Minor fixes.
 
-**Version 1.29.3 changelog (Oct 7th, 2025):**
+**Version 1.29.3 changelog (October 7th, 2025):**
 - The new agent "Veto" is fully supported now.
 
 **Version 1.29.2 changelog (August 14th, 2025):**
