@@ -1,3 +1,6 @@
+**Version 3.14.8 changelog (January 5th, 2026):**
+- Fixed UI issues on the Search page.
+
 **Version 3.14.6 changelog (December 2nd, 2025):**
 - The database has been updated to support new weapons and consumable items.
 
