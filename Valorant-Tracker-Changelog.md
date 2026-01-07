@@ -1,3 +1,6 @@
+**Version 1.29.9 changelog (January 7th, 2026):**
+- The Bandit is now supported.
+
 **Version 1.29.8 changelog (December 26th, 2025):**
 - The app will now show parties (players that are in a group) on the agent select screen.
 
