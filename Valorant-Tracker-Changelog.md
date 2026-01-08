@@ -1,3 +1,7 @@
+**Version 1.30.0 changelog (January 8th, 2026):**
+- The new playlist "All Random One Site" is supported now.
+- Minor party detection improvements.
+
 **Version 1.29.9 changelog (January 7th, 2026):**
 - The Bandit is now supported.
 
