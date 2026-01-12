@@ -1,3 +1,6 @@
+**Version 1.30.1 changelog (January 12th, 2026):**
+- Fixed an issue where the scoreboard was not functioning when playing AROS. Please note that live stats may not be tracked in AROS right now if a player enables privacy settings.
+
 **Version 1.30.0 changelog (January 8th, 2026):**
 - The new playlist "All Random One Site" is supported now.
 - Minor party detection improvements.
