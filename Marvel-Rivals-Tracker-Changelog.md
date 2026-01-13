@@ -1,3 +1,6 @@
+**Version 1.3.3 changelog (January 13th, 2026):**
+- Home page: Limited the amount of previous season ranks that are displayed. 
+
 **Version 1.3.2 changelog (December 15th, 2025):**
 - Minor improvements.
 
