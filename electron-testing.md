@@ -1,3 +1,8 @@
+# Jan 9th, 2026 **v0.1.10**
+
+>## Fortnite
+>- Fixed app performance/crash issues that appeared in some scenarios.
+
 # Jan 9th, 2026 **v0.1.9**
 
 >## Fortnite
