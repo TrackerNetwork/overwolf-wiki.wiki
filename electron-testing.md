@@ -1,3 +1,16 @@
+# Jan 9th, 2026 **v0.1.9**
+
+>## Fortnite
+>- Live match features are now enabled! Further improvements and features are on the way!
+>- Live Match: Added teammate stats. View their stats via the new "Pregame Widget" overlay, or open the main app window. TRN Premium users can opt to disable the pregame widget if they wish to.
+>- Live Match: Added "Kill Widget" overlay, see the stats of players you knock/kill/die to. You're also notified if you killed a bot or real player.
+>- Your Fortnite profile will be automatically linked to the app if you enter a live match.
+>- Profile: You can now view your peak and past ranks for each season for all playlists.
+
+>## General App
+>- Small overlay windows can now be repositioned. Launch your relevant game, head to the app's settings -> Features -> Game -> Select "Position Overlay" button next to relevant feature.
+
+
 # Dec 16th, 2025 **v0.1.8**
 
 >## Fortnite
