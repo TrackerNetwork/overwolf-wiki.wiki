@@ -1,9 +1,14 @@
-# Jan 9th, 2026 **v0.1.10**
+# Jan 16th, 2026 **v0.1.11**
+
+>## Fortnite
+>- Fixed an issue which prevented the kill widget from showing stats in a certain scenario.
+
+# Jan 14th, 2026 **v0.1.10**
 
 >## Fortnite
 >- Fixed app performance/crash issues that appeared in some scenarios.
 
-# Jan 9th, 2026 **v0.1.9**
+# Jan 14th, 2026 **v0.1.9**
 
 >## Fortnite
 >- Live match features are now enabled! Further improvements and features are on the way!
