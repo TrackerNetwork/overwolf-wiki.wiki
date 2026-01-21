@@ -1,3 +1,8 @@
+# Jan 21st, 2026 **v0.1.12**
+
+>## Fortnite
+>- Fixed further issues with the kill widget.
+
 # Jan 16th, 2026 **v0.1.11**
 
 >## Fortnite
