@@ -2,6 +2,7 @@
 
 >## Fortnite
 >- Fixed further issues with the kill widget.
+>- Profiles: Fixed an issue which prevented match history from appearing when searching for some profiles.
 
 # Jan 16th, 2026 **v0.1.11**
 
