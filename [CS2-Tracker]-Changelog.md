@@ -1,4 +1,8 @@
-**Version 1.0.10 changelog (May 9th, 2025):**
+**Version 1.0.11 changelog (January 22nd, 2026):**
+- Added support for Premier Season 4.
+- Added support for new maps: Stronghold, Alpine, Warren, Poseidon, Sanctum.
+
+**Version 1.0.10 changelog (October 5th, 2025):**
 - Added support for new maps: Palacio, Golden, Rooftop, and Transit.
 
 **Version 1.0.8 changelog (May 9th, 2025):**
