@@ -1,3 +1,23 @@
+# Jan 27th, 2026 **v0.2.0**
+
+>## Fortnite
+>- Kill widget: Further fixes.
+
+>## Roblox
+🎉 Roblox is now supported! 🎉
+>- Check any player's rarest badges and details for each. See which badges you've achieved and yet to unlock for each game.
+>- Detailed playtime stats and further updates coming soon.
+
+>## General App
+>- You can now resize and maximize the desktop window. Resizing the in-game overlay windows will be disallowed for performance and experience reasons.
+>- A preview of match history has been added to each profile overview page.
+>- Profile context area has been updated to show banner images. You can customize your banner image with TRN Premium. 
+>- A background gradient is now present within the main app windows. The colour will change based on the current selected game title.
+>- Player search dropdown design has been updated.
+>- Assigning your own profile is now easier with additional profile context.
+>- Settings button moved to the bottom left of the app wrapper. 
+>- Internal debugging tool updates.
+
 # Jan 21st, 2026 **v0.1.12**
 
 >## Fortnite
