@@ -1,3 +1,6 @@
+**Version 3.10.5 changelog (January 27th, 2026):**
+- Fixes to video highlights.
+
 **Version 3.10.4 changelog (January 25th, 2026):**
 - Live Match Career Stats & Highlights are now functioning. Overwolf will fix other features soon.
 
