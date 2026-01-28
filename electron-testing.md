@@ -1,3 +1,9 @@
+# Jan 28th, 2026 **v0.2.1**
+
+>## Fortnite
+>- Performance optimizations
+>- Hidden "Highlights" feature, oops, this wasn't supposed to go live yet!
+
 # Jan 27th, 2026 **v0.2.0**
 
 >## Fortnite
