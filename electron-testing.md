@@ -1,7 +1,14 @@
+# Jan 30th, 2026 **v0.2.2**
+
+>## General App
+>- Ad changes.
+>- Improvements to app auto-updates. 
+
+
 # Jan 28th, 2026 **v0.2.1**
 
 >## Fortnite
->- Performance optimizations
+>- Performance optimizations.
 >- Hidden "Highlights" feature, oops, this wasn't supposed to go live yet!
 
 # Jan 27th, 2026 **v0.2.0**
