@@ -1,6 +1,3 @@
-We heard your feedback about the new version. We are working on improvements and fixes. Please stay tuned. Thank you!
-
-** **
 **Version 3.1.0 changelog (May 14th, 2024):**
 - We decided to revert back to version 2.7.0. Again, we would like to thank you for your feedback on RL Tracker App v3. We will be making more changes and improvements to it before releasing it again.
 
