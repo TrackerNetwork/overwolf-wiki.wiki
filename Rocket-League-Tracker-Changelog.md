@@ -1,3 +1,7 @@
+**Version 3.2.0 changelog (February 4th, 2026):**
+- Ranked Quads 4v4 game mode is now supported.
+- Improved how the app fetches stats of players during a match.
+
 **Versions 3.0.0 - 3.1.0 changelog (May 12th - 14th, 2024):**
 - These versions have been reverted, with all changes rolled back to v2.7.0.
 
