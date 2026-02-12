@@ -1,3 +1,6 @@
+**Version 1.30.3 changelog (February 12th, 2026):**
+- Live match improvements.
+
 **Version 1.30.2 changelog (January 12th, 2026):**
 - Fixed an issue where the scoreboard was not functioning when playing AROS. Please note that live scoreboard stats may not be tracked in AROS right now if a player enables the "Hide my Name" privacy setting.
 
