@@ -1,3 +1,6 @@
+**Version 3.10.6 changelog (February 15th, 2026):**
+- Fixed "pregame" window.
+
 **Version 3.10.5 changelog (January 27th, 2026):**
 - Fixes to video highlights.
 
