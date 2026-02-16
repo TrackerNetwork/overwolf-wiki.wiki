@@ -1,3 +1,7 @@
+**Version 3.2.1 changelog (February 16th, 2026):**
+- Fixed an issue that prevented changing hotkeys.
+- It is now possible to view stats of other players inside the app by clicking on their nicknames in the main app window.
+
 **Version 3.2.0 changelog (February 4th, 2026):**
 - Ranked Quads 4v4 game mode is now supported.
 - Improved how the app fetches stats of players during a match.
