@@ -1,3 +1,7 @@
+**Version 1.3.4 changelog (February 27th, 2026):**
+- Live Match: Playlist metadata updates. 
+- We are aware of an issue with the Team Status overlay and Deadpool's Ult Charge value being incorrect. We are investigating why.
+
 **Version 1.3.3 changelog (January 13th, 2026):**
 - Home page: Limited the amount of previous season ranks that are displayed. 
 
