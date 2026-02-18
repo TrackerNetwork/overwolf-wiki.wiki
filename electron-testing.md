@@ -1,3 +1,15 @@
+# Feb 18th, 2026 **v0.3.0**
+
+>## Fortnite
+>- Live Match: Fix current and peak ranks for each player after Epic changed playlist IDs. More improvements to playlist display names coming soon.
+>- Live Match: We're aware there are issues with the Pregame overlay window and Teammates view after the first match. We'll resolve this after Thursday's game update.
+
+>## Roblox
+>- Profiles: Added Playtime, Games, Sessions tabs. Keep the app open whilst you play to collect accurate stats. Ensure you are signed in with your Tracker.gg account to access all features and save your progress.
+
+>## General App
+>- Profiles: When viewing someone else's profile, the whole page will no longer refresh when changing tabs.
+
 # Jan 30th, 2026 **v0.2.2**
 
 >## General App
