@@ -1,3 +1,9 @@
+# Feb 19th, 2026 **v0.3.1**
+
+>## Fortnite
+>- Live Match: Improved playlist detection and display names.
+>- Profile: Grouped matches have more outcome details now.
+
 # Feb 18th, 2026 **v0.3.0**
 
 >## Fortnite
