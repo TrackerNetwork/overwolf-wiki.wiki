@@ -1,3 +1,6 @@
+**Version 1.31.0 changelog (February 19th, 2026):**
+- The new playlist "Skirmish: 2v2" is now supported.
+
 **Version 1.30.3 changelog (February 12th, 2026):**
 - Live match improvements.
 
