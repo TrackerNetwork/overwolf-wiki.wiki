@@ -1,3 +1,6 @@
+**Version 3.11.0 changelog (February 19th, 2026):**
+- Live Match: Fixed round timeline
+
 **Version 3.10.6 changelog (February 15th, 2026):**
 - Fixed "pregame" window.
 
