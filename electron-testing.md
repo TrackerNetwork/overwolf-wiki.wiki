@@ -1,3 +1,9 @@
+# Feb 20th, 2026 **v0.3.2**
+
+>## Fortnite
+>- Live Match: Fixed an issue which prevented ranks being shown in casual playlists.
+>- Profile: Fixed an issue with grouped matches, which displayed unclear match outcomes.
+
 # Feb 19th, 2026 **v0.3.1**
 
 >## Fortnite
