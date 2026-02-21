@@ -1,3 +1,6 @@
+**Version 1.31.1 changelog (February 21th, 2026):**
+- Fixed an issue where the app failed to identify some parties.
+
 **Version 1.31.0 changelog (February 19th, 2026):**
 - The new playlist "Skirmish: 2v2" is now supported. Note, the live match timeline and scoreboard will not work at this time.
 
