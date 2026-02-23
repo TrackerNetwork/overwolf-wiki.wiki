@@ -1,3 +1,6 @@
+**Version 3.11.1 changelog (February 23th, 2026):**
+- Minor fixes.
+
 **Version 3.11.0 changelog (February 19th, 2026):**
 - Live Match: Fixed round timeline
 
