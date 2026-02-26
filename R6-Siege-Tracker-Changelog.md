@@ -1,3 +1,6 @@
+**Version 3.12.0 changelog (February 26th, 2026):**
+- Operator and Map stat pages are fixed. Fixes for Match History and Reports are coming soon.
+
 **Version 3.11.1 changelog (February 23th, 2026):**
 - Minor fixes.
 
