@@ -1,3 +1,6 @@
+**Version 3.12.1 changelog (March 2nd, 2026):**
+- Match history page is fixed and more playlists are supported. As a temporary measure, match reports will open in a web view. 
+
 **Version 3.12.0 changelog (February 26th, 2026):**
 - Operator and Map stat pages are fixed. Fixes for Match History and Reports are coming soon.
 
