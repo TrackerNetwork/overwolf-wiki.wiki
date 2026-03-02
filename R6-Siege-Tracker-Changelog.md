@@ -1,3 +1,6 @@
+**Version 3.12.2 changelog (March 2nd, 2026):**
+- Live Match: Last update prevented some Ranked and Unranked stats being shown, apologies!
+
 **Version 3.12.1 changelog (March 2nd, 2026):**
 - Match history page is fixed and more playlists are supported. As a temporary measure, match reports will open in a web view. 
 
