@@ -1,3 +1,9 @@
+# Mar 4th, 2026 **v0.3.3**
+
+>## Roblox
+>- New profiles now load quicker. If the profile has over 300 badges, the remaining are loaded in after you land on the profile. 
+>- Profile: Fixed a pagination issue on the Sessions tab.
+
 # Feb 20th, 2026 **v0.3.2**
 
 >## Fortnite
