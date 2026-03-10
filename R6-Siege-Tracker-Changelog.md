@@ -1,3 +1,6 @@
+**Version 3.12.5 changelog (March 10th, 2026):**
+- Live Match: Live playlist detection fixed. The app will show the stats for the current relevant playlist.
+
 **Version 3.12.4 changelog (March 3rd, 2026):**
 - The new operator "Solid Snake" is now supported.
 - Rivals page is now fixed.
