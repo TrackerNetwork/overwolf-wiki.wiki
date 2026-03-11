@@ -1,3 +1,8 @@
+# Mar 11th, 2026 **v0.3.4**
+
+>## Roblox
+>- Fixed a time zone issue related to playtime tracking.
+
 # Mar 4th, 2026 **v0.3.3**
 
 >## Roblox
