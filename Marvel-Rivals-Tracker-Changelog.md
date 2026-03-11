@@ -1,3 +1,6 @@
+**Version 1.3.6 changelog (March 11th, 2026):**
+- Fixed a rare issue which prevented the app from displaying your activity on your Discord profile.
+
 **Version 1.3.5 changelog (February 27th, 2026):**
 - Live Match: Playlist metadata updates. 
 - We are aware of an issue with the Team Status overlay and Deadpool's Ult Charge value being incorrect. We are investigating why.
