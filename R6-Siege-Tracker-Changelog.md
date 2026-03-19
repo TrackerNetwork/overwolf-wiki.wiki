@@ -1,3 +1,6 @@
+**Version 3.12.8 changelog (March 19th, 2026):**
+- Minor fixes.
+
 **Version 3.12.5 changelog (March 10th, 2026):**
 - Live Match: Live playlist detection fixed. The app will show the stats for the current relevant playlist.
 
