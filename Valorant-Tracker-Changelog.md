@@ -1,3 +1,7 @@
+**Version 1.31.4 changelog (March 19th, 2026):**
+- The new playlist "Knockout" is supported now.
+- The new agent "Miks" is supported now.
+
 **Version 1.31.1 changelog (February 21th, 2026):**
 - Fixed an issue where the app failed to identify some parties.
 
