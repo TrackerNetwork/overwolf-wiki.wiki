@@ -1,3 +1,10 @@
+# Mar 23rd, 2026 **v0.3.5**
+
+>## Fortnite
+>- Fixed current and peak ranks for Battle Royale, Epic Games combined the ranks for these modes.
+>- Live Match: Improved bot account detection for the kill widget overlay.
+>- Profile: Legacy ranked playlists are now hidden by default. 
+
 # Mar 11th, 2026 **v0.3.4**
 
 >## Roblox
