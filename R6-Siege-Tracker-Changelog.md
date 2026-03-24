@@ -1,3 +1,6 @@
+**Version 3.12.9 changelog (March 24th, 2026):**
+- Live Match: Due to a change in Ubisoft's rules, 3rd party apps can no longer display career stats for players using streamer mode. Ubisoft has concerns that some stats can aid stream sniping. We know that hiding stats is a disappointment, we are hoping to find a middle ground with Ubisoft to improve the situation. Player stats are revealed post-match, there is also no change to how our website operates. We hope to share some good news after further discussions with Ubi, thanks.
+
 **Version 3.12.8 changelog (March 19th, 2026):**
 - Minor fixes.
 
