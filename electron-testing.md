@@ -1,3 +1,8 @@
+# Mar 24th, 2026 **v0.3.6**
+
+>## Fortnite
+>- Profiles: Fixed current and peak ranks when viewing someone else's profile page.
+
 # Mar 23rd, 2026 **v0.3.5**
 
 >## Fortnite
