@@ -1,3 +1,6 @@
+**Version 1.31.5 changelog (March 31st, 2026) (Currently available to 20% of users):**
+- Some regions are now required to login to the app to continue using some live match features. Creating a Tracker Network account is completely free and no payment is required to continue using the app.
+
 **Version 1.31.4 changelog (March 19th, 2026):**
 - The new playlist "Knockout" is supported now.
 - The new agent "Miks" is supported now.
