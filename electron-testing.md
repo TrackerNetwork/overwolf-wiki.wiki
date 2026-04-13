@@ -1,3 +1,17 @@
+# Apr 13th, 2026 **v0.4.0**
+
+>## Fortnite
+>- Match History: Detailed match history is here! New matches appear instantly* on your detailed match history page. See your precise placement, final item loadout, kill and knocks. *Instantly, as long as the service status is green.
+>- Match Details: Open up a match to view the full roster, your kill feed and stats for all public players. Make sure your match history page is filtered by "Detailed Data". Note, this is available for Battle Royale, Reload, Blitz & OG playlists. Creative maps are not supported at this time. You must sign into your Tracker.gg account to access this feature. It is free to create a Tracker.gg account if you do not have one.
+>- Profile: Fixed truncation of long ranked names.
+
+>## Roblox
+>- Profiles: Improved messaging on Sessions tab when viewing an unclaimed profile.
+>- Search: Fixed favourites.
+
+>## General App
+>- Updated background theme.
+
 # Mar 24th, 2026 **v0.3.6**
 
 >## Fortnite
