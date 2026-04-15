@@ -1,3 +1,8 @@
+# Apr 15th, 2026 **v0.4.1**
+
+>## Fortnite
+>- Overlays: Fixed an issue which prevented manual repositioning.
+
 # Apr 13th, 2026 **v0.4.0**
 
 >## Fortnite
