@@ -1,3 +1,6 @@
+**Version 1.31.7 changelog (April 21st, 2026):**
+- Uninteresting background changes.
+
 **Version 1.31.6 changelog (April 15th, 2026):**
 - Optimizations to XP Hub.
 
