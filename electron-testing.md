@@ -1,3 +1,21 @@
+# May 1st, 2026 **v0.5.0**
+
+>## Fortnite
+>- Fixed cases of temporary stuck inputs.
+
+>## Deadlock
+🎉 Deadlock is now supported! 🎉
+>- Open the Live Match page to view stats on players in your current game.
+>- Search any profile to get overview stats and match history.
+>- Additional features and stats are coming soon. 
+
+>## General App
+>- App & Ad performance improvements
+>- The minimum app height has increased by 76px.
+>- Fixed a pagination issue causing the full item list to refresh when calling next page.
+>- Fixed Tracker.gg API service status detection.
+
+
 # Apr 15th, 2026 **v0.4.1**
 
 >## Fortnite
