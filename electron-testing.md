@@ -2,6 +2,7 @@
 
 >## Fortnite
 >- Fixed cases of temporary stuck inputs.
+>- Match History: Added Damage Dealt + Received when space permits.
 
 >## Deadlock
 🎉 Deadlock is now supported! 🎉
