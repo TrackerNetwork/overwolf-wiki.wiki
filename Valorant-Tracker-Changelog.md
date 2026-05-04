@@ -1,3 +1,7 @@
+**Version 1.32.3 changelog (May 4th, 2026):**
+- Live Match: Fixed missing stats for players using the "hide my name" feature.
+- Skirmish Ascension is now supported.
+
 **Version 1.31.7 changelog (April 21st, 2026):**
 - Uninteresting background changes.
 
