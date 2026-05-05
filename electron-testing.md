@@ -1,3 +1,19 @@
+# May 5th, 2026 **v0.5.1**
+
+>## Fortnite
+>- Profiles: Active ranked playlists are now shown by default, and the process has been automated.
+
+>## Deadlock
+>- Profiles: Rank component UI fixes.
+>- Added profile not found page + tips to retrieve data.
+>- Steam avatars now appear in search results.
+>- Profile detection fixes.
+>- Fixed modal minimum width when manually assigning profile.
+>- Reduced chances of a 503 error message.
+
+>## Roblox
+>- Profiles: Fixed timescale option on playtime graph.
+
 # May 1st, 2026 **v0.5.0**
 
 >## Fortnite
