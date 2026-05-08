@@ -1,4 +1,4 @@
-**Version 1.14.3 changelog (Match 21st, 2025):**
+**Version 1.14.3 changelog (March 21st, 2025):**
 - Thew new "Mystery Legends (Three Strikes)" playlist is now partially supported.
 
 **Version 1.14.2 changelog (September 30th, 2024):**
