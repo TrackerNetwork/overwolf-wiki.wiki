@@ -1,3 +1,19 @@
+# May 13th, 2026 **v0.5.2**
+
+>## Fortnite
+>- Profiles: Fixed an issue which prevented some users from seeing detailed match history.
+
+>## Battlefield
+>- Profiles: Added "More Stats" view, this can be found via the profile Overview tab.
+
+>## Deadlock
+>- Profiles: Match reports are now available, click on a match to view the scoreboard and more.
+>- Profiles: Re-ordered components on Overview page.
+>- Profiles: Corrected incorrect peak ranks on some profiles.
+
+>## General App
+>- Fixed an issue which prevented some users from updating the app.
+
 # May 5th, 2026 **v0.5.1**
 
 >## Fortnite
