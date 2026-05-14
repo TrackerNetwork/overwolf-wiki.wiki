@@ -1,3 +1,8 @@
+# May 14th, 2026 **v0.5.3**
+
+>## General App
+>- Fixed Tracker.gg account sign outs on app exit.
+
 # May 13th, 2026 **v0.5.2**
 
 >## Fortnite
