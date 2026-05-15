@@ -1,3 +1,9 @@
+# May 15th, 2026 **v0.5.4**
+
+>## General App
+>- When a live match starts, the app will automatically direct you to the live match page (if live matches are supported for your current game title).
+>- When a supported game client is exited, the app will direct you to the relevant match/ session history page.
+
 # May 14th, 2026 **v0.5.3**
 
 >## General App
