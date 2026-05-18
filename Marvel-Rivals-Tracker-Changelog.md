@@ -1,3 +1,6 @@
+**Version 1.3.7 changelog (May 18th, 2026):**
+- Ad changes on second screen window.
+
 **Version 1.3.6 changelog (March 11th, 2026):**
 - Fixed a rare issue which prevented the app from displaying your activity on your Discord profile.
 
