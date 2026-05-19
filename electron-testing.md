@@ -1,3 +1,13 @@
+# May 19th, 2026 **v0.6.0**
+
+>## Fortnite
+>- NEW "Teammate Loadouts" overlay. This displays your teammates' current loadouts during a live match. Note your teammates must be PC players and running the Tracker.gg app. This feature is currently unavailable in Creative modes.
+>- Added second screen window. Once a match starts, live match info is displayed on your second monitor. More live match views are on the way. This feature can also be adjusted/ disabled via settings.
+
+>## General App
+>- Fixed window management/ responsive issues.
+>- Minor advert changes.
+
 # May 15th, 2026 **v0.5.4**
 
 >## General App
