@@ -1,3 +1,8 @@
+# May 20th, 2026 **v0.6.1**
+
+>## Fortnite
+>- Profiles: Retroactive fix for incorrect game mode name detection on Matches page. 
+
 # May 19th, 2026 **v0.6.0**
 
 >## Fortnite
