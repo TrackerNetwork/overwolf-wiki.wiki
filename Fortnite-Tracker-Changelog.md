@@ -1,3 +1,6 @@
+**Version 3.15.1 changelog (May 20th, 2026):**
+- We have released a brand new Fortnite desktop app. This new app has offers many advantages, we recommend installing the new app and uninstalling the current app you're using now. The old app will not receive any new features, and will be phased out soon. [Install here](https://tracker.gg/fortnite/desktop-app).
+
 **Version 3.14.9 changelog (January 9th, 2026):**
 - The database has been updated to support new weapons and consumable items.
 
