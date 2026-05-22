@@ -1,3 +1,12 @@
+# May 22nd, 2026 **v0.7.0**
+
+>## Fortnite
+>- ✨ NEW: Live Match Kill Feed. Open the live match page to see a history of all the players you've killed, knocked, or died to in your current match.
+>- Teammate Live Loadout: Added your own inventory items. In a future update, this can be disabled from the settings.
+>- ✨ Added second screen controls. Close the window or switch views without tabbing out.
+>- Fixed an issue which caused the app to shift after resizing.
+>- Improved outage descriptions.
+
 # May 20th, 2026 **v0.6.1**
 
 >## Fortnite
