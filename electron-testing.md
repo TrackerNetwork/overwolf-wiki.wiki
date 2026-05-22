@@ -30,10 +30,10 @@
 >- Profiles: Fixed an issue which prevented some users from seeing detailed match history.
 
 >## Battlefield
->- Profiles: Added "More Stats" view, this can be found via the profile Overview tab.
+>- ✨ Profiles: Added "More Stats" view, this can be found via the profile Overview tab.
 
 >## Deadlock
->- Profiles: Match reports are now available, click on a match to view the scoreboard and more.
+>- ✨ Profiles: Match reports are now available, click on a match to view the scoreboard and more.
 >- Profiles: Re-ordered components on Overview page.
 >- Profiles: Corrected incorrect peak ranks on some profiles.
 
@@ -60,7 +60,7 @@
 
 >## Fortnite
 >- Fixed cases of temporary stuck inputs.
->- Match History: Added Damage Dealt + Received when space permits.
+>- ✨ Match History: Added Damage Dealt + Received when space permits.
 
 >## Deadlock
 🎉 Deadlock is now supported! 🎉
@@ -83,8 +83,8 @@
 # Apr 13th, 2026 **v0.4.0**
 
 >## Fortnite
->- Match History: Detailed match history is here! New matches appear instantly* on your detailed match history page. See your precise placement, final item loadout, kill and knocks. *Instantly, as long as the service status is green.
->- Match Details: Open up a match to view the full roster, your kill feed and stats for all public players. Make sure your match history page is filtered by "Detailed Data". Note, this is available for Battle Royale, Reload, Blitz & OG playlists. Creative maps are not supported at this time. You must sign into your Tracker.gg account to access this feature. It is free to create a Tracker.gg account if you do not have one.
+>- ✨ Match History: Detailed match history is here! New matches appear instantly* on your detailed match history page. See your precise placement, final item loadout, kill and knocks. *Instantly, as long as the service status is green.
+>- ✨ Match Details: Open up a match to view the full roster, your kill feed and stats for all public players. Make sure your match history page is filtered by "Detailed Data". Note, this is available for Battle Royale, Reload, Blitz & OG playlists. Creative maps are not supported at this time. You must sign into your Tracker.gg account to access this feature. It is free to create a Tracker.gg account if you do not have one.
 >- Profile: Fixed truncation of long ranked names.
 
 >## Roblox
