@@ -1,3 +1,13 @@
+# May 26th, 2026 **v0.7.1**
+
+>## Fortnite
+>- ✨ Live Match: Added tournament "earnings" stat to teammate stats view + kill widget + kill feed.
+>- Live Match: The Pregame and teammate loadout window no longer appears in creative modes, this was a bug.
+>- Fixed an issue which caused game focus to be lost when the second screen window appears.
+
+>## Roblox
+>- Fixed an issue which routed you to an invalid page.
+
 # May 22nd, 2026 **v0.7.0**
 
 >## Fortnite
