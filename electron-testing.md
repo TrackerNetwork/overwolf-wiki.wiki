@@ -1,3 +1,22 @@
+# May 29th, 2026 **v0.7.2**
+
+>## Fortnite
+>- Live Match: Fixed automatic view switching behaviour between Teammates and Kill Feed.
+>- The live match view no longer resets at the end of the match. You can continue to view it until the next match starts, or the app is restarted.
+>- Fixed "Go Back" button when landing on a private/invalid profile.
+>- Fixed second screen window position not being saved.
+>- Fixed second screen window appearing partially outside your monitor's boundary in some cases.
+
+>## Battlefield 6
+>- Profiles: Added Battle Royale current, season best, all-time best ranks.
+>- Profiles: Fixed styling issues on session history cards.
+
+>## Deadlock
+>- The live match view no longer resets at the end of the match. You can continue to view it until the next match starts, or the app is restarted.
+
+>## General App
+>- Your profile will no longer be unassigned on API timeouts/ errors.
+
 # May 26th, 2026 **v0.7.1**
 
 >## Fortnite
