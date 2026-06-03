@@ -1,3 +1,14 @@
+# Jun 3rd, 2026 **v0.8.0**
+
+>## Fortnite
+>- Profiles: Reworked profile overview tab. Stats and filters now match our [website](fortnitetracker.com).
+
+>## Roblox
+>- Profiles: Added hint to change badge/inventory privacy options.
+
+>## General App
+>- Reduced the amount of time the service status overlay appears when you launch a supported game.
+
 # May 29th, 2026 **v0.7.2**
 
 >## Fortnite
