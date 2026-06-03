@@ -1,7 +1,7 @@
 # Jun 3rd, 2026 **v0.8.0**
 
 >## Fortnite
->- Profiles: Reworked profile overview tab. Stats and filters now match our [website](fortnitetracker.com).
+>- Profiles: Reworked profile overview tab. Stats and filters now match our website (fortnitetracker.com).
 
 >## Roblox
 >- Profiles: Added hint to change badge/inventory privacy options.
