@@ -1,3 +1,8 @@
+# Jun 4th, 2026 **v0.9.0**
+
+>## Fortnite
+>- NEW "Match Companion" overlay. This is your new customizable Swiss Army Knife for live matches! The overlay can display top player threats in your match, storm phase, storm damage per second, number of real players & bot players, whether XP is enabled, match duration, average ping, average accuracy, playlist details and player count, current tournament place and points. If you have any further feature requests, let us know in our Discord. Customize your options via: Settings > Features > Fortnite > Match Companion > Feature Options. The default hotkey is TILDA (`)(key above TAB).
+
 # Jun 3rd, 2026 **v0.8.0**
 
 >## Fortnite
