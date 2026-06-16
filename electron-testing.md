@@ -1,3 +1,14 @@
+# Jun 16th, 2026 **v0.10.0**
+>## Fortnite
+>- ✨ Profiles: NEW "Epic Events" profile section. Check a player's stats from official tournament events. Addtional stat pages will be added soon.
+>- Live Match: Cleaned up "Pregame" overlay UI.
+
+>## Battlefield 6
+>- Overlay: Added mouse input warning when using fullscreen exclusive. Mouse inputs are not available if the game is in fullscreen exclusive mode, use borderless or windowed instead. 
+
+>## General App
+>- ✨ Profiles: NEW header section. Increased avatar and frame size, added profile views, socials, country flag, copy profile link. To edit these features, you may need to claim and edit your profile on our [website](https://tracker.gg/).
+
 # Jun 4th, 2026 **v0.9.0**
 
 >## Fortnite
