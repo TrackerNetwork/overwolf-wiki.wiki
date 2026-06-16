@@ -1,3 +1,6 @@
+**Version 1.32.7 changelog (Jun 16th, 2026):**
+- Fixed an issue which caused various side effects, such as live match parties not appearing, stats for certain players/modes.
+
 **Version 1.32.6 changelog (May 31th, 2026):**
 - Added new Skirmish maps.
 
