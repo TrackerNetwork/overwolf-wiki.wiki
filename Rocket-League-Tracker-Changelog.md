@@ -1,3 +1,6 @@
+**Version 3.2.2 changelog (June 19th, 2026):**
+- Match ingestion fixes.
+
 **Version 3.2.1 changelog (February 16th, 2026):**
 - Fixed an issue that prevented changing hotkeys.
 - It is now possible to view stats of other players inside the app by clicking on their nicknames in the main app window.
