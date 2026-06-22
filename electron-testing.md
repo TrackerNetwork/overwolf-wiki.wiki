@@ -1,3 +1,15 @@
+# Jun 22th, 2026 **v0.11.0**
+
+>## Fortnite
+>- Events: Tournaments that are remade/scheduled should now load correctly.
+
+>## Deadlock
+>- ✨ NEW: Your activity status on Discord is now enriched by our app! Your friends can now see your current game phase, performance and more. You can disable or customize what info is shown, Settings > Discord Status > Deadlock. Ensure that you are sharing your activity status on Discord for this feature to work, Discord Settings > Activity Privacy > Ensure global settings and per-server settings are correct.
+
+>## General App
+>- Potential fix for all overlay windows being cropped when using display scaling values over 100% in Windows Display settings.  
+>- Fixed multiple issues when moving desktop window between screens with differing scaling values.
+
 # Jun 16th, 2026 **v0.10.0**
 >## Fortnite
 >- ✨ Profiles: NEW "Epic Events" profile section. Check a player's stats from official tournament events. Addtional stat pages will be added soon.
