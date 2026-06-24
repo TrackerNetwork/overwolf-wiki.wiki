@@ -1,3 +1,7 @@
+**Version 1.32.8 changelog (Jun 24th, 2026):**
+- Added support for new map.
+- Added support for Retake playlist.
+
 **Version 1.32.7 changelog (Jun 16th, 2026):**
 - Fixed an issue which caused various side effects, such as live match parties not appearing, stats for certain players/modes.
 
