@@ -1,3 +1,14 @@
+# Jun 29th, 2026 **v0.12.0**
+
+>## Fortnite
+>- Match Companion: Fixed an issue where a negative bot player value could be displayed when real players left in the pre-match phase.
+>- Profiles: Added bar chart to visualise % of matches that were wins, top 3/5/10s, top 6/12/25s.
+>- Profiles: Added playtime stat. This is time in-match, not total time the game was open.
+>- Events: On tournament leaderboards, you can now click on players and navigate to their profile.
+
+>## Roblox
+>- ✨ NEW: "Live Session" page. See your playtime stats for the current game/experience, see which badges you still need to unlock, which badges you've unlocked today. 
+
 # Jun 22th, 2026 **v0.11.0**
 
 >## Fortnite
