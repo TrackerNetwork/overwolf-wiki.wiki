@@ -7,7 +7,7 @@
 >- Events: On tournament leaderboards, you can now click on players and navigate to their profile.
 
 >## Roblox
->- ✨ NEW: "Live Session" page. See your playtime stats for the current game/experience, see which badges you still need to unlock, which badges you've unlocked today. 
+>- ✨ NEW: "Live Session" page. See your playtime stats for the current game/experience, see which badges you still need to unlock, which badges you've unlocked today. The Live Session feature will appear on your second screen (if you have one), you can disable this behaviour if you wish (Settings > Second Screen > Roblox > Disable).
 
 # Jun 22th, 2026 **v0.11.0**
 
