@@ -1,3 +1,7 @@
+**Version 1.32.9 changelog (Jul 1st, 2026):**
+- Improved roster accuracy for Retake.
+- Match Timeline: Removed side switch indicator for Retake.
+
 **Version 1.32.8 changelog (Jun 24th, 2026):**
 - Added support for new map.
 - Added support for Retake playlist.
