@@ -1,3 +1,18 @@
+# Jul 21st, 2026 **v0.13.0**
+
+>## Fortnite
+>- ✨ NEW: Added live materials count to Teammate Live Loadout overlay. In build modes, see how much wood, stone, metal your teammates have. Teammates must be using Tracker.gg app. 
+>- ✨ NEW: Added overlay customization to Teammate Live Loadout overlay. Change transparency, enabled playlists, option to hide own inventory, option to enable or disable live materials.
+
+>## Roblox
+>- Profiles: Fixed an issue where the experience/game title & images would be missing from the playtime drawer.
+
+>## General App
+>- Added "Show App on Game Exit" setting (Settings > General). You can now select which page you'd like to see when the app opens after your gaming session. Premium members have the option to disable this feature entirely.
+>- Added "Silent Launch on Windows Startup" (Settings > General). We highly recommend you keep this setting enabled to ensure the app launches before your game client (often necessary to ensure live game events function correctly). 
+>- Fixed: Incorrect profile could be shown on game exit if you viewed a different profile before exiting game.
+>- Improved feedback after assigning your profile via profile search.
+
 # Jun 29th, 2026 **v0.12.0**
 
 >## Fortnite
