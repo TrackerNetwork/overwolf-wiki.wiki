@@ -1,3 +1,8 @@
+# Jul 22nd, 2026 **v0.13.1**
+
+>## General App
+>- Fixed an issue which prevented the app from detecting your current game. This affected some users that were missing a certain Microsoft redistributable file.
+
 # Jul 21st, 2026 **v0.13.0**
 
 >## Fortnite
