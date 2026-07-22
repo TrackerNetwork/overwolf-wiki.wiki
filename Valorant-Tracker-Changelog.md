@@ -1,15 +1,18 @@
-**Version 1.32.9 changelog (Jul 1st, 2026):**
+**Version 1.32.10 changelog (July 22th, 2026):**
+- Minor updates.
+
+**Version 1.32.9 changelog (July 1st, 2026):**
 - Improved roster accuracy for Retake.
 - Match Timeline: Removed side switch indicator for Retake.
 
-**Version 1.32.8 changelog (Jun 24th, 2026):**
+**Version 1.32.8 changelog (June 24th, 2026):**
 - Added support for new map.
 - Added support for Retake playlist.
 
-**Version 1.32.7 changelog (Jun 16th, 2026):**
+**Version 1.32.7 changelog (June 16th, 2026):**
 - Fixed an issue which caused various side effects, such as live match parties not appearing, stats for certain players/modes.
 
-**Version 1.32.6 changelog (May 31th, 2026):**
+**Version 1.32.6 changelog (May 31st, 2026):**
 - Added new Skirmish maps.
 
 **Version 1.32.3 changelog (May 4th, 2026):**
@@ -29,7 +32,7 @@
 - The new playlist "Knockout" is supported now.
 - The new agent "Miks" is supported now.
 
-**Version 1.31.1 changelog (February 21th, 2026):**
+**Version 1.31.1 changelog (February 21st, 2026):**
 - Fixed an issue where the app failed to identify some parties.
 
 **Version 1.31.0 changelog (February 19th, 2026):**
