@@ -1,3 +1,17 @@
+# Jul 23rd, 2026 **v0.13.3**
+
+>## General App
+>- Fixed announcement notifications not appearing.
+>- Support new remote config types.
+
+# Jul 22nd, 2026 **v0.13.2**
+
+>## Fortnite
+>- Teammate Loadout Overlay: We've temporarily disabled this feature while we make some updates. Thanks for your patience.
+
+>## General App
+>- Potential fixes for getting automatically signed out.
+
 # Jul 22nd, 2026 **v0.13.1**
 
 >## General App
