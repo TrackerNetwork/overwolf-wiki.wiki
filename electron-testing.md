@@ -1,3 +1,11 @@
+# Jul 28th, 2026 **v0.13.4**
+
+>## Fortnite
+>- Companion Overlay: Disabled "Top Threats" feature in tournament modes. Possibility this is temporary.
+
+>## General App
+>- Analytics fixes.
+
 # Jul 23rd, 2026 **v0.13.3**
 
 >## General App
