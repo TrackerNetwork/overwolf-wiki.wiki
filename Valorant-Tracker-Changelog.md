@@ -1,3 +1,6 @@
+**Version 1.32.11 changelog (July 30th, 2026):**
+- "Guides" have been renamed to "Lineups". Go to Settings, Features, enable "Lineups" if you want to see lineups for your current agent/map during the buy phase!
+
 **Version 1.32.10 changelog (July 22th, 2026):**
 - Minor updates.
 
