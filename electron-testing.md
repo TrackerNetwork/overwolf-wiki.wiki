@@ -1,3 +1,8 @@
+# Jul 30th, 2026 **v0.13.5**
+
+>## Fortnite
+>- Match History: Fixed an issue where Kills/ Knocks would show the incorrect values whilst service status is red. The values will correct themselves once the match has been processed fully.
+
 # Jul 28th, 2026 **v0.13.4**
 
 >## Fortnite
