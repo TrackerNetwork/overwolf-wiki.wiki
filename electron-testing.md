@@ -1,3 +1,8 @@
+# Aug 3rd, 2026 **v0.14.0**
+
+>## Deadlock
+>- Added support for Ranked playlist in profiles and live match.
+
 # Jul 30th, 2026 **v0.13.5**
 
 >## Fortnite
