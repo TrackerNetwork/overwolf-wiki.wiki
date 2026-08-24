@@ -1,3 +1,31 @@
+# Aug 24th, 2026 **v0.15.0**
+
+>## Fortnite
+>- ✨ NEW: Video Clips (you must opt-in)! The app can automatically record a video of your best moments! Manual clipping is also supported. Visit the Clips page to learn more. 
+>- ✨ NEW: Discord Status. The app can now enrich your Discord activity status. Customize or opt-out via Settings > Discord Status > Fortnite
+>- ✨ NEW: Overlay windows can be resized individually! Open the game > Open the main app overlay > Settings > Features > Select "Position & Resize".
+>- ✨ NEW: Match History: Right click on a match to play that map/ playlist, or copy island code.
+>- ✨ NEW: Live Match: Ranks, PR, Earnings are now shown for private profiles as this data is exempt.
+>- Kill Widget: Reliability improvements.
+>- Match Reports: You can now filter kill feed events by "My Events", "Team Events", "All Players".
+>- Match History: Improved messaging and indicators related to match processing or replay recording settings.
+>- Teammate Live Loadouts: Fixed an issue which occurs when picking up 2 identical items then dropping one.
+>- Teammate Live Loadouts: Potential fix for player's launching Fortnite through the Microsoft store/ Xbox (PC) Game Library.
+
+>## Deadlock
+>- ✨ NEW: Video Clips (you must opt-in)! The app can automatically record a video of your best moments! Manual clipping is also supported. Visit the Clips page to learn more. 
+>- ✨ NEW: Overlay windows can be resized individually! Open the game > Open the main app overlay > Settings > Features > Select "Position & Resize".
+
+>## General App
+>- ⚠️ This version contains significant changes to app windows/ overlays. If you see any issues, please reach out to us on Discord.
+>- Improved accuracy of service status system. Previously, it could incorrectly suggest there are issues with the app.
+>- Added warnings when your internet connection is disconnected.
+
+>## Internal Notes
+>- Fix for real-time firebase RC. OWE-723
+>- GEP service status is smarter and can be manually overwritten via RC. OWE-651
+>- Stop spamming /fortnite/replays/metadata. This should reduce API calls massively. OWE-715
+
 # Aug 3rd, 2026 **v0.14.0**
 
 >## Deadlock
