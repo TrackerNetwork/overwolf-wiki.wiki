@@ -21,10 +21,6 @@
 >- Improved accuracy of service status system. Previously, it could incorrectly suggest there are issues with the app.
 >- Added warnings when your internet connection is disconnected.
 
->## Internal Notes
->- Fix for real-time firebase RC. OWE-723
->- GEP service status is smarter and can be manually overwritten via RC. OWE-651
->- Stop spamming /fortnite/replays/metadata. This should reduce API calls massively. OWE-715
 
 # Aug 3rd, 2026 **v0.14.0**
 
