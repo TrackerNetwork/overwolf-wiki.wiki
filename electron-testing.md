@@ -1,3 +1,8 @@
+# Aug 25th, 2026 **v0.15.2**
+
+>## Fortnite
+>- Teammate Live Loadouts: Fixed 2 connection bugs which could prevent teammate loadouts from appearing.
+
 # Aug 24th, 2026 **v0.15.0**
 
 >## Fortnite
