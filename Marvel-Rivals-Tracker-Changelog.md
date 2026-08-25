@@ -1,3 +1,6 @@
+**Version 1.4.1 changelog (August 25th, 2026):**
+- Live Match: Added player parties. See who's squadded up in your current match.
+
 **Version 1.3.7 changelog (May 18th, 2026):**
 - Ad changes on second screen window.
 
