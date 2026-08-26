@@ -1,3 +1,11 @@
+# Aug 26th, 2026 **v0.15.3**
+
+>## Battlefield 6
+>- Fixed overlay transparency issue.
+
+>## Roblox
+>- Fixed overlay transparency issue.
+
 # Aug 25th, 2026 **v0.15.2**
 
 >## Fortnite
