@@ -1,3 +1,6 @@
+**Version 1.4.2 changelog (August 27th, 2026):**
+- Added additional messaging when hovering over the service status. We are currently experiencing an issue which is preventing profile data from updating. Apologies.
+
 **Version 1.4.1 changelog (August 25th, 2026):**
 - Live Match: Added player parties. See who's squadded up in your current match.
 
