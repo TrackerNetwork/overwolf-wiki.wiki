@@ -1,3 +1,7 @@
+**Version 3.14.1 changelog (September 2nd, 2026):**
+- New season support
+- Support for new operator "Noor". Once Overwolf supports Noor, the operator will appear correctly on the live match pages.
+
 **Version 3.14.0 changelog (June 3rd, 2026):**
 - New season stats + ranked 3.0 support.
 - Support for "Calypso Casino" map.
