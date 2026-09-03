@@ -1,3 +1,17 @@
+# Sep 3rd, 2026 **v0.16.0**
+
+>## Fortnite
+>- Match details will be available a lot quicker, as long as the processing queue is not extended.
+>- Fixed local profile detection for players using Microsoft/Xbox launcher (we still recommend using the Epic Games launcher for a more reliable experience).
+
+>## Valorant
+>- Profile pages are now supported. Additional features will be added over time.
+
+>## General App
+>- The profile update button was missing when viewing profiles that weren’t your own.
+>- Fixed an issue preventing you from navigating to “My Profile” if you were currently viewing a profile that was not your own.
+>- You can now force update the app’s version via Settings > General > App Version
+
 # Aug 26th, 2026 **v0.15.3**
 
 >## Battlefield 6
