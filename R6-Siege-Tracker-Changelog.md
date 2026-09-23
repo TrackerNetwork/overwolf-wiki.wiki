@@ -1,3 +1,7 @@
+**Version 3.14.2 changelog (September 23rd, 2026):**
+- Live Match Career: Peak ranks are now separated by Ranked 2.0 and Ranked 3.0. Peak 1.0 rank is still available on the "Prev. Seasons" tab.
+- Live Match Career: Headshot % is now seasonal rather than lifetime.
+
 **Version 3.14.1 changelog (September 2nd, 2026):**
 - New season support
 - Support for new operator "Noor". Once Overwolf supports Noor, the operator will appear correctly on the live match pages.
