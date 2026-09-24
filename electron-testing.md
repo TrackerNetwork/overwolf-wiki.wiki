@@ -1,3 +1,21 @@
+# Sep 24th, 2026 **v0.17.0**
+>## Fortnite
+>- ✨ NEW: Tournament event results are now available on profile pages.
+>- Live Match: Your teammate’s in-game colour indicator is now reflected on our overlays.
+>- Match History: Creative matches are no longer labelled as losses.
+
+>## Battlefield 6
+>- ✨ NEW: “Live Session Report”. A detailed live report of your own performance & progression. Add your squadmates to the report and compare performances. You can fully customize what stats are shown. Want to see how much you’ve levelled up a specific weapon over your session, how many jets you’ve destroyed, amount of hipfire sniper kills? Now you can. 
+The Live Session feature will appear on your second screen (if you have one), you can disable this behaviour if you wish (Settings > Second Screen > Battlefield 6 > Disable).
+
+>## Roblox
+>- ✨ NEW: Video Clips (you must opt-in)! The app can automatically record a video of your time on a specific universe, or capture your full session! Manual clipping is also supported. Visit the Clips page to learn more. 
+
+>## General App
+>- Clips: More capture settings can be adjusted without requiring a game restart.
+>- Clips: Unseen clip notification badge added to navigation bar.
+>- Clips: You can now see Videos and Screenshots together instead of viewing separately. 
+
 # Sep 3rd, 2026 **v0.16.0**
 
 >## Fortnite
