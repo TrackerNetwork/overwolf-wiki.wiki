@@ -1,5 +1,5 @@
 **Version 3.15.2 changelog (October 1st, 2026):**
-- We would like to remind you that our brand new Fortnite app is available. [Install the new app](https://tracker.gg/fortnite/desktop-app) to get new features and better stats.
+- We would like to remind you that our brand new Fortnite app is now available. [Install the new app](https://tracker.gg/fortnite/desktop-app) to get new features and better stats.
 
 **Version 3.15.1 changelog (May 20th, 2026):**
 - We have released a brand new Fortnite desktop app. This new app has offers many advantages, we recommend installing the new app and uninstalling the current app you're using now. The old app will not receive any new features, and will be phased out soon. [Install here](https://tracker.gg/fortnite/desktop-app).
