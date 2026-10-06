@@ -1,3 +1,22 @@
+# Oct 6th, 2026 **v0.18.0**
+>## Fortnite
+>- ✨ NEW: Leaderboards: General and Ranked global leaderboard pages with rank distributions.
+
+>## Battlefield 6
+>- ✨ NEW: Leaderboards: General and Ranked global leaderboard pages.
+
+>## Deadlock
+>- ✨ NEW: Leaderboards: General and Ranked global leaderboard pages.
+
+>## Valorant
+>- ✨ NEW: Leaderboards: Ranked global leaderboard pages with rank distributions.
+
+>## General App
+>- Clips: Fixed an issue which prevented older clips from being viewed in-app.
+>- Added uninstall survey.
+>- Added navbar shortcut to our Discord server.
+>- Fixed an issue which caused the app to appear on your taskbar if it updated whilst running in the background.
+
 # Sep 24th, 2026 **v0.17.0**
 >## Fortnite
 >- ✨ NEW: Tournament event results are now available on profile pages.
