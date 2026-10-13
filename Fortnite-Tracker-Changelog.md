@@ -1,3 +1,6 @@
+**Version 3.15.3 changelog (October 1st, 2026):**
+- Stop trolling! Move to our new app, it's 1,000 times better. [Install the new app](https://tracker.gg/fortnite/desktop-app) to get new features and better stats. This old app won't be updated.
+
 **Version 3.15.2 changelog (October 1st, 2026):**
 - We would like to remind you that our brand new Fortnite app is now available. [Install the new app](https://tracker.gg/fortnite/desktop-app) to get new features and better stats.
 
