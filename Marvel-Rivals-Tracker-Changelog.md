@@ -1,3 +1,7 @@
+**Version 1.4.3 changelog (October 13th, 2026):**
+- Live Match: Ensure level stat is shown when the player has no seasonal stats yet.
+- Live Match: Player stats should be more up-to-date now.
+
 **Version 1.4.2 changelog (August 27th, 2026):**
 - Added additional messaging when hovering over the service status. We are currently experiencing an issue which is preventing profile data from updating. Apologies.
 
