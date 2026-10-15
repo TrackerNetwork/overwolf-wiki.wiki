@@ -1,3 +1,26 @@
+#Oct 15th, 2026 **v0.19.0**
+
+>## Fortnite
+>- Overlays are now disabled whilst watching match replays.
+>- Profiles: Fixed a filter bug on the Matches tab when switching from the Epic Events profile section.
+>- Events Catalog: Fixed a timestamp issue on your current tournament.
+>- Clips: Match victories can now be auto captured if Highlights recording mode is enabled.
+
+>## R6 Siege
+>- 🎉 Support for R6 Siege begins!
+>- Live Match: Career Stats - View career stats on all players as soon as your match starts.
+>- Live Match: Previous Seasons - View past season stats for all the players in your current match.
+>- Live Match: Scoreboard - An extended live scoreboard for your current match.
+>- “Live Roster” overlay - View all the features above in a new overlay style, which doesn’t interrupt your gameplay inputs. Hold TILDA (`) (Key above TAB) to open, then press Middle Mouse to interact with cursor.
+>- “Damage Report” overlay - See incoming and outgoing damage to enemies after each round.
+>- “Match Timeline” overlay - See your kills, headshots, operator & round outcome, for all rounds in your current match. Track your live headshot % and damage delta.
+>- Video Clips (you must opt-in)! The app can automatically record a video of your best moments! Manual clipping is also supported. Visit the Clips page to learn more. 
+>- Profiles: Full stats profile support.
+>- Some upcoming features can be found on our [roadmap](https://app.notion.com/p/25cb98c9d33480e68c5bfad827732d77?v=25cb98c9d334809a9d2a000cbdcb5a5b&source=copy_link).
+
+>## General App
+>- Corrected match/session card corner radii on all titles.
+
 # Oct 6th, 2026 **v0.18.0**
 >## Fortnite
 >- ✨ NEW: Leaderboards: General and Ranked global leaderboard pages with rank distributions.
