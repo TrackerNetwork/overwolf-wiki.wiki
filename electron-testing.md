@@ -1,5 +1,4 @@
 #Oct 15th, 2026 **v0.19.0**
-
 >## Fortnite
 >- Overlays are now disabled whilst watching match replays.
 >- Profiles: Fixed a filter bug on the Matches tab when switching from the Epic Events profile section.
