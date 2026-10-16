@@ -5,6 +5,9 @@
 >- Events Catalog: Fixed a timestamp issue on your current tournament.
 >- Clips: Match victories can now be auto captured if Highlights recording mode is enabled.
 
+>## Valorant
+>- Fixed duplicate username tag on profile search.
+
 >## R6 Siege
 >- 🎉 Support for R6 Siege begins!
 >- Live Match: Career Stats - View career stats on all players as soon as your match starts.
