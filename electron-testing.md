@@ -1,3 +1,13 @@
+# Oct 22nd, 2026 **v0.20.0**
+>## Fortnite
+>- Match Companion: Understanding each icon is now easier, you’re shown descriptions during the pre-match phase.
+>- Profiles: Added instructions to make your stats public (if they are currently private).
+
+>## R6 Siege
+>- Match Timeline: Added “Headshot Hit %” (HS Hit%) stat. See the percentage of hit shots that hit the head during your current match. 
+>- The app appears when you close your game client. You can now customize what page you’d like to see (Match History, Clips, Last Viewed, Off). Go to Settings > General > Show App on Game Exit
+>- Fixed unnecessary requests to our API during a live match.
+
 # Oct 15th, 2026 **v0.19.0**
 >## Fortnite
 >- Overlays are now disabled whilst watching match replays.
