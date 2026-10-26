@@ -1,3 +1,7 @@
+**Version 1.32.13 changelog (October 26th, 2026):**
+- Added support for Warden.
+- Internal improvements
+
 **Version 1.32.11 changelog (July 30th, 2026):**
 - "Guides" have been renamed to "Lineups". Go to Settings, Features, enable "Lineups" if you want to see lineups for your current agent/map during the buy phase!
 
