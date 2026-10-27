@@ -1,3 +1,28 @@
+# Oct 27th, 2026 **v0.21.0**
+>## Fortnite
+>- ✨ NEW: You can now customize the Kill Notification overlay feature. Adjust stats shown, overlay transparency, show duration or disable for certain playlists.
+>- Added Fortnite profile detection for new app users.
+
+>## Battlefield 6
+>- ✨ NEW: Video Clips (you must opt-in)! The app can capture your full session! Manual clipping is also supported. Visit the Clips page to learn more.
+>- Added profile detection for new app users.
+
+>## Roblox
+>- Clips: Future clips or screenshots are now automatically named by your current Roblox experience name. 
+>- Clips: Display capture mode is now forced due to issues with game capture mode.
+
+>## Valorant
+>- Added Valorant profile detection for new app users.
+
+>## R6 Siege
+>- Fixed an issue which could cause the second screen window to tab you out of the game.
+
+>## General App
+>- ✨ NEW: Game Launcher. Launch your installed games from our app, or launch straight into your favourite Fortnite maps or Roblox experiences. Sign into the app to track your playtime for each game, and your recent playtime trends.
+>- Running your game with admin privileges was previously unsupported. The app now prompts you to run this app with admin privileges to ensure overlays and live match features work correctly. Elevating the app’s permissions is only required if the game is running at a higher elevation.
+>- Clips: Fixed an issue which prevented “Capture Last N Sec” feature from functioning if Full Match/ Session capture mode was used.
+>- Issues with the app’s local database should no longer prevent the app from launching.
+
 # Oct 22nd, 2026 **v0.20.0**
 >## Fortnite
 >- Match Companion: Understanding each icon is now easier, you’re shown descriptions during the pre-match phase.
