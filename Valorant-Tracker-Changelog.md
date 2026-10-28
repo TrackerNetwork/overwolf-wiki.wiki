@@ -1,3 +1,6 @@
+**Version 1.32.14 changelog (October 28th, 2026):**
+- Added support for the agent Hush.
+
 **Version 1.32.13 changelog (October 26th, 2026):**
 - Added support for Warden.
 - Internal improvements
