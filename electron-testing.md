@@ -1,3 +1,11 @@
+# Oct 30th, 2026 **v0.22.0**
+>## R6 Siege
+>- ✨ NEW: Discord Status. The app can now enrich your Discord activity status. Customize or opt-out via Settings > Discord Status > R6 Siege
+
+>## General App
+>- ✨ NEW: Language support for Português (Brasil), Español (Latinoamérica), Русский, Español (España), Français, Deutsch, Italiano, Polski, Türkçe, 한국어, 日本語, 简体中文, 繁體中文, हिन्दी, Tiếng Việt, ไทย.
+>- Clips: “Save a Replay” length can now be adjusted. Settings > Hotkeys > Save Replay
+
 # Oct 27th, 2026 **v0.21.0**
 >## Fortnite
 >- ✨ NEW: You can now customize the Kill Notification overlay feature. Adjust stats shown, overlay transparency, show duration or disable for certain playlists.
