@@ -1,3 +1,6 @@
+**Version 1.4.5 changelog (November 2nd, 2026):**
+- You can now reposition in-game overlays. Settings > Features > Overlay Position
+
 **Version 1.4.3 changelog (October 13th, 2026):**
 - Live Match: Ensure level stat is shown when the player has no seasonal stats yet.
 - Live Match: Player stats should be more up-to-date now.
