@@ -1,3 +1,6 @@
+**Version 1.4.6 changelog (November 3rd, 2026):**
+- Temporarily increased profile auto-refresh timer to 30 mins to help with API stability.
+
 **Version 1.4.5 changelog (November 2nd, 2026):**
 - You can now reposition in-game overlays. Settings > Features > Overlay Position
 
