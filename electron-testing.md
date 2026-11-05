@@ -1,3 +1,28 @@
+# Nov 5th, 2026 **v0.23.0**
+>## Fortnite
+>- ✨ NEW: Match Report: On the Kill Feed tab, you can see clips for the kill/knock events if you have enabled highlights capture mode on our “Clips” feature.
+>- Match Report: Your summary stats are now always visible on the Summary tab, no need to scroll to the top. 
+>- Profiles: Fixed a caching issue which caused matches to appear processing when they were already processed.
+
+>## Deadlock
+>- Profiles: Added rank progression histogram. 
+
+>## R6 Siege
+>- Damage report: If you dealt/received damage to more than 5 players in one round, additional events would be cut off.
+>- Profiles: Wrong team colour preferences could be shown whilst game client was closed.
+>- Live Roster Overlay: Improved messaging if live match features were disabled by user choice.
+>- Fixed an issue which caused the Match Timeline & Damage Report to not reset at the end of a match when a Ubisoft bug occurred. 
+
+>## General App
+>- Decreased ad memory usage.
+>- Clips: Fixed an issue which saved videos to the default storage location, even if another location was selected.
+>- Clips: Improved “Video Quality” settings options and added further bitrate options. 
+>- Clips: Improved UI which adjusts capture timings before and after an auto-capture event. 
+>- Clips: Fixed video footage looking washed out if HDR mode was enabled in Windows display settings. 
+>- Fixed a minor UI issue when an element was overlayed above another. 
+>- Fixed a bug which caused the app to appear too narrow if you got signed out of a Premium account in some scenarios. 
+>- Added app version to settings page.
+
 # Oct 30th, 2026 **v0.22.0**
 >## R6 Siege
 >- ✨ NEW: Discord Status. The app can now enrich your Discord activity status. Customize or opt-out via Settings > Discord Status > R6 Siege
