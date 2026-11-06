@@ -19,6 +19,7 @@
 >- Clips: Improved “Video Quality” settings options and added further bitrate options. 
 >- Clips: Improved UI which adjusts capture timings before and after an auto-capture event. 
 >- Clips: Fixed video footage looking washed out if HDR mode was enabled in Windows display settings. 
+>- Clips: When viewing a video, you can now move to the next or previous video using the arrows either side of the video player.
 >- Fixed a minor UI issue when an element was overlayed above another. 
 >- Fixed a bug which caused the app to appear too narrow if you got signed out of a Premium account in some scenarios. 
 >- Added app version to settings page.
