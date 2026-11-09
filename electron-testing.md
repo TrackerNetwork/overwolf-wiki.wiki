@@ -1,3 +1,13 @@
+# Nov 9th, 2026 **v0.23.1**
+>## Valorant
+>- Profiles: Fixed match reports for Deathmatch.
+>- Profiles: Removed TRS (Tracker Score) for unsupported playlists. 
+
+>## General App
+>- Clips: Fixed an issue which caused “Full Session” capture mode to stop recording after 30 mins.
+>- Clips: Eliminated navigation jumpiness.
+>- Fixed an issue which caused some setting options to disappear.
+
 # Nov 5th, 2026 **v0.23.0**
 >## Fortnite
 >- ✨ NEW: Match Report: On the Kill Feed tab, you can see clips for the kill/knock events if you have enabled highlights capture mode on our “Clips” feature.
