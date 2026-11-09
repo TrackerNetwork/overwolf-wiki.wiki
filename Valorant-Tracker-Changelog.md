@@ -1,3 +1,6 @@
+**Version 1.32.16 changelog (November 9th, 2026):**
+- Internal bug logging improvements.
+
 **Version 1.32.14 changelog (October 28th, 2026):**
 - Added support for the agent Hush.
 
