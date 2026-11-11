@@ -1,3 +1,6 @@
+**Version 3.2.4 changelog (November 11th, 2026):**
+- Live match fixes.
+
 **Version 3.2.2 changelog (June 19th, 2026):**
 - Match ingestion fixes.
 
