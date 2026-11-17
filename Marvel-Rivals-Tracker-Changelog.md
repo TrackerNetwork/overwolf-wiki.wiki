@@ -1,3 +1,6 @@
+**Version 1.4.8 changelog (November 17th, 2026):**
+- Reverted profile auto-refresh timer change from previous update.
+
 **Version 1.4.6 changelog (November 3rd, 2026):**
 - Temporarily increased profile auto-refresh timer to 30 mins to help with API stability.
 
