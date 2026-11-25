@@ -1,3 +1,25 @@
+# Nov 25th, 2026 **v0.24.0**
+>## Valorant
+>- ✨ NEW: Added lineups section.
+>- Profiles: Match Report: UI improvements
+
+>## R6 Siege
+>- ✨ NEW: Leaderboard pages.
+
+>## Wardogs
+>- 🎉 Support for Wardogs begins!
+>- Keep the app running during gameplay to capture match history, reports and profile stats.
+>- Video Clips (you must opt-in)! The app can automatically record a video of your best moments! Manual clipping is also supported. Visit the Clips page to learn more. 
+>- More stats and features are on the way! Any suggestions, join our Discord.
+
+>## General App
+>- ✨ NEW: Clips: Video clips are now grouped up by match or by gaming session (depending on your options and game). Open a match or session to see all your clips on a timeline. You can still see your individual clips by filtering by “Individuals” top left of the Clips page.
+>- ✨ NEW: Clips: Audio settings are re-worked. You can now capture all system sounds, or select “Custom” and mute/ adjust individual program sounds.
+>- Clips: Fixed an issue which sometimes caused highlights to cut too early.
+>- Launcher: UI improvements & suggestion submission added.
+>- Match reports & video players no longer close when maximizing the app.
+>- Extended the welcome screen for new app users.
+
 # Nov 9th, 2026 **v0.23.1**
 >## Valorant
 >- Profiles: Fixed match reports for Deathmatch.
