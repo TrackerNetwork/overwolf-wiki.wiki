@@ -1,3 +1,7 @@
+# Nov 25th, 2026 **v0.24.1**
+>## Wardogs
+>- Profiles: Added map name to match history + reports.
+
 # Nov 25th, 2026 **v0.24.0**
 >## Valorant
 >- ✨ NEW: Added lineups section.
