@@ -1,3 +1,15 @@
+# Nov 9th, 2026 **v0.25.0**
+>## Fortnite
+>- Teammate Live Loadouts: Fixed connection issues & improved error logging.
+
+>## R6 Siege
+>- Profiles: Support for the new Ranked Solo/Duo playlist. Further improvements are on the way.
+>- Live Roster Overlay: Current ranks for Ranked Solo/Duo & Ranked Flex are now shown. 
+>- The Live Match page within the main app window will show the current rank for Ranked Solo/Duo or Ranked Flex due to lack of space.
+
+>## General App
+>- Fixed: When suggesting game profiles to assign, duplicate accounts could appear in once scenario.
+
 # Nov 25th, 2026 **v0.24.1**
 >## Wardogs
 >- Profiles: Added map name to match history + reports.
