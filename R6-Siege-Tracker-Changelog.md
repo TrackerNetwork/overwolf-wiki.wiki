@@ -1,3 +1,8 @@
+**Version 3.14.4 changelog (December 2nd, 2026):**
+- Live Match Career: Ranked Solo/Duo is now supported.
+- Home: Ranked Solo/Duo is now supported.
+- New season support.
+
 **Version 3.14.2 changelog (September 23rd, 2026):**
 - Live Match Career: Peak ranks are now separated by Ranked 2.0 and Ranked 3.0. Peak 1.0 rank is still available on the "Prev. Seasons" tab.
 - Live Match Career: Headshot % is now seasonal rather than lifetime.
