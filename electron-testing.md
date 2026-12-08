@@ -1,4 +1,4 @@
-# Nov 9th, 2026 **v0.25.0**
+# Dec 1st, 2026 **v0.25.0**
 >## Fortnite
 >- Teammate Live Loadouts: Fixed connection issues & improved error logging.
 
