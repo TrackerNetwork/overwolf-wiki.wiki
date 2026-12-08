@@ -1,3 +1,15 @@
+# Dec 8th, 2026 **v0.25.1**
+>## R6 Siege
+>- Live Match (Career): Fixed HS% and Operator stats for Ranked Solo/Duo
+>- Profiles: Cleaned up Current Season component after Ranked changes.
+>- Clips: Fixed playlist display name for Ranked Solo/Duo
+
+>## Wardogs
+>- UI Cleanup
+
+>## General App
+>- Fixed various small bugs
+
 # Dec 1st, 2026 **v0.25.0**
 >## Fortnite
 >- Teammate Live Loadouts: Fixed connection issues & improved error logging.
