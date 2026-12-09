@@ -1,3 +1,7 @@
+**Version 3.14.5 changelog (December 9th, 2026):**
+- Live Match (Career): Fixed HS% and Operator stats for Ranked Solo/Duo
+- Our Standalone desktop app is here! Complete redesign, No Overwolf client, Less ads, Damage report overlay, Full profile support, Improved video clips feature, Additional languages, Window resizing. [Download here](https://go.tracker.gg/r6-upgrade-to-standalone).
+
 **Version 3.14.4 changelog (December 2nd, 2026):**
 - Live Match Career: Ranked Solo/Duo is now supported.
 - Home: Ranked Solo/Duo is now supported.
