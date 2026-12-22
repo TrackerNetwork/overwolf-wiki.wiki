@@ -1,3 +1,31 @@
+# Dec 22nd, 2026 **v0.26.0**
+>## Fortnite
+>- Enabled the Match Companion and Teammate Live Loadout overlays for the “Battle Royale First-Person” playlist.
+>- Match Companion: You can now sort “top threats” by the stat of your choice (e.g. show players with highest tournament earnings to lowest). Go to Settings > Features > Fortnite > Match Companion > Top Threats
+>- ✨ NEW: Profiles: Added percentage of bot players on match history.
+
+>## Roblox
+>- Live Session: You can now filter badges by rarity, or sort badges by rarity or date earned.
+
+>## Valorant
+>- Profiles: Added “player rank” column to the Encounters page.
+
+>## R6 Siege
+>- ✨ NEW: Live Match: Your win-loss record with or against each player is now shown. This data is from Y8S1 and onwards, over all playlists.
+
+>## Wardogs
+>- ✨ NEW: Discord Status. The app can now enrich your Discord activity status. Customize or opt-out via Settings > Discord Status > Wardogs
+
+>## General App
+>- ✨ NEW: Clips: If Highlights or Match Capture modes are down and these options are enabled, the app will alert you on game boot, and offer you a temporary alternative choice. You will be automatically switched back to your preferred capture mode once issues are resolved. 
+>- Clips: Fixed “Failed to Capture” error if your PC’s timezone is not set correctly.
+>- Clips: If your graphics drivers are very outdated and likely to cause issues with our recording features, you’ll be prompted to update.
+>- You can now submit a bug report from within the app. If you see issues, we always recommend restarting the app from your system tray and restarting your game first. If issues continue, click the Info icon top right, then Submit Bug Report.
+>- Fixed sign in bugs
+>- Fixed issues with unsupported hotkey choices.
+>- Fixed navigation issue when internet connection was lost.
+>- Fixed an issue which could cause the overlay, recorder and live game events to fail if internet connection was lost during app launch.
+
 # Dec 8th, 2026 **v0.25.1**
 >## R6 Siege
 >- Live Match (Career): Fixed HS% and Operator stats for Ranked Solo/Duo
