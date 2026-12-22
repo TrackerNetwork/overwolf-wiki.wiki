@@ -12,6 +12,7 @@
 
 >## R6 Siege
 >- ✨ NEW: Live Match: Your win-loss record with or against each player is now shown. This data is from Y8S1 and onwards, over all playlists.
+>- Legend Division improvements
 
 >## Wardogs
 >- ✨ NEW: Discord Status. The app can now enrich your Discord activity status. Customize or opt-out via Settings > Discord Status > Wardogs
